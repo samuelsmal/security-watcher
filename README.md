@@ -6,7 +6,7 @@ third-party text never reaches a model that holds the profile, tools or the abil
 
 | Step | Runs where | Sees | Does |
 | --- | --- | --- | --- |
-| 1. Collect | GitHub Actions `collect.yml`, daily 04:07 UTC | feeds | Pulls the sources below, keeps what matches `watchlist.json`, merges into the JSON file database `data/findings.json`. No LLM. |
+| 1. Collect | GitHub Actions `collect.yml`, daily 04:07 UTC | feeds | Pulls the sources below, keeps what matches `watchlist.json`, merges into the JSON file database `data/findings.json`. No LLM. All pipeline state is committed to the unprotected `data` branch, so `main` can require pull requests. |
 | 2a. Policy | same workflow, `src/policy.js` | `profile.md` only (trusted) | **Privileged LLM** compiles the profile into `data/policy.json` (product weights, signal weights, thresholds). Runs only when `profile.md` changes; never when the policy has `"locked": true`. |
 | 2b. Facts | same workflow, `src/judge.js` | one finding per call, no profile | **Quarantined LLM** returns typed facts (closed enums: products, event type, exploitation, vector, auth, impact, credentials at risk, fix available, injection suspected, plus a ≤ 200-character summary). One independent request per finding: one user message, no tools, no history. |
 | 2c. Score | same workflow, `src/judge/score.js` | policy + facts + collector fields | **Deterministic scorer**: alert / watch / ignore and reasons built from enums and numbers. Writes `data/judgments.json` and `data/inbox.json`. |

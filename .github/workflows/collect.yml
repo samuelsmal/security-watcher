@@ -37,6 +37,14 @@ jobs:
         with:
           node-version: 22
       - run: node --test
+      # Pipeline state lives on the unprotected `data` branch; `main` takes changes only through PRs.
+      - name: Load state from the data branch
+        run: |
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git fetch --depth 1 origin data
+            rm -rf data
+            git checkout FETCH_HEAD -- data
+          fi
       - name: Collect
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -55,17 +63,23 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           QUARANTINED_MODEL: ${{ vars.QUARANTINED_MODEL }}
         run: node --no-warnings src/judge.js
-      - name: Commit results
+      - name: Commit state to the data branch
         env:
           PUSH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name "security-watch-bot"
+          remote="https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          out="$(mktemp -d)/data-branch"
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git fetch --depth 1 origin data
+            git worktree add --detach "$out" FETCH_HEAD
+          else
+            git worktree add --orphan -b data "$out"
+          fi
+          mkdir -p "$out/data"
+          rsync -a --delete data/ "$out/data/"
+          cd "$out"
+          git config user.name "security-watcher-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/
-          git diff --cached --quiet || git commit -m "collect: $(date -u +%Y-%m-%dT%H:%MZ)"
-          for _ in 1 2 3; do
-            remote="https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-            git pull --rebase "$remote" "$GITHUB_REF_NAME" && git push "$remote" "HEAD:$GITHUB_REF_NAME" && exit 0
-            sleep 5
-          done
-          exit 1
+          git add -A data
+          git diff --cached --quiet || git commit -q -m "collect: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push "$remote" HEAD:refs/heads/data
