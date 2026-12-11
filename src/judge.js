@@ -21,12 +21,14 @@ export function needsJudgment(store, judgments) {
 
 /** One isolated call: one finding in, validated facts out. Retries once on unparsable output. */
 export async function extractFacts(finding, { apiKey, model, fetchImpl }) {
+  let last = '';
   for (let attempt = 0; attempt < 2; attempt++) {
-    const { text } = await complete({ apiKey, model, system: QUARANTINED_SYSTEM, user: quarantinedUser(finding), maxTokens: 600, fetchImpl });
+    const { text, stopReason } = await complete({ apiKey, model, system: QUARANTINED_SYSTEM, user: quarantinedUser(finding), maxTokens: 1500, fetchImpl });
     const raw = extractJson(text);
     if (raw) return validateFacts(raw);
+    last = `stop_reason=${stopReason}, ${text.length} chars`; // never log the text itself: it may echo the finding
   }
-  throw new Error(`no JSON for ${finding.id}`);
+  throw new Error(`no JSON for ${finding.id} (${last})`);
 }
 
 async function mapLimit(items, limit, fn) {

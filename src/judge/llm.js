@@ -4,7 +4,7 @@ import { request } from '../lib/http.js';
 
 const API = 'https://api.anthropic.com/v1/messages';
 
-export async function complete({ apiKey, model, system, user, maxTokens = 800, fetchImpl }) {
+export async function complete({ apiKey, model, system, user, maxTokens = 1500, fetchImpl }) {
   const body = {
     model,
     max_tokens: maxTokens,
@@ -15,7 +15,7 @@ export async function complete({ apiKey, model, system, user, maxTokens = 800, f
   const res = fetchImpl ? await fetchImpl(API, init) : await request(API, init);
   const json = await res.json();
   const text = (json.content ?? []).filter((c) => c.type === 'text').map((c) => c.text).join('');
-  return { text, usage: json.usage ?? {} };
+  return { text, stopReason: json.stop_reason ?? null, usage: json.usage ?? {} };
 }
 
 /** First balanced top-level JSON object in the text, parsed; null if none. */
