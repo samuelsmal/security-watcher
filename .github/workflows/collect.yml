@@ -3,14 +3,16 @@ name: collect
 on:
   schedule:
     - cron: '7 4 * * *' # daily 04:07 UTC (05:07 CET / 06:07 CEST); the Claude judge runs at 06:52 Zürich
+  push: # a change to the collector or its config collects once right away (bot commits touch only data/)
+    branches: [main]
+    paths: ['src/**', 'watchlist.json', 'sources.json', '.github/workflows/collect.yml']
   workflow_dispatch:
     inputs:
       days:
         description: Look-back window in days
-        default: '3'
+        default: '7'
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency:
   group: collect
@@ -20,10 +22,18 @@ jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    permissions:
+      contents: write # commits data/
     steps:
       # Actions pinned to commit SHAs, tag in the comment. No npm dependencies to install.
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+      # Harden-Runner logs every outbound connection (audit mode): the collector talks to many hosts.
+      - uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false # the commit step passes the token only to its own push
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 22
       - run: node --test
@@ -31,15 +41,19 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
-        run: node --no-warnings src/collect.js --days "${{ inputs.days || '3' }}"
+          DAYS: ${{ inputs.days || '7' }}
+        run: node --no-warnings src/collect.js --days "$DAYS"
       - name: Commit results
+        env:
+          PUSH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "security-watch-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/
           git diff --cached --quiet || git commit -m "collect: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do
-            git pull --rebase origin "$GITHUB_REF_NAME" && git push && exit 0
+            remote="https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+            git pull --rebase "$remote" "$GITHUB_REF_NAME" && git push "$remote" "HEAD:$GITHUB_REF_NAME" && exit 0
             sleep 5
           done
           exit 1

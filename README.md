@@ -45,6 +45,25 @@ finding text, so a crafted headline could at worst skew its own verdict or cause
 Moving the per-finding classification into Actions with an API key (quarantined calls) is the
 upgrade path if that becomes a problem.
 
+## Repository security
+
+| Workflow | Tool | Checks |
+| --- | --- | --- |
+| `security.yml` | gitleaks | secrets in the full git history |
+| | Trivy | vulnerabilities, secrets and misconfigurations in the tree (fails on high/critical) |
+| | zizmor, actionlint | GitHub Actions hardening: template injection, excessive permissions, unpinned or impostor actions, credential persistence, Dependabot cooldown |
+| | Semgrep CE | JavaScript/Node, command injection, secrets and Actions rules |
+| | CodeQL | `security-extended` queries for JavaScript and Actions |
+| `scorecard.yml` | OpenSSF Scorecard | repository supply-chain posture, published to the Scorecard API |
+| all workflows | Harden-Runner | logs every outbound connection of each job (audit mode) |
+
+Results land in the repository's Security tab (SARIF). Supply chain rules, as in job-hunt ADR 17:
+zero npm dependencies; actions pinned to commit SHAs and adopted only once a release is at least
+7 days old; Dependabot proposes action updates with a 7-day (30 for majors) cooldown; scanner
+versions are exact pins in `security.yml` (`env:`), installed with `go install` (verified against
+the Go checksum database) or an exact pip pin rather than through wrapper actions. Dependabot cannot
+bump those `env:` pins: update them by hand, observing the same cooldown.
+
 ## Tuning
 
 - Edit `watchlist.json` (terms, packages, KEV vendors, NVD keywords) or `sources.json`.
