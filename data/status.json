@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-11T19:13:51.668Z",
+  "lastRun": "2026-12-11T19:18:29.043Z",
   "counts": {
     "new": 0,
     "changed": 0,
@@ -32,10 +32,6 @@
       "ok": true,
       "items": 50,
       "count": 0
-    },
-    "feed:msrc-blog": {
-      "ok": false,
-      "error": "no items parsed (feed format changed?)"
     },
     "feed:pypi-blog": {
       "ok": true,
@@ -76,31 +72,31 @@
       "ok": true,
       "count": 27,
       "new": 0,
-      "ms": 693
+      "ms": 847
     },
     "ghsa": {
       "ok": true,
       "count": 1,
       "new": 0,
-      "ms": 2089
+      "ms": 1851
     },
     "k8s": {
       "ok": true,
       "count": 2,
       "new": 0,
-      "ms": 115
+      "ms": 49
     },
     "kev": {
       "ok": true,
       "count": 1,
       "new": 0,
-      "ms": 177
+      "ms": 382
     },
     "nvd": {
       "ok": true,
       "count": 57,
       "new": 0,
-      "ms": 159692
+      "ms": 161097
     }
   }
 }
