@@ -1,9 +1,9 @@
 {
-  "lastRun": "2026-12-11T20:06:09.314Z",
+  "lastRun": "2026-12-11T20:18:13.901Z",
   "counts": {
-    "new": 84,
-    "changed": 2,
-    "escalatedKev": 1,
+    "new": 0,
+    "changed": 0,
+    "escalatedKev": 0,
     "pruned": 0,
     "total": 84
   },
@@ -71,32 +71,32 @@
     "feeds": {
       "ok": true,
       "count": 27,
-      "new": 27,
-      "ms": 533
+      "new": 0,
+      "ms": 606
     },
     "ghsa": {
       "ok": true,
       "count": 1,
-      "new": 1,
-      "ms": 1957
+      "new": 0,
+      "ms": 2524
     },
     "k8s": {
       "ok": true,
       "count": 2,
-      "new": 2,
-      "ms": 162
+      "new": 0,
+      "ms": 113
     },
     "kev": {
       "ok": true,
       "count": 1,
-      "new": 1,
-      "ms": 342
+      "new": 0,
+      "ms": 205
     },
     "nvd": {
       "ok": true,
       "count": 57,
-      "new": 53,
-      "ms": 160628
+      "new": 0,
+      "ms": 170997
     }
   }
 }

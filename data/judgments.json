@@ -39,6 +39,48 @@
       "summary": "Terragrunt prior to 1.1.1: Git source ?ref= value passed to git fetch without end-of-options marker when CAS is enabled; ref starting with --upload-pack can run arbitrary commands. CVSS 7.7."
     }
   },
+  "CVE-2026-115761": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:21:23.646Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "opentofu",
+        "terraform",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Terragrunt before 1.1.2: the provider cache server's unauthenticated GET /downloads/ endpoint proxies requests with the operator's registry credentials, letting a listener-reachable caller spend them."
+    }
+  },
+  "CVE-2026-123885": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:21:15.786Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Spring Tools live information mode in Eclipse, VS Code, Cursor and Theia makes running Spring Boot apps vulnerable to JMX-based RCE. Affects Eclipse 5.4.1 and earlier, VS Code/Cursor/Theia 2.4.1 and e"
+    }
+  },
   "CVE-2026-124275": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:09:24.061Z",
@@ -158,6 +200,48 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "CVE-2026-129962 (CVSS 2.1, low) concerns Apache Polaris catalog location validation: trailing-slash handling makes overlap checks miss bucket-root allowed locations. Not a listed product."
+    }
+  },
+  "CVE-2026-133354": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:21:11.684Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "privilege-escalation",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVSS 9.9 privilege escalation in Operator Lifecycle Manager v0 (OLMv0). OLMv0 aggregates operator CR permissions into built-in Kubernetes roles, so a namespace RoleBinding user may reach operator reso"
+    }
+  },
+  "CVE-2026-133570": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:21:11.848Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-133570 (CVSS 8.7) in NGINX Gateway Fabric: an authenticated user who can create HTTPRoutes in a shared Gateway's namespace can inject arbitrary NGINX directives via an unvalidated mirror back"
     }
   },
   "CVE-2026-133996": {
@@ -384,6 +468,47 @@
       "summary": "NGINX Gateway Fabric flaw: an authenticated user who can create AuthenticationFilter resources and Kubernetes Secrets in a namespace can copy those credentials into every Gateway's data-plane pod clus"
     }
   },
+  "CVE-2026-138810": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:21:21.393Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-138810 in Elastic Cloud on Kubernetes (ECK): a user with namespace-scoped permissions can bypass source-integrity checks on policy config and copy unselected credentials into a tenant-readabl"
+    }
+  },
+  "CVE-2026-139934": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:21:12.109Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "azure-other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "in-the-wild",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-139934: incorrect authorization in Microsoft Azure API Management (APIM Classic) lets unauthenticated remote attackers perform unauthorized admin operations, including secrets management. Lis"
+    }
+  },
   "CVE-2026-141125": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:09:54.516Z",
@@ -445,6 +570,27 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "Istio 1.30.0 to 1.30.9, 1.31.x before 1.31.5, and 1.32.0 to 1.32.1 let a user who can create or update an Istio Gateway set an internal annotation and merge it into a managed Gateway API gateway. Fixe"
+    }
+  },
+  "CVE-2026-145372": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:21:17.817Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "istio",
+        "kubernetes"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Istio 1.30.0-1.30.9, 1.31.x before 1.31.5, and 1.32.0 before 1.32.1 with Gateway API disabled: nil pointer panics crash istiod via a gateway-name label on workloads. Fixed in patched releases."
     }
   },
   "CVE-2026-145373": {
@@ -529,6 +675,27 @@
       "summary": "Hugging Face Transformers before 5.25.0 does not enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, letting unauthenticated clients load arbitrary mo"
     }
   },
+  "CVE-2026-146661": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:21:15.211Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "pytorch",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "local",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "chessimg2pos 0.2.0 to before 0.2.1 has insecure deserialization: crafted PyTorch .pt weights loaded with torch.load(weights_only=False) can run code as the victim user. CVSS 8.5. Fixed in 0.2.1."
+    }
+  },
   "CVE-2026-147024": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:09:25.676Z",
@@ -568,6 +735,26 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Keycloak Operator copies proxy credentials from a Secret into plaintext environment variables of the generated Keycloak StatefulSet. Users who can view the StatefulSet can recover the proxy username a"
+    }
+  },
+  "CVE-2026-147440": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:21:15.501Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "high",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "ClearML Python SDK before 2.4.0 has path traversal in StorageManager download_file/download_folder. Attackers with storage write access can overwrite files like authorized_keys for code execution. CVS"
     }
   },
   "CVE-2026-147639": {
@@ -612,6 +799,26 @@
       "summary": "context-mode before 2.0.0 has an incorrect authorization flaw in its MCP server's command deny-policy check. When CLAUDE_PROJECT_DIR is unset, untrusted input can steer an AI agent to run blocked shel"
     }
   },
+  "CVE-2026-149665": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:21:17.845Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-149665: Monoscope through 0.6.32 has missing authorization in project-scoped telemetry handlers under /p/{projectID}/. Any authenticated user who knows another project's ID can read its trace"
+    }
+  },
   "CVE-2026-149677": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:09:39.748Z",
@@ -632,6 +839,26 @@
       "summary": "vLLM 0.25.0 to before 0.35.0: decode_frames_pynvvideocodec() undercounts GPU IPC memory pool leases for video frames. Unauthenticated requests with chosen num_frames can cause CUDA OOM for concurrent "
     }
   },
+  "CVE-2026-150026": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:21:18.946Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Teleport 9.0.0+ (incl. 19.0.2, 18.11.14) reads WebSocket messages without a size limit when joining a Kubernetes session. An authenticated user can exhaust Teleport process memory. CVSS 7.1."
+    }
+  },
   "CVE-2026-20961": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:09:32.188Z",
@@ -650,6 +877,28 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "CVE-2026-20961 (CVSS 7.2, high): incorrect authorization in Microsoft Entra Connect Sync lets an authorized attacker over the network elevate privileges. No exploitation or fix details stated."
+    }
+  },
+  "CVE-2026-64673": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:21:18.922Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "terraform",
+        "opentofu",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Terragrunt before 1.1.1: experimental IaC engine extracts ZIP archives from URLs in engine.source without size or file-count limits, allowing disk exhaustion DoS. Disabled by default; fixed in 1.1.1."
     }
   },
   "CVE-2026-64849": {
@@ -752,6 +1001,27 @@
       "summary": "CVE-2026-67534 affects FrontMCP (MCP framework) before 1.5.7. frontmcp install trusts unvalidated name/bundle fields in a fetched manifest, enabling path traversal and file overwrite, possibly code ex"
     }
   },
+  "CVE-2026-71860": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:21:16.908Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "unclear",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-71860 affects Kubeflow Model Registry before 0.3.11. Six model-transfer-job routes check the namespace parameter but act on jobNamespace or body namespace, and internal auth runs Kubernetes c"
+    }
+  },
   "CVE-2026-72635": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:09:41.480Z",
@@ -794,6 +1064,27 @@
       "summary": "MCP Atlassian (Jira/Confluence MCP server) before 0.22.0 fetches the icon_url parameter server-side without validation, enabling SSRF to internal or cloud-metadata endpoints. Patched in 0.22.0."
     }
   },
+  "CVE-2026-77624": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:21:11.655Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "privilege-escalation",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-77624 (CVSS 9.3) in Kargo: generic resource POST/PUT endpoints check only coarse create/update permission, then write Kubernetes RBAC using the server's privileged identity, enabling escalati"
+    }
+  },
   "CVE-2026-77631": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:09:10.089Z",
@@ -815,6 +1106,26 @@
       "summary": "CVE-2026-77631 (CVSS 9.3) affects SQLite MCP Server before 1.1.0. The create_table tool did not check for multiple statements, so an unauthenticated remote client over Streamable HTTP could append arb"
     }
   },
+  "CVE-2026-82297": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:21:20.324Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-82297 is a CWE-863 incorrect authorization issue in Elastic Cloud on Kubernetes (ECK), allowing information disclosure via misconfigured access control. CVSS 5.3 (medium). Matched term 'Kuber"
+    }
+  },
   "CVE-2026-87005": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:09:49.494Z",
@@ -834,6 +1145,28 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "linux-entra-sso Firefox extension before 1.10.2 uses a startsWith URL check, so look-alike origins can receive an Entra ID PRT SSO cookie after the victim grants host access. Fixed in 1.10.2."
+    }
+  },
+  "CVE-2026-87006": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:21:18.057Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "terraform",
+        "opentofu",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Terrapod (self-hosted platform for OpenTofu, Terraform, Pulumi, Ansible) before 1.2.3/1.3.3 lacks authorization on GPG-key routes; low-privileged users can alter the platform-wide trust store, enablin"
     }
   },
   "news:0b054bc52432000b": {
