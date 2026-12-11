@@ -1,4 +1,4 @@
-# Zero runtime npm dependencies; only GitHub Actions need updates. Cooldown as in job-hunt ADR 17.
+# Zero runtime npm dependencies; only GitHub Actions need updates, proposed after a 7-day cooldown (30 days for majors).
 version: 2
 updates:
   - package-ecosystem: github-actions

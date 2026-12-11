@@ -5,7 +5,7 @@ on:
     - cron: '7 4 * * *' # daily 04:07 UTC (05:07 CET / 06:07 CEST); the Claude judge runs at 06:52 Zürich
   push: # a change to the collector or its config collects once right away (bot commits touch only data/)
     branches: [main]
-    paths: ['src/**', 'watchlist.json', 'sources.json', '.github/workflows/collect.yml']
+    paths: ['src/**', 'watchlist.json', 'sources.json', 'profile.md', '.github/workflows/collect.yml']
   workflow_dispatch:
     inputs:
       days:
@@ -43,6 +43,18 @@ jobs:
           NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
           DAYS: ${{ inputs.days || '7' }}
         run: node --no-warnings src/collect.js --days "$DAYS"
+      # Dual-LLM judge. Without the ANTHROPIC_API_KEY secret both steps skip their LLM calls and
+      # data/inbox.json lists everything as pending judgment.
+      - name: Policy (privileged LLM, sees only profile.md)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PRIVILEGED_MODEL: ${{ vars.PRIVILEGED_MODEL }}
+        run: node --no-warnings src/policy.js
+      - name: Judge (quarantined LLM per finding + deterministic scorer)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          QUARANTINED_MODEL: ${{ vars.QUARANTINED_MODEL }}
+        run: node --no-warnings src/judge.js
       - name: Commit results
         env:
           PUSH_TOKEN: ${{ github.token }}
