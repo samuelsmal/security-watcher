@@ -27,9 +27,16 @@ async function main() {
   const apiKey = process.env.ANTHROPIC_API_KEY;
   if (!apiKey) return console.log(JSON.stringify({ policy: 'skipped: no ANTHROPIC_API_KEY' }));
   const model = process.env.PRIVILEGED_MODEL || 'claude-sonnet-5-5';
-  const { text } = await complete({ apiKey, model, system: PRIVILEGED_SYSTEM, user: `<profile>\n${profile}\n</profile>`, maxTokens: 3000 });
-  const raw = extractJson(text);
-  if (!raw) throw new Error('privileged LLM returned no JSON');
+  let raw = null;
+  try {
+    const { text } = await complete({ apiKey, model, system: PRIVILEGED_SYSTEM, user: `<profile>\n${profile}\n</profile>`, maxTokens: 3000 });
+    raw = extractJson(text);
+    if (!raw) throw new Error('privileged LLM returned no JSON');
+  } catch (err) {
+    // Keep scoring with the current (or default) policy; the judge still runs.
+    console.error(`policy not compiled, keeping current policy: ${String(err.message ?? err).slice(0, 400)}`);
+    return;
+  }
   const policy = validatePolicy({ ...raw, locked: false, profileHash: hash });
   await writeJson(POLICY, policy);
   console.log(JSON.stringify({ policy: 'compiled', profileHash: hash, model, thresholds: policy.thresholds }));

@@ -8,7 +8,6 @@ export async function complete({ apiKey, model, system, user, maxTokens = 800, f
   const body = {
     model,
     max_tokens: maxTokens,
-    temperature: 0,
     system: [{ type: 'text', text: system, cache_control: { type: 'ephemeral' } }],
     messages: [{ role: 'user', content: user }],
   };

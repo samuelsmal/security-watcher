@@ -3,8 +3,8 @@
 const UA = 'security-watch/0.1 (+personal security monitoring; low volume)';
 
 export class HttpError extends Error {
-  constructor(status, url) {
-    super(`HTTP ${status} for ${url}`);
+  constructor(status, url, detail = '') {
+    super(`HTTP ${status} for ${url}${detail ? `: ${detail}` : ''}`);
     this.status = status;
   }
 }
@@ -26,7 +26,10 @@ export async function request(url, { retries = 2, timeoutMs = 30_000, headers = 
           retryAfterMs: retryAfter > 0 ? retryAfter * 1000 : null,
         });
       }
-      if (!res.ok) throw Object.assign(new HttpError(res.status, url), { fatal: true });
+      if (!res.ok) {
+        const detail = (await res.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 300);
+        throw Object.assign(new HttpError(res.status, url, detail), { fatal: true });
+      }
       return res;
     } catch (err) {
       lastErr = err;
