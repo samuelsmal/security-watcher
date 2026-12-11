@@ -1,0 +1,18 @@
+{
+  "$comment": "RSS/Atom feeds for incident news. Items are kept only if they mention a watchlist term. A failing feed is logged in data/status.json and never fails the run.",
+  "feeds": [
+    { "name": "thehackernews", "url": "https://feeds.feedburner.com/TheHackersNews" },
+    { "name": "bleepingcomputer", "url": "https://www.bleepingcomputer.com/feed/" },
+    { "name": "krebs", "url": "https://krebsonsecurity.com/feed/" },
+    { "name": "securityweek", "url": "https://www.securityweek.com/feed/" },
+    { "name": "therecord", "url": "https://therecord.media/feed" },
+    { "name": "stepsecurity", "url": "https://www.stepsecurity.io/blog/rss.xml" },
+    { "name": "socket", "url": "https://socket.dev/api/blog/feed.atom" },
+    { "name": "wiz", "url": "https://www.wiz.io/feed/rss.xml" },
+    { "name": "github-blog-security", "url": "https://github.blog/security/feed/" },
+    { "name": "pypi-blog", "url": "https://blog.pypi.org/feed_rss_created.xml" },
+    { "name": "msrc-blog", "url": "https://msrc.microsoft.com/blog/feed" },
+    { "name": "hashicorp-security", "url": "https://discuss.hashicorp.com/c/security/52.rss" },
+    { "name": "kubernetes-blog", "url": "https://kubernetes.io/feed.xml" }
+  ]
+}

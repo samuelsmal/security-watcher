@@ -1,0 +1,10 @@
+# Zero runtime npm dependencies; only GitHub Actions need updates. Cooldown as in job-hunt ADR 17.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+      semver-major-days: 30

@@ -1,0 +1,16 @@
+{
+  "name": "security-watch",
+  "version": "0.1.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "Daily security watch: collectors write a JSON file database, a Claude scheduled task judges new findings",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "collect": "NODE_USE_ENV_PROXY=1 node --no-warnings src/collect.js",
+    "pending": "node src/pending.js",
+    "test": "node --test"
+  }
+}
