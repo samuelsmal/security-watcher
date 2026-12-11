@@ -18,7 +18,7 @@ Kubernetes/edge/IaC, Python/ML/agents). Same two-step shape as `job-hunt`.
 - **NVD CVE API 2.0**: new CVEs per `nvdKeywords`, kept only if the description matches a watchlist
   term. Optional `NVD_API_KEY` repository secret speeds this up (5 → 50 requests / 30 s).
 - **RSS/Atom feeds** (`sources.json`): The Hacker News, BleepingComputer, Krebs, SecurityWeek, The
-  Record, StepSecurity, Socket, Wiz, GitHub security blog, PyPI blog, MSRC blog, HashiCorp security
+  Record, StepSecurity, Socket, Wiz, GitHub security blog, PyPI blog, HashiCorp security
   category, Kubernetes blog. Items need a watchlist term in title or summary. This is how vendor
   breaches and supply-chain incidents (compromised PyPI releases, hijacked Actions, vendor hacks)
   are caught.
