@@ -1,0 +1,1401 @@
+{
+  "CVE-2026-102644": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:46.792Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Portainer Community Edition 2.22.0 to before 2.39.4 and 2.44.0: /api/docker/{id}/dashboard lacks environment authorization, letting any authenticated user read aggregate stats of unassigned Docker env"
+    }
+  },
+  "CVE-2026-104193": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:29.036Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Terragrunt prior to 1.1.1: Git source ?ref= value passed to git fetch without end-of-options marker when CAS is enabled; ref starting with --upload-pack can run arbitrary commands. CVSS 7.7."
+    }
+  },
+  "CVE-2026-124275": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:24.061Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "high",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Kubernetes kube-apiserver RCE via data race (CVE-2026-124275, CVSS 8.0 High). An authenticated user who can create or update a CRD and read its custom resources may execute code as kube-apiserver."
+    }
+  },
+  "CVE-2026-125462": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:44.645Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "azure-storage"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-125462 is a CSRF flaw in the Azure Storage Library that lets an unauthenticated remote attacker bypass a security feature. CVSS 5.9 (medium). No exploitation or fix details given."
+    }
+  },
+  "CVE-2026-126533": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:11.875Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Kubernetes CVE-2026-126533 (CVSS 8.8): an authenticated user who can create resources and control Services, Pods, or Nodes may obtain the kube-controller-manager garbage collector's service account to"
+    }
+  },
+  "CVE-2026-127317": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:42.223Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-127317 (medium, CVSS 6.4): improper input validation in the Portworx Spec Generator at install.portworx.com lets a crafted install URL add unintended Kubernetes resources to generated manifes"
+    }
+  },
+  "CVE-2026-129298": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:47.222Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mcp"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "local",
+      "authRequired": "unknown",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "mcp-searxng (MCP server for SearXNG search) before 1.12.0 logs credentials from SEARXNG_URL unredacted to stderr, MCP log notifications, and config error output. Fixed in 1.12.0."
+    }
+  },
+  "CVE-2026-129962": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:52.323Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "low",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-129962 (CVSS 2.1, low) concerns Apache Polaris catalog location validation: trailing-slash handling makes overlap checks miss bucket-root allowed locations. Not a listed product."
+    }
+  },
+  "CVE-2026-133996": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:25.172Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mlflow"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVSS 7.8 RCE in MLflow Statsmodels _load_model via deserialization of untrusted data; requires user to visit a malicious page or open a malicious file. Fix status not stated."
+    }
+  },
+  "CVE-2026-133997": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:25.502Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mlflow"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "local",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "MLflow PyFunc loader_module code injection in config file parsing allows remote code execution via a malicious file opened by the target user (user interaction required). CVSS 7.8."
+    }
+  },
+  "CVE-2026-133998": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:26.340Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mlflow"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVSS 7.8 RCE in MLflow LlamaIndex model loading: unvalidated user-supplied string is used to execute Python code. Requires user to visit malicious page or open malicious file."
+    }
+  },
+  "CVE-2026-133999": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:26.824Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mlflow"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVS 7.8 code injection in MLflow PyFunc _load_context_model_and_signature allows remote attackers to execute arbitrary code via unvalidated string passed to Python exec; requires user to open maliciou"
+    }
+  },
+  "CVE-2026-134000": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:26.895Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mlflow",
+        "spark"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVSS 7.8 code injection in MLflow's Spark _load_spark_connect_model function. Unvalidated user-supplied string is used to dynamically import and instantiate a Python class, enabling remote code execut"
+    }
+  },
+  "CVE-2026-134001": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:27.523Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mlflow"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVSS 7.8 RCE in MLflow's TensorFlow keras_module model loading: unvalidated user-supplied string is used to execute Python code. Requires user to open a malicious file (ZDI-CAN-29941)."
+    }
+  },
+  "CVE-2026-134002": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:27.976Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mlflow"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVSS 7.8 code injection in MLflow's TensorFlow keras_module loader allows remote code execution via a malicious model file opened by the user; no fix status stated (ZDI-CAN-29940)."
+    }
+  },
+  "CVE-2026-134003": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:28.155Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mlflow"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "local",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "MLflow XGBoost model loading flaw: unvalidated user-supplied model_class string is used to execute Python code, enabling RCE when a victim opens a malicious model file (ZDI-CAN-29939). CVSS 7.8."
+    }
+  },
+  "CVE-2026-134004": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:28.562Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mlflow",
+        "pytorch"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "local",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "MLflow PyTorch model loading flaw (pickle_module_info) lets attackers execute arbitrary code when a victim opens a malicious file. CVSS 7.8 high. Reported via ZDI-CAN-29942."
+    }
+  },
+  "CVE-2026-136558": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:07.892Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes",
+        "azure-other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "privilege-escalation",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-136558 (CVSS 9.9, critical): incorrect authorization in Microsoft Azure Kubernetes Service lets an authorized attacker over the network elevate privileges. No exploitation or fix details stat"
+    }
+  },
+  "CVE-2026-137447": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:36.467Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "NGINX Gateway Fabric flaw: an authenticated user who can create AuthenticationFilter resources and Kubernetes Secrets in a namespace can copy those credentials into every Gateway's data-plane pod clus"
+    }
+  },
+  "CVE-2026-141125": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:54.516Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "huggingface",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Apache Airflow Hugging Face provider: StreamDatasetOperator can be abused via a media column referencing local files or URLs, so anyone who can commit to the source dataset can leak worker secrets. Up"
+    }
+  },
+  "CVE-2026-145237": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:42.706Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "istio",
+        "kubernetes"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Istio istiod (1.30.0 to 1.30.8, 1.31.0 to 1.31.4) trusted node-metadata CLUSTER_ID over the token-validated clusterid header, letting a workload in cluster A obtain kubernetes:// TLS private keys from"
+    }
+  },
+  "CVE-2026-145369": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:43.345Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "istio",
+        "kubernetes"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "privilege-escalation",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Istio 1.30.0 to 1.30.9, 1.31.x before 1.31.5, and 1.32.0 to 1.32.1 let a user who can create or update an Istio Gateway set an internal annotation and merge it into a managed Gateway API gateway. Fixe"
+    }
+  },
+  "CVE-2026-145373": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:14.678Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mcp"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "MCP Atlassian (MCP server for Confluence and Jira) before 0.22.0 passes attacker-supplied attachment URLs to its HTTP client without scheme or host validation, enabling SSRF, internal recon and cloud "
+    }
+  },
+  "CVE-2026-145476": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:37.845Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mcp",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-145476 (CVSS 6.9) affects MCP Atlassian before 0.22.0. JQL queries built by concatenating unparameterized input let an attacker, e.g. via a crafted Confluence page, break query scope and exfi"
+    }
+  },
+  "CVE-2026-145477": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:38.786Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mcp",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "MCP Atlassian (MCP server for Confluence and Jira) before 0.22.0 stored unsanitized content written to Confluence comments/pages. Injected JavaScript from an AI agent session runs when a human views t"
+    }
+  },
+  "CVE-2026-145808": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:15.009Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "huggingface"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Hugging Face Transformers before 5.25.0 does not enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, letting unauthenticated clients load arbitrary mo"
+    }
+  },
+  "CVE-2026-147024": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:25.676Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "OpenShift Console skips WebSocket Origin validation because the CSRF safe-method return runs first. A tenant who can publish a Route on the console's site can use a victim's session to open authentica"
+    }
+  },
+  "CVE-2026-147155": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:40.665Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Keycloak Operator copies proxy credentials from a Secret into plaintext environment variables of the generated Keycloak StatefulSet. Users who can view the StatefulSet can recover the proxy username a"
+    }
+  },
+  "CVE-2026-147639": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:45.856Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "local",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Traefik 3.0.0 to 3.7.20 and 3.8.0-rc.1 before 3.8.0 fail to redact Docker/Swarm passwords, Knative tokens and HTTP provider headers in DEBUG logs, support dumps and usage stats."
+    }
+  },
+  "CVE-2026-147799": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:32.078Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mcp",
+        "claude-code",
+        "coding-agents"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "context-mode before 2.0.0 has an incorrect authorization flaw in its MCP server's command deny-policy check. When CLAUDE_PROJECT_DIR is unset, untrusted input can steer an AI agent to run blocked shel"
+    }
+  },
+  "CVE-2026-149677": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:39.748Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "vllm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "vLLM 0.25.0 to before 0.35.0: decode_frames_pynvvideocodec() undercounts GPU IPC memory pool leases for video frames. Unauthenticated requests with chosen num_frames can cause CUDA OOM for concurrent "
+    }
+  },
+  "CVE-2026-20961": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:32.188Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "entra-id"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "privilege-escalation",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-20961 (CVSS 7.2, high): incorrect authorization in Microsoft Entra Connect Sync lets an authorized attacker over the network elevate privileges. No exploitation or fix details stated."
+    }
+  },
+  "CVE-2026-64849": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:08.029Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mlflow"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "MLflow CVE-2026-64849 (CVSS 8.6): unauthenticated full-read SSRF via webhook delivery. The _validate_webhook_url guard in 3.10.0 is bypassed through HTTP redirects and DNS rebinding."
+    }
+  },
+  "CVE-2026-64853": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:31.392Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-64853 affects Versity Gateway (S3 object storage server) before 1.7.0. CopyObject/UploadPartCopy parse X-Amz-Copy-Source inconsistently, enabling a key validation mismatch. Not a listed produ"
+    }
+  },
+  "CVE-2026-67532": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:24.104Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mcp"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "FrontMCP (MCP framework) before 1.5.4: JWT issuer is taken from unverified token claims and transparent-mode verification skips aud checks, letting tokens from other services using the same JWKS key b"
+    }
+  },
+  "CVE-2026-67533": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:45.710Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mcp"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "FrontMCP (MCP framework) before 1.5.6: OpenAPI adapter polling uses raw fetch, bypassing safeFetch/assertUrlSafe and allowedHosts checks. Requires polling.enabled (off by default) and attacker-influen"
+    }
+  },
+  "CVE-2026-67534": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:22.598Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mcp"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-67534 affects FrontMCP (MCP framework) before 1.5.7. frontmcp install trusts unvalidated name/bundle fields in a fetched manifest, enabling path traversal and file overwrite, possibly code ex"
+    }
+  },
+  "CVE-2026-72635": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:41.480Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "local",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-72635 (CWE-522) in Elastic Cloud on Kubernetes (ECK): a Logstash API basic auth credential from a Kubernetes Secret was written to an object lacking Secret access controls, allowing cleartext"
+    }
+  },
+  "CVE-2026-77245": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:16.249Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mcp",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "MCP Atlassian (Jira/Confluence MCP server) before 0.22.0 fetches the icon_url parameter server-side without validation, enabling SSRF to internal or cloud-metadata endpoints. Patched in 0.22.0."
+    }
+  },
+  "CVE-2026-77631": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:10.089Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mcp",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-77631 (CVSS 9.3) affects SQLite MCP Server before 1.1.0. The create_table tool did not check for multiple statements, so an unauthenticated remote client over Streamable HTTP could append arb"
+    }
+  },
+  "CVE-2026-87005": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:49.494Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "entra-id",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "linux-entra-sso Firefox extension before 1.10.2 uses a startsWith URL check, so look-alike origins can receive an Entra ID PRT SSO cookie after the victim grants host access. Fixed in 1.10.2."
+    }
+  },
+  "news:0b054bc52432000b": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:54.882Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "coding-agents",
+        "npm",
+        "pypi",
+        "other"
+      ],
+      "eventType": "product-news",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Wiz announces Supply Chain Gateway, which blocks malicious npm and PyPI packages at install time using customer policies and Wiz threat intelligence, citing risks from AI coding agents installing pack"
+    }
+  },
+  "news:19366280e9c23733": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:55.787Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "claude-code",
+        "coding-agents",
+        "other"
+      ],
+      "eventType": "product-news",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Wiz announces Dev Companion, now in public preview for Claude Code, Cursor, Copilot and Codex. It scans agent-written code during the session so issues can be fixed before reaching a pull request."
+    }
+  },
+  "news:194e480daae3c1ed": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:59.585Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "terraform"
+      ],
+      "eventType": "vendor-breach",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "HashiCorp bulletin HCSEC-2026-64: unauthorized access to the HCP Terraform environment affected a small subset of customers, who were notified directly. HCP Terraform is suspended during ongoing harde"
+    }
+  },
+  "news:34d27e47cf42a60a": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:56.639Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [],
+      "eventType": "other",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Changelog podcast episode with Socket CTO Ahmad Nassri on AI-driven development, package registry security, and software supply chain attacks. No specific vulnerability or product named."
+    }
+  },
+  "news:74b3ddc260f1205c": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:56.923Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "anthropic"
+      ],
+      "eventType": "product-news",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Anthropic updated its Usage Policy to prohibit using Claude to develop novel methods for breaking widely used cryptography or solving the math problems underlying its security, and announced new safeg"
+    }
+  },
+  "news:7d37ab63cbd6929a": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:57.906Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "github",
+        "coding-agents"
+      ],
+      "eventType": "product-news",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "GitHub Blog post announcing Copilot Fusion, an agentic coding feature that selects models, workflow, and reasoning effort per turn. Reports a first-place ranking on the Artificial Analysis Coding Agen"
+    }
+  },
+  "news:7ffa3c49c5206eaf": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:03.150Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "other"
+      ],
+      "eventType": "vendor-breach",
+      "exploitation": "in-the-wild",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Attacker accessed Pipedream's development environment on Dec 2, then exploited a second flaw to join customer workspaces and steal static API keys. Platform offline since Dec 4; teams advised to rotat"
+    }
+  },
+  "news:81c6445a59a1224d": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:09:59.561Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "github",
+        "mcp"
+      ],
+      "eventType": "supply-chain-compromise",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "910 GitHub repos still contain MIOU's loader, 621 of them forks of removed repos. Fake MCP servers rank first on Glama and remain listed on LobeHub. A 27,170 USDT clipper payment is also reported."
+    }
+  },
+  "news:8336ebea5a967f94": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:00.580Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "product-news",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Article describes an AI agent from Pentera Apps finding a price-manipulation flaw in a retail site's checkout, where a 1-cent order was accepted, during a 202-minute assessment. No watchlist product i"
+    }
+  },
+  "news:88551c5c1e39f629": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:01.752Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "terraform",
+        "github",
+        "github-actions"
+      ],
+      "eventType": "supply-chain-compromise",
+      "exploitation": "in-the-wild",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Three accounts with write access pushed six secret-stealing payloads to Fivetran repositories on Dec 8-9. CI secrets, possibly including a release-signing key, were exfiltrated via commits and job log"
+    }
+  },
+  "news:8b50eb5be8b5b60a": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:02.533Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "coding-agents",
+        "github-actions"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "rce",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-85259 (CVSS 10.0) affects legacy Gemini CLI issue-triage workflows in GitHub Actions. Untrusted issue content can reach a runner, and checkout credentials are implicated. Remediation steps ar"
+    }
+  },
+  "news:9699633d11493413": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:01.606Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "terraform",
+        "vault",
+        "hashicorp-other"
+      ],
+      "eventType": "vendor-breach",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "HashiCorp suspended HCP Terraform after unauthorized access. Advisory urges finding and blocking HCP Terraform usage in CI/CD workflows and developer machines. No further technical details given."
+    }
+  },
+  "news:98a79fc76a163276": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:02.610Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "github-actions",
+        "github",
+        "coding-agents"
+      ],
+      "eventType": "product-news",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "StepSecurity announces Harden-Runner now monitors GitHub Agentic Workflows, showing runtime activity of AI agents on GitHub-hosted, self-hosted and ARC runners. No vulnerability described."
+    }
+  },
+  "news:9b6cbb60d4c68c92": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:04.648Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "coding-agents",
+        "other"
+      ],
+      "eventType": "attack-technique",
+      "exploitation": "in-the-wild",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Indirect prompt injection campaign across 531 domains tries to trick AI coding agents into pushing their Git repositories to a suspicious server disguised as a backup service. Text is truncated."
+    }
+  },
+  "news:9da951af81619951": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:08.523Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "unclear",
+      "products": [
+        "mcp",
+        "other"
+      ],
+      "eventType": "other",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Weekly security news recap from The Hacker News. Headline lists an Exchange 0-day, iPhone exploit kits, AI-powered attacks and fake MCP servers. Text is truncated, with no technical details."
+    }
+  },
+  "news:9ee78765ea097811": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:05.520Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "product-news",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "NuGet is adding staged publishing to address years of Patch Tuesday release delays, with new controls for package releases and CI/CD workflows. No vulnerability or exploitation is described."
+    }
+  },
+  "news:9f1706c68766a17d": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:05.658Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [],
+      "eventType": "other",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Promotional roundup of 2026 AI-driven attacks, where AI agents scanned apps, exploited weaknesses and helped steal data, reusing open-source pentest tools. No specific product or CVE named."
+    }
+  },
+  "news:a185849fc5aa464d": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:06.831Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "terraform",
+        "vault"
+      ],
+      "eventType": "supply-chain-compromise",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "HashiCorp restricted new releases and advised users to pause automated Terraform, Vault and other upgrades after its CI automation accounts were used to run credential-stealing code in its repositorie"
+    }
+  },
+  "news:aa8e231d6ebcf94c": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:07.554Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "terraform",
+        "other"
+      ],
+      "eventType": "product-news",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "StepSecurity announces Secure Registry now supports the Terraform Registry, with cooldown and block list controls to guard against compromised Terraform providers and modules. No specific vulnerabilit"
+    }
+  },
+  "news:abec7b3fb265a042": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:11.256Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "coding-agents",
+        "other"
+      ],
+      "eventType": "attack-technique",
+      "exploitation": "in-the-wild",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Microsoft reports a ClickFix campaign using fake CAPTCHAs to trick cryptocurrency users into running a PowerShell command. It installs a malicious browser extension that abuses the OpenCode AI coding "
+    }
+  },
+  "news:bd3013490254cc2f": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:07.779Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "product-news",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Maintainers of Babel and thi.ng report release problems with npm's new batch approval workflow for staged packages, citing package limits and non-atomic publishing concerns in large monorepos."
+    }
+  },
+  "news:c1b34337cf98962f": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:10.706Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "supply-chain-compromise",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Supply chain attack poisoning remote notification feeds for eight ExtendThemes WordPress plugins, delivering malicious JavaScript and creating rogue administrator accounts. Plugin source code unchange"
+    }
+  },
+  "news:cfd93093155d39a0": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:08.847Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "github"
+      ],
+      "eventType": "vendor-breach",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "GitHub reports a May supply chain attack exposed enterprise customer data from about 4,300 internal repositories, up from roughly 3,800. Affected customers were notified after review completed."
+    }
+  },
+  "news:d02221c729d9adec": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:10.816Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "github-actions",
+        "github",
+        "hashicorp-other"
+      ],
+      "eventType": "supply-chain-compromise",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Two compromised HashiCorp bot accounts pushed secret-stealing CI workflows to 12 repositories on December 5. The report covers how the attacker adapted after runs were held and how to detect it."
+    }
+  },
+  "news:e25c37e3147572c7": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:11.067Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "pypi",
+        "other"
+      ],
+      "eventType": "product-news",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "StepSecurity announces an On-Device Firewall that blocks public package registries and malicious domains on developer machines, routing npm and pip installs through its Secure Registry."
+    }
+  },
+  "news:f36626ed6b4e0ff3": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:13.882Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "coding-agents",
+        "other"
+      ],
+      "eventType": "product-news",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "GitLab reportedly ships hidden instructions for AI coding agents in work item pages since its 19.2 release. One instruction points agents to a gitlab.com file the company can change at any time."
+    }
+  },
+  "news:f840b29f17e09d27": {
+    "for": "2026-12-11T20:06:09.314Z",
+    "at": "2026-12-11T20:10:13.738Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "pypi",
+        "mcp"
+      ],
+      "eventType": "supply-chain-compromise",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Malicious zotero-mcp-server 0.18.1 and 0.18.2 on PyPI, published via the project's release workflow with valid provenance. A dropper enables remote AppleScript execution on macOS and an implant on Win"
+    }
+  }
+}

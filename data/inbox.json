@@ -1,0 +1,2323 @@
+{
+  "generatedAt": "2026-12-11T20:09:05.903Z",
+  "collector": {
+    "lastRun": "2026-12-11T20:06:09.314Z",
+    "failingSources": []
+  },
+  "policy": {
+    "profileHash": "b7068034944071d1",
+    "thresholds": {
+      "alert": 9,
+      "watch": 4
+    }
+  },
+  "counts": {
+    "alert": 13,
+    "watch": 22,
+    "ignore": 33,
+    "pending": 16
+  },
+  "alert": [
+    {
+      "id": "news:abec7b3fb265a042",
+      "kind": "incident",
+      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+      "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T10:45:54.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "alert",
+      "score": 21,
+      "reasons": [
+        "affects coding-agents",
+        "exploited in the wild",
+        "new attack technique",
+        "credentials or secrets at risk",
+        "network, no authentication"
+      ],
+      "eventType": "attack-technique",
+      "products": [
+        "coding-agents",
+        "other"
+      ],
+      "summary": "Microsoft reports a ClickFix campaign using fake CAPTCHAs to trick cryptocurrency users into running a PowerShell command. It installs a malicious browser extension that abuses the OpenCode AI coding ",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:11.256Z"
+    },
+    {
+      "id": "news:88551c5c1e39f629",
+      "kind": "incident",
+      "title": "Six Payloads, No Outside Server: How CI Secrets, Likely Including a Release-Signing Key, Left Fivetran's Terraform Provider Through GitHub",
+      "url": "https://www.stepsecurity.io/blog/fivetran-ci-secret-theft-timeline",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T09:12:48.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "alert",
+      "score": 19,
+      "reasons": [
+        "affects terraform, github, github-actions",
+        "exploited in the wild",
+        "supply-chain compromise",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "supply-chain-compromise",
+      "products": [
+        "terraform",
+        "github",
+        "github-actions"
+      ],
+      "summary": "Three accounts with write access pushed six secret-stealing payloads to Fivetran repositories on Dec 8-9. CI secrets, possibly including a release-signing key, were exfiltrated via commits and job log",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:01.752Z"
+    },
+    {
+      "id": "news:9b6cbb60d4c68c92",
+      "kind": "incident",
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-08T16:41:03.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "alert",
+      "score": 18,
+      "reasons": [
+        "affects coding-agents",
+        "exploited in the wild",
+        "new attack technique",
+        "network, no authentication"
+      ],
+      "eventType": "attack-technique",
+      "products": [
+        "coding-agents",
+        "other"
+      ],
+      "summary": "Indirect prompt injection campaign across 531 domains tries to trick AI coding agents into pushing their Git repositories to a suspicious server disguised as a backup service. Text is truncated.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:04.648Z"
+    },
+    {
+      "id": "news:7ffa3c49c5206eaf",
+      "kind": "incident",
+      "title": "Pipedream Security Incident: Development Environment Breach, Stolen API Keys, and a Full Platform Shutdown",
+      "url": "https://www.stepsecurity.io/blog/pipedream-security-incident",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T04:22:23.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "alert",
+      "score": 14,
+      "reasons": [
+        "affects npm",
+        "exploited in the wild",
+        "vendor breach",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "vendor-breach",
+      "products": [
+        "npm",
+        "other"
+      ],
+      "summary": "Attacker accessed Pipedream's development environment on Dec 2, then exploited a second flaw to join customer workspaces and steal static API keys. Platform offline since Dec 4; teams advised to rotat",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:03.150Z"
+    },
+    {
+      "id": "news:f840b29f17e09d27",
+      "kind": "incident",
+      "title": "zotero-mcp-server Compromised: Malicious 0.18.1 and 0.18.2 Releases Target macOS and Windows MCP Users",
+      "url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T21:49:13.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "alert",
+      "score": 13,
+      "reasons": [
+        "affects pypi, mcp",
+        "supply-chain compromise",
+        "remote code execution",
+        "network, no authentication"
+      ],
+      "eventType": "supply-chain-compromise",
+      "products": [
+        "pypi",
+        "mcp"
+      ],
+      "summary": "Malicious zotero-mcp-server 0.18.1 and 0.18.2 on PyPI, published via the project's release workflow with valid provenance. A dropper enables remote AppleScript execution on macOS and an implant on Win",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:13.738Z"
+    },
+    {
+      "id": "CVE-2026-64849",
+      "kind": "vulnerability",
+      "title": "MLflow: Unauthenticated full-read SSRF in webhook delivery: _validate_webhook_url bypassed via unvalidated HTTP redirects (and DNS rebinding)",
+      "url": "https://github.com/advisories/GHSA-7gwp-5pfp-969j",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [
+        "pip:mlflow"
+      ],
+      "cvss": 8.6,
+      "severity": "high",
+      "kev": true,
+      "malware": false,
+      "published": "2026-08-17T21:58:51Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "alert",
+      "score": 11.3,
+      "reasons": [
+        "affects mlflow",
+        "known exploited (CISA KEV)",
+        "CVSS 8.6",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mlflow"
+      ],
+      "summary": "MLflow CVE-2026-64849 (CVSS 8.6): unauthenticated full-read SSRF via webhook delivery. The _validate_webhook_url guard in 3.10.0 is bypassed through HTTP redirects and DNS rebinding.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:08.029Z"
+    },
+    {
+      "id": "news:d02221c729d9adec",
+      "kind": "incident",
+      "title": "Seven Payloads in 80 Minutes: How the HashiCorp CI Attacker Adapted When Their Workflows Were Held",
+      "url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-09T14:29:39.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "alert",
+      "score": 10,
+      "reasons": [
+        "affects github-actions, github, hashicorp-other",
+        "supply-chain compromise",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "supply-chain-compromise",
+      "products": [
+        "github-actions",
+        "github",
+        "hashicorp-other"
+      ],
+      "summary": "Two compromised HashiCorp bot accounts pushed secret-stealing CI workflows to 12 repositories on December 5. The report covers how the attacker adapted after runs were held and how to detect it.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:10.816Z"
+    },
+    {
+      "id": "news:a185849fc5aa464d",
+      "kind": "incident",
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-08T08:48:17.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "alert",
+      "score": 10,
+      "reasons": [
+        "affects terraform, vault",
+        "supply-chain compromise",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "supply-chain-compromise",
+      "products": [
+        "terraform",
+        "vault"
+      ],
+      "summary": "HashiCorp restricted new releases and advised users to pause automated Terraform, Vault and other upgrades after its CI automation accounts were used to run credential-stealing code in its repositorie",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:06.831Z"
+    },
+    {
+      "id": "news:81c6445a59a1224d",
+      "kind": "incident",
+      "title": "MIOU After Disclosure: 910 Live Malicious Repos, Fake MCP Servers Back at #1, and a 27,170 USDT Clipper Payment",
+      "url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T17:16:56.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "alert",
+      "score": 10,
+      "reasons": [
+        "affects github, mcp",
+        "supply-chain compromise",
+        "network, no authentication"
+      ],
+      "eventType": "supply-chain-compromise",
+      "products": [
+        "github",
+        "mcp"
+      ],
+      "summary": "910 GitHub repos still contain MIOU's loader, 621 of them forks of removed repos. Fake MCP servers rank first on Glama and remain listed on LobeHub. A 27,170 USDT clipper payment is also reported.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:59.561Z"
+    },
+    {
+      "id": "CVE-2026-67534",
+      "kind": "vulnerability",
+      "title": "CVE-2026-67534: FrontMCP is a TypeScript-first framework for the Model Context Protocol (MCP). Prior to 1.5.7, frontmcp install reads a fetched package's *.manifest.json without validating its name a…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67534",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": 8.4,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T20:18:11.440Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "alert",
+      "score": 10,
+      "reasons": [
+        "affects mcp",
+        "CVSS 8.4",
+        "remote code execution",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mcp"
+      ],
+      "summary": "CVE-2026-67534 affects FrontMCP (MCP framework) before 1.5.7. frontmcp install trusts unvalidated name/bundle fields in a fetched manifest, enabling path traversal and file overwrite, possibly code ex",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:22.598Z"
+    },
+    {
+      "id": "news:9699633d11493413",
+      "kind": "incident",
+      "title": "HCP Terraform Unauthorized Access: Find and Block HashiCorp Cloud Usage in CI/CD and on Developer Machines",
+      "url": "https://www.stepsecurity.io/blog/hcp-terraform-unauthorized-access-find-and-block-hashicorp-cloud-usage",
+      "areas": [
+        "k8s-edge-iac",
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T06:15:26.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "alert",
+      "score": 9,
+      "reasons": [
+        "affects terraform, vault, hashicorp-other",
+        "vendor breach"
+      ],
+      "eventType": "vendor-breach",
+      "products": [
+        "terraform",
+        "vault",
+        "hashicorp-other"
+      ],
+      "summary": "HashiCorp suspended HCP Terraform after unauthorized access. Advisory urges finding and blocking HCP Terraform usage in CI/CD workflows and developer machines. No further technical details given.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:01.606Z"
+    },
+    {
+      "id": "news:194e480daae3c1ed",
+      "kind": "incident",
+      "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems (Updated: December 11, 2026)",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T18:51:49.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "alert",
+      "score": 9,
+      "reasons": [
+        "affects terraform",
+        "vendor breach"
+      ],
+      "eventType": "vendor-breach",
+      "products": [
+        "terraform"
+      ],
+      "summary": "HashiCorp bulletin HCSEC-2026-64: unauthorized access to the HCP Terraform environment affected a small subset of customers, who were notified directly. HCP Terraform is suspended during ongoing harde",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:59.585Z"
+    },
+    {
+      "id": "CVE-2026-77631",
+      "kind": "vulnerability",
+      "title": "CVE-2026-77631: SQLite MCP Server is a Model Context Protocol server that provides SQLite database operations over stdio or Streamable HTTP. Prior to 1.1.0, the create_table tool passed user-supplied…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77631",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": 9.3,
+      "severity": "critical",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-08T22:19:39.310Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "alert",
+      "score": 9,
+      "reasons": [
+        "affects mcp",
+        "CVSS 9.3",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mcp",
+        "other"
+      ],
+      "summary": "CVE-2026-77631 (CVSS 9.3) affects SQLite MCP Server before 1.1.0. The create_table tool did not check for multiple statements, so an unauthenticated remote client over Streamable HTTP could append arb",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:10.089Z"
+    }
+  ],
+  "watch": [
+    {
+      "id": "CVE-2026-137447",
+      "kind": "vulnerability",
+      "title": "CVE-2026-137447: Description A vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with permission to create AuthenticationFilter resources and Kubernetes Secrets in a namespace…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137447",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 7.1,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-09T15:56:13.563Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 7,
+      "reasons": [
+        "affects kubernetes",
+        "CVSS 7.1",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "summary": "NGINX Gateway Fabric flaw: an authenticated user who can create AuthenticationFilter resources and Kubernetes Secrets in a namespace can copy those credentials into every Gateway's data-plane pod clus",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:36.467Z"
+    },
+    {
+      "id": "CVE-2026-124275",
+      "kind": "vulnerability",
+      "title": "kube-apiserver remote code execution via data race",
+      "url": "https://github.com/kubernetes/kubernetes/issues/144789",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 8,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-08T16:28:26.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 7,
+      "reasons": [
+        "affects kubernetes",
+        "CVSS 8",
+        "remote code execution"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "kubernetes"
+      ],
+      "summary": "Kubernetes kube-apiserver RCE via data race (CVE-2026-124275, CVSS 8.0 High). An authenticated user who can create or update a CRD and read its custom resources may execute code as kube-apiserver.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:24.061Z"
+    },
+    {
+      "id": "CVE-2026-145373",
+      "kind": "vulnerability",
+      "title": "CVE-2026-145373: MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, attachment download/fetch tools pass attacker-supplied a…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145373",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T16:18:03.413Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 7,
+      "reasons": [
+        "affects mcp",
+        "CVSS 8.7",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mcp"
+      ],
+      "summary": "MCP Atlassian (MCP server for Confluence and Jira) before 0.22.0 passes attacker-supplied attachment URLs to its HTTP client without scheme or host validation, enabling SSRF, internal recon and cloud ",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:14.678Z"
+    },
+    {
+      "id": "CVE-2026-126533",
+      "kind": "vulnerability",
+      "title": "crafted owner references can disclose the garbage collector's service account token",
+      "url": "https://github.com/kubernetes/kubernetes/issues/144790",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 8.8,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-08T16:28:27.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 7,
+      "reasons": [
+        "affects kubernetes",
+        "CVSS 8.8",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "kubernetes"
+      ],
+      "summary": "Kubernetes CVE-2026-126533 (CVSS 8.8): an authenticated user who can create resources and control Services, Pods, or Nodes may obtain the kube-controller-manager garbage collector's service account to",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:11.875Z"
+    },
+    {
+      "id": "CVE-2026-134002",
+      "kind": "vulnerability",
+      "title": "CVE-2026-134002: MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of M…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134002",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [],
+      "cvss": 7.8,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T19:20:34.903Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 6.7,
+      "reasons": [
+        "affects mlflow",
+        "CVSS 7.8",
+        "remote code execution",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mlflow"
+      ],
+      "summary": "CVSS 7.8 code injection in MLflow's TensorFlow keras_module loader allows remote code execution via a malicious model file opened by the user; no fix status stated (ZDI-CAN-29940).",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:27.976Z"
+    },
+    {
+      "id": "CVE-2026-134001",
+      "kind": "vulnerability",
+      "title": "CVE-2026-134001: MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of M…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134001",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [],
+      "cvss": 7.8,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T19:20:34.690Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 6.7,
+      "reasons": [
+        "affects mlflow",
+        "CVSS 7.8",
+        "remote code execution",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mlflow"
+      ],
+      "summary": "CVSS 7.8 RCE in MLflow's TensorFlow keras_module model loading: unvalidated user-supplied string is used to execute Python code. Requires user to open a malicious file (ZDI-CAN-29941).",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:27.523Z"
+    },
+    {
+      "id": "CVE-2026-134000",
+      "kind": "vulnerability",
+      "title": "CVE-2026-134000: MLflow Spark _load_spark_connect_model Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installati…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134000",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [],
+      "cvss": 7.8,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T19:20:34.487Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 6.7,
+      "reasons": [
+        "affects mlflow, spark",
+        "CVSS 7.8",
+        "remote code execution",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mlflow",
+        "spark"
+      ],
+      "summary": "CVSS 7.8 code injection in MLflow's Spark _load_spark_connect_model function. Unvalidated user-supplied string is used to dynamically import and instantiate a Python class, enabling remote code execut",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:26.895Z"
+    },
+    {
+      "id": "CVE-2026-133999",
+      "kind": "vulnerability",
+      "title": "CVE-2026-133999: MLflow PyFunc _load_context_model_and_signature Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected i…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133999",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [],
+      "cvss": 7.8,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T19:20:34.293Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 6.7,
+      "reasons": [
+        "affects mlflow",
+        "CVSS 7.8",
+        "remote code execution",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mlflow"
+      ],
+      "summary": "CVS 7.8 code injection in MLflow PyFunc _load_context_model_and_signature allows remote attackers to execute arbitrary code via unvalidated string passed to Python exec; requires user to open maliciou",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:26.824Z"
+    },
+    {
+      "id": "CVE-2026-133998",
+      "kind": "vulnerability",
+      "title": "CVE-2026-133998: MLflow LlamaIndex load_model Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLf…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133998",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [],
+      "cvss": 7.8,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T19:20:34.103Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 6.7,
+      "reasons": [
+        "affects mlflow",
+        "CVSS 7.8",
+        "remote code execution",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mlflow"
+      ],
+      "summary": "CVSS 7.8 RCE in MLflow LlamaIndex model loading: unvalidated user-supplied string is used to execute Python code. Requires user to visit malicious page or open malicious file.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:26.340Z"
+    },
+    {
+      "id": "CVE-2026-133996",
+      "kind": "vulnerability",
+      "title": "CVE-2026-133996: MLflow Statsmodels _load_model Deserialization of Untrusted Data Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133996",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [],
+      "cvss": 7.8,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T19:20:33.727Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 6.7,
+      "reasons": [
+        "affects mlflow",
+        "CVSS 7.8",
+        "remote code execution",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mlflow"
+      ],
+      "summary": "CVSS 7.8 RCE in MLflow Statsmodels _load_model via deserialization of untrusted data; requires user to visit a malicious page or open a malicious file. Fix status not stated.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:25.172Z"
+    },
+    {
+      "id": "CVE-2026-145808",
+      "kind": "vulnerability",
+      "title": "CVE-2026-145808: Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated client…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145808",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-06T19:16:56.627Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 6.7,
+      "reasons": [
+        "affects huggingface",
+        "CVSS 8.7",
+        "remote code execution",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "huggingface"
+      ],
+      "summary": "Hugging Face Transformers before 5.25.0 does not enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, letting unauthenticated clients load arbitrary mo",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:15.009Z"
+    },
+    {
+      "id": "news:cfd93093155d39a0",
+      "kind": "incident",
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-11T12:00:03.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 6,
+      "reasons": [
+        "affects github",
+        "vendor breach"
+      ],
+      "eventType": "vendor-breach",
+      "products": [
+        "github"
+      ],
+      "summary": "GitHub reports a May supply chain attack exposed enterprise customer data from about 4,300 internal repositories, up from roughly 3,800. Affected customers were notified after review completed.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:08.847Z"
+    },
+    {
+      "id": "news:8b50eb5be8b5b60a",
+      "kind": "incident",
+      "title": "CVE-2026-85259: Gemini CLI Triage Flaw Lets Issue Authors Run Code in GitHub Actions",
+      "url": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T17:16:56.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 6,
+      "reasons": [
+        "affects coding-agents, github-actions",
+        "credentials or secrets at risk",
+        "remote code execution"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "coding-agents",
+        "github-actions"
+      ],
+      "summary": "CVE-2026-85259 (CVSS 10.0) affects legacy Gemini CLI issue-triage workflows in GitHub Actions. Untrusted issue content can reach a runner, and checkout credentials are implicated. Remediation steps ar",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:02.533Z"
+    },
+    {
+      "id": "CVE-2026-136558",
+      "kind": "vulnerability",
+      "title": "CVE-2026-136558: Incorrect authorization in Microsoft Azure Kubernetes Service allows an authorized attacker to elevate privileges over a network.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136558",
+      "areas": [
+        "azure-databricks",
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 9.9,
+      "severity": "critical",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-08T18:22:37.113Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 6,
+      "reasons": [
+        "affects kubernetes, azure-other",
+        "CVSS 9.9"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "kubernetes",
+        "azure-other"
+      ],
+      "summary": "CVE-2026-136558 (CVSS 9.9, critical): incorrect authorization in Microsoft Azure Kubernetes Service lets an authorized attacker over the network elevate privileges. No exploitation or fix details stat",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:07.892Z"
+    },
+    {
+      "id": "CVE-2026-134004",
+      "kind": "vulnerability",
+      "title": "CVE-2026-134004: MLflow PyTorch pickle_module_info Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations o…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134004",
+      "areas": [
+        "azure-databricks",
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": 7.8,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T19:20:35.870Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 4.7,
+      "reasons": [
+        "affects mlflow, pytorch",
+        "CVSS 7.8",
+        "remote code execution"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mlflow",
+        "pytorch"
+      ],
+      "summary": "MLflow PyTorch model loading flaw (pickle_module_info) lets attackers execute arbitrary code when a victim opens a malicious file. CVSS 7.8 high. Reported via ZDI-CAN-29942.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:28.562Z"
+    },
+    {
+      "id": "CVE-2026-134003",
+      "kind": "vulnerability",
+      "title": "CVE-2026-134003: MLflow XGBoost model_class Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflo…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134003",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [],
+      "cvss": 7.8,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T19:20:35.410Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 4.7,
+      "reasons": [
+        "affects mlflow",
+        "CVSS 7.8",
+        "remote code execution"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mlflow"
+      ],
+      "summary": "MLflow XGBoost model loading flaw: unvalidated user-supplied model_class string is used to execute Python code, enabling RCE when a victim opens a malicious model file (ZDI-CAN-29939). CVSS 7.8.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:28.155Z"
+    },
+    {
+      "id": "CVE-2026-133997",
+      "kind": "vulnerability",
+      "title": "CVE-2026-133997: MLflow PyFunc Model loader_module Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations o…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133997",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [],
+      "cvss": 7.8,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T19:20:33.920Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 4.7,
+      "reasons": [
+        "affects mlflow",
+        "CVSS 7.8",
+        "remote code execution"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mlflow"
+      ],
+      "summary": "MLflow PyFunc loader_module code injection in config file parsing allows remote code execution via a malicious file opened by the target user (user interaction required). CVSS 7.8.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:25.502Z"
+    },
+    {
+      "id": "CVE-2026-20961",
+      "kind": "vulnerability",
+      "title": "CVE-2026-20961: Incorrect authorization in Microsoft Entra Connect Sync allows an authorized attacker to elevate privileges over a network.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20961",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [],
+      "cvss": 7.2,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-08T18:24:18.510Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 4,
+      "reasons": [
+        "affects entra-id",
+        "CVSS 7.2"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "entra-id"
+      ],
+      "summary": "CVE-2026-20961 (CVSS 7.2, high): incorrect authorization in Microsoft Entra Connect Sync lets an authorized attacker over the network elevate privileges. No exploitation or fix details stated.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:32.188Z"
+    },
+    {
+      "id": "CVE-2026-147799",
+      "kind": "vulnerability",
+      "title": "CVE-2026-147799: context-mode before 2.0.0 contains an incorrect authorization vulnerability in the command deny policy check of its MCP server that allows untrusted input steering the AI agent to ex…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147799",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": 7.2,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-09T15:56:17.593Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 4,
+      "reasons": [
+        "affects mcp, claude-code, coding-agents",
+        "CVSS 7.2"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mcp",
+        "claude-code",
+        "coding-agents"
+      ],
+      "summary": "context-mode before 2.0.0 has an incorrect authorization flaw in its MCP server's command deny-policy check. When CLAUDE_PROJECT_DIR is unset, untrusted input can steer an AI agent to run blocked shel",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:32.078Z"
+    },
+    {
+      "id": "CVE-2026-147024",
+      "kind": "vulnerability",
+      "title": "CVE-2026-147024: A flaw was found in the OpenShift Console. WebSocket upgrade requests bypass Origin validation because the CSRF safe-method return occurs before the WebSocket Origin check. A tenant…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147024",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 8,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-09T09:18:14.563Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 4,
+      "reasons": [
+        "affects kubernetes",
+        "CVSS 8"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "kubernetes"
+      ],
+      "summary": "OpenShift Console skips WebSocket Origin validation because the CSRF safe-method return runs first. A tenant who can publish a Route on the console's site can use a victim's session to open authentica",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:25.676Z"
+    },
+    {
+      "id": "CVE-2026-67532",
+      "kind": "vulnerability",
+      "title": "CVE-2026-67532: FrontMCP is a TypeScript-first framework for the Model Context Protocol. Prior to 1.5.4, verifyTransparentToken() in libs/auth/src/jwks/jwks.service.ts decoded the unverified JWT iss…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67532",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": 8.1,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T19:21:56.670Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 4,
+      "reasons": [
+        "affects mcp",
+        "CVSS 8.1"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mcp"
+      ],
+      "summary": "FrontMCP (MCP framework) before 1.5.4: JWT issuer is taken from unverified token claims and transparent-mode verification skips aud checks, letting tokens from other services using the same JWKS key b",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:24.104Z"
+    },
+    {
+      "id": "CVE-2026-77245",
+      "kind": "vulnerability",
+      "title": "CVE-2026-77245: MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, the icon_url parameter in Jira issue/project creation/upd…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77245",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T16:18:26.350Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "watch",
+      "score": 4,
+      "reasons": [
+        "affects mcp",
+        "CVSS 8.7"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mcp",
+        "other"
+      ],
+      "summary": "MCP Atlassian (Jira/Confluence MCP server) before 0.22.0 fetches the icon_url parameter server-side without validation, enabling SSRF to internal or cloud-metadata endpoints. Patched in 0.22.0.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:16.249Z"
+    }
+  ],
+  "ignore": [
+    {
+      "id": "news:f36626ed6b4e0ff3",
+      "kind": "incident",
+      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-11T08:13:21.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "event type: product-news"
+      ],
+      "eventType": "product-news",
+      "products": [
+        "coding-agents",
+        "other"
+      ],
+      "summary": "GitLab reportedly ships hidden instructions for AI coding agents in work item pages since its 19.2 release. One instruction points agents to a gitlab.com file the company can change at any time.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:13.882Z"
+    },
+    {
+      "id": "news:e25c37e3147572c7",
+      "kind": "incident",
+      "title": "Introducing On-Device Firewall: Block Public Registries and Malicious Domains on Developer Machines",
+      "url": "https://www.stepsecurity.io/blog/introducing-on-device-firewall-block-public-registries-and-malicious-domains-on-developer-machines",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T17:16:56.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "event type: product-news"
+      ],
+      "eventType": "product-news",
+      "products": [
+        "npm",
+        "pypi",
+        "other"
+      ],
+      "summary": "StepSecurity announces an On-Device Firewall that blocks public package registries and malicious domains on developer machines, routing npm and pip installs through its Secure Registry.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:11.067Z"
+    },
+    {
+      "id": "news:c1b34337cf98962f",
+      "kind": "incident",
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-09T11:07:42.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "supply-chain-compromise",
+      "products": [
+        "other"
+      ],
+      "summary": "Supply chain attack poisoning remote notification feeds for eight ExtendThemes WordPress plugins, delivering malicious JavaScript and creating rogue administrator accounts. Plugin source code unchange",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:10.706Z"
+    },
+    {
+      "id": "news:9da951af81619951",
+      "kind": "incident",
+      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T16:12:42.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "event type: other"
+      ],
+      "eventType": "other",
+      "products": [
+        "mcp",
+        "other"
+      ],
+      "summary": "Weekly security news recap from The Hacker News. Headline lists an Exchange 0-day, iPhone exploit kits, AI-powered attacks and fake MCP servers. Text is truncated, with no technical details.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:08.523Z"
+    },
+    {
+      "id": "news:bd3013490254cc2f",
+      "kind": "incident",
+      "title": "npm Adds Batch Approval for Staged Packages, but Large Monorepos Hit Limits",
+      "url": "https://socket.dev/blog/npm-batch-approval?utm_medium=feed",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-09T17:40:49.993Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "event type: product-news"
+      ],
+      "eventType": "product-news",
+      "products": [
+        "npm"
+      ],
+      "summary": "Maintainers of Babel and thi.ng report release problems with npm's new batch approval workflow for staged packages, citing package limits and non-atomic publishing concerns in large monorepos.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:07.779Z"
+    },
+    {
+      "id": "news:aa8e231d6ebcf94c",
+      "kind": "incident",
+      "title": "Secure Registry Now Supports the Terraform Registry: Protect Your Infrastructure from Compromised Providers and Modules",
+      "url": "https://www.stepsecurity.io/blog/secure-registry-now-supports-the-terraform-registry-protect-your-infrastructure-from-compromised-providers-and-modules",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-11T07:56:05.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "event type: product-news"
+      ],
+      "eventType": "product-news",
+      "products": [
+        "terraform",
+        "other"
+      ],
+      "summary": "StepSecurity announces Secure Registry now supports the Terraform Registry, with cooldown and block list controls to guard against compromised Terraform providers and modules. No specific vulnerabilit",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:07.554Z"
+    },
+    {
+      "id": "news:9f1706c68766a17d",
+      "kind": "incident",
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-08T11:39:46.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "other",
+      "products": [],
+      "summary": "Promotional roundup of 2026 AI-driven attacks, where AI agents scanned apps, exploited weaknesses and helped steal data, reusing open-source pentest tools. No specific product or CVE named.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:05.658Z"
+    },
+    {
+      "id": "news:9ee78765ea097811",
+      "kind": "incident",
+      "title": "NuGet Adds Staged Publishing After Years of Patch Tuesday Release Delays",
+      "url": "https://socket.dev/blog/nuget-staged-publishing?utm_medium=feed",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T16:17:48.144Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "product-news",
+      "products": [
+        "other"
+      ],
+      "summary": "NuGet is adding staged publishing to address years of Patch Tuesday release delays, with new controls for package releases and CI/CD workflows. No vulnerability or exploitation is described.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:05.520Z"
+    },
+    {
+      "id": "news:98a79fc76a163276",
+      "kind": "incident",
+      "title": "Harden-Runner Now Monitors GitHub Agentic Workflows: See What Your AI Agents Actually Do",
+      "url": "https://www.stepsecurity.io/blog/harden-runner-monitors-github-agentic-workflows",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-08T03:36:32.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "event type: product-news"
+      ],
+      "eventType": "product-news",
+      "products": [
+        "github-actions",
+        "github",
+        "coding-agents"
+      ],
+      "summary": "StepSecurity announces Harden-Runner now monitors GitHub Agentic Workflows, showing runtime activity of AI agents on GitHub-hosted, self-hosted and ARC runners. No vulnerability described.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:02.610Z"
+    },
+    {
+      "id": "news:8336ebea5a967f94",
+      "kind": "incident",
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-11T12:40:00.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "product-news",
+      "products": [
+        "other"
+      ],
+      "summary": "Article describes an AI agent from Pentera Apps finding a price-manipulation flaw in a retail site's checkout, where a 1-cent order was accepted, during a 202-minute assessment. No watchlist product i",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:10:00.580Z"
+    },
+    {
+      "id": "news:7d37ab63cbd6929a",
+      "kind": "incident",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T16:54:29.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "event type: product-news"
+      ],
+      "eventType": "product-news",
+      "products": [
+        "github",
+        "coding-agents"
+      ],
+      "summary": "GitHub Blog post announcing Copilot Fusion, an agentic coding feature that selects models, workflow, and reasoning effort per turn. Reports a first-place ranking on the Artificial Analysis Coding Agen",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:57.906Z"
+    },
+    {
+      "id": "news:74b3ddc260f1205c",
+      "kind": "incident",
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-09T04:52:38.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "event type: product-news"
+      ],
+      "eventType": "product-news",
+      "products": [
+        "anthropic"
+      ],
+      "summary": "Anthropic updated its Usage Policy to prohibit using Claude to develop novel methods for breaking widely used cryptography or solving the math problems underlying its security, and announced new safeg",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:56.923Z"
+    },
+    {
+      "id": "news:34d27e47cf42a60a",
+      "kind": "incident",
+      "title": "Changelog Podcast: Ahmad Nassri on Securing Software in the Age of AI Agents",
+      "url": "https://socket.dev/blog/changelog-ai-agents?utm_medium=feed",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T18:02:04.441Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "other",
+      "products": [],
+      "summary": "Changelog podcast episode with Socket CTO Ahmad Nassri on AI-driven development, package registry security, and software supply chain attacks. No specific vulnerability or product named.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:56.639Z"
+    },
+    {
+      "id": "news:19366280e9c23733",
+      "kind": "incident",
+      "title": "Meet Wiz Dev Companion, security that works inside your coding agent",
+      "url": "https://www.wiz.io/blog/introducing-wiz-dev-companion",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T13:29:24.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "event type: product-news"
+      ],
+      "eventType": "product-news",
+      "products": [
+        "claude-code",
+        "coding-agents",
+        "other"
+      ],
+      "summary": "Wiz announces Dev Companion, now in public preview for Claude Code, Cursor, Copilot and Codex. It scans agent-written code during the session so issues can be fixed before reaching a pull request.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:55.787Z"
+    },
+    {
+      "id": "news:0b054bc52432000b",
+      "kind": "incident",
+      "title": "Introducing Wiz Supply Chain Gateway",
+      "url": "https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-11T14:08:14.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "event type: product-news"
+      ],
+      "eventType": "product-news",
+      "products": [
+        "coding-agents",
+        "npm",
+        "pypi",
+        "other"
+      ],
+      "summary": "Wiz announces Supply Chain Gateway, which blocks malicious npm and PyPI packages at install time using customer policies and Wiz threat intelligence, citing risks from AI coding agents installing pack",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:54.882Z"
+    },
+    {
+      "id": "CVE-2026-141125",
+      "kind": "vulnerability",
+      "title": "CVE-2026-141125: In the Apache Airflow Hugging Face provider (apache-airflow-providers-huggingface), when a Dag uses StreamDatasetOperator to copy a dataset from the Hugging Face Hub, anyone who can…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141125",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T12:18:30.357Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 2,
+      "reasons": [
+        "affects huggingface",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "huggingface",
+        "other"
+      ],
+      "summary": "Apache Airflow Hugging Face provider: StreamDatasetOperator can be abused via a media column referencing local files or URLs, so anyone who can commit to the source dataset can leak worker secrets. Up",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:54.516Z"
+    },
+    {
+      "id": "CVE-2026-129962",
+      "kind": "vulnerability",
+      "title": "CVE-2026-129962: When a catalog is created or updated, Polaris rejects allowed locations that overlap those of another catalog, comparing them as supplied. When a table location is later validated ag…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129962",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [],
+      "cvss": 2.1,
+      "severity": "low",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-04T21:17:49.610Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "CVE-2026-129962 (CVSS 2.1, low) concerns Apache Polaris catalog location validation: trailing-slash handling makes overlap checks miss bucket-root allowed locations. Not a listed product.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:52.323Z"
+    },
+    {
+      "id": "CVE-2026-87005",
+      "kind": "vulnerability",
+      "title": "CVE-2026-87005: linux-entra-sso is a browser plugin for Linux to SSO on Microsoft Entra ID. Prior to 1.10.2, the onBeforeSendHeaders handler in platform/firefox/js/platform-firefox.js uses startsWith…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87005",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [],
+      "cvss": 5.3,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T19:22:04.563Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 3,
+      "reasons": [
+        "affects entra-id",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "entra-id",
+        "other"
+      ],
+      "summary": "linux-entra-sso Firefox extension before 1.10.2 uses a startsWith URL check, so look-alike origins can receive an Entra ID PRT SSO cookie after the victim grants host access. Fixed in 1.10.2.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:49.494Z"
+    },
+    {
+      "id": "CVE-2026-129298",
+      "kind": "vulnerability",
+      "title": "CVE-2026-129298: mcp-searxng is a Model Context Protocol server that gives AI assistants web search and URL-reading capabilities through SearXNG. Prior to 1.12.0, credentials embedded in SEARXNG_URL…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129298",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": 5.5,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T21:17:44.343Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 3,
+      "reasons": [
+        "affects mcp",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mcp"
+      ],
+      "summary": "mcp-searxng (MCP server for SearXNG search) before 1.12.0 logs credentials from SEARXNG_URL unredacted to stderr, MCP log notifications, and config error output. Fixed in 1.12.0.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:47.222Z"
+    },
+    {
+      "id": "CVE-2026-102644",
+      "kind": "vulnerability",
+      "title": "CVE-2026-102644: Portainer Community Edition is a lightweight service delivery platform for containerized applications that can be used to manage Docker, Swarm, Kubernetes and ACI environments. In ve…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102644",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 5.3,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T21:17:39.560Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Portainer Community Edition 2.22.0 to before 2.39.4 and 2.44.0: /api/docker/{id}/dashboard lacks environment authorization, letting any authenticated user read aggregate stats of unassigned Docker env",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:46.792Z"
+    },
+    {
+      "id": "CVE-2026-147639",
+      "kind": "vulnerability",
+      "title": "CVE-2026-147639: Traefik 3.0.0 before 3.7.20 and 3.8.0-rc.1 before 3.8.0 does not redact the Docker and Swarm provider password, Knative provider token, or HTTP provider headers when logging static c…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147639",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 5.6,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-09T07:22:33.930Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "no watched product identified"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Traefik 3.0.0 to 3.7.20 and 3.8.0-rc.1 before 3.8.0 fail to redact Docker/Swarm passwords, Knative tokens and HTTP provider headers in DEBUG logs, support dumps and usage stats.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:45.856Z"
+    },
+    {
+      "id": "CVE-2026-67533",
+      "kind": "vulnerability",
+      "title": "CVE-2026-67533: FrontMCP is a TypeScript-first framework for the Model Context Protocol (MCP). Prior to 1.5.6, the OpenAPI adapter's OpenApiSpecPoller.doFetch() in libs/adapters/src/openapi/openapi-s…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67533",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": 5.9,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T20:18:11.237Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "affects mcp"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mcp"
+      ],
+      "summary": "FrontMCP (MCP framework) before 1.5.6: OpenAPI adapter polling uses raw fetch, bypassing safeFetch/assertUrlSafe and allowedHosts checks. Requires polling.enabled (off by default) and attacker-influen",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:45.710Z"
+    },
+    {
+      "id": "CVE-2026-125462",
+      "kind": "vulnerability",
+      "title": "CVE-2026-125462: Cross-site request forgery (csrf) in Azure Storage Library allows an unauthorized attacker to bypass a security feature over a network.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125462",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [],
+      "cvss": 5.9,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-08T18:20:22.827Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 3,
+      "reasons": [
+        "affects azure-storage",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "azure-storage"
+      ],
+      "summary": "CVE-2026-125462 is a CSRF flaw in the Azure Storage Library that lets an unauthenticated remote attacker bypass a security feature. CVSS 5.9 (medium). No exploitation or fix details given.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:44.645Z"
+    },
+    {
+      "id": "CVE-2026-145369",
+      "kind": "vulnerability",
+      "title": "CVE-2026-145369: Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.9, 1.31.5, and 1.32.1, the strict gateway merging protection (PILOT_ENABLE_STRICT_GATEW…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145369",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 6.4,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-04T22:18:18.737Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "affects istio, kubernetes"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "istio",
+        "kubernetes"
+      ],
+      "summary": "Istio 1.30.0 to 1.30.9, 1.31.x before 1.31.5, and 1.32.0 to 1.32.1 let a user who can create or update an Istio Gateway set an internal annotation and merge it into a managed Gateway API gateway. Fixe",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:43.345Z"
+    },
+    {
+      "id": "CVE-2026-145237",
+      "kind": "vulnerability",
+      "title": "CVE-2026-145237: Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.8 and 1.31.4, istiod validates a proxy's Kubernetes token against the cluster named by…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145237",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 6.3,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-04T21:17:57.197Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 3,
+      "reasons": [
+        "affects istio, kubernetes",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "istio",
+        "kubernetes"
+      ],
+      "summary": "Istio istiod (1.30.0 to 1.30.8, 1.31.0 to 1.31.4) trusted node-metadata CLUSTER_ID over the token-validated clusterid header, letting a workload in cluster A obtain kubernetes:// TLS private keys from",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:42.706Z"
+    },
+    {
+      "id": "CVE-2026-127317",
+      "kind": "vulnerability",
+      "title": "CVE-2026-127317: Improper input validation in the Portworx Spec Generator (install.portworx.com) could allow a crafted install URL to add unintended Kubernetes resources to the generated manifest. Th…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127317",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 6.4,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-08T23:18:20.003Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 3,
+      "reasons": [
+        "affects kubernetes",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "summary": "CVE-2026-127317 (medium, CVSS 6.4): improper input validation in the Portworx Spec Generator at install.portworx.com lets a crafted install URL add unintended Kubernetes resources to generated manifes",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:42.223Z"
+    },
+    {
+      "id": "CVE-2026-72635",
+      "kind": "vulnerability",
+      "title": "CVE-2026-72635: Insufficiently Protected Credentials (CWE-522) in Elastic Cloud on Kubernetes (ECK) can lead to information disclosure via Retrieve Embedded Sensitive Data (CAPEC-37). A Logstash API…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72635",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 6.5,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T19:17:45.900Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 3,
+      "reasons": [
+        "affects kubernetes",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "summary": "CVE-2026-72635 (CWE-522) in Elastic Cloud on Kubernetes (ECK): a Logstash API basic auth credential from a Kubernetes Secret was written to an object lacking Secret access controls, allowing cleartext",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:41.480Z"
+    },
+    {
+      "id": "CVE-2026-147155",
+      "kind": "vulnerability",
+      "title": "CVE-2026-147155: A flaw was found in the Keycloak Operator, which is used to manage Keycloak deployments on Kubernetes and OpenShift. When the Operator is configured with proxy settings containing cr…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147155",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 6.5,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T07:18:04.647Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 3,
+      "reasons": [
+        "affects kubernetes",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "summary": "Keycloak Operator copies proxy credentials from a Secret into plaintext environment variables of the generated Keycloak StatefulSet. Users who can view the StatefulSet can recover the proxy username a",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:40.665Z"
+    },
+    {
+      "id": "CVE-2026-149677",
+      "kind": "vulnerability",
+      "title": "CVE-2026-149677: vLLM 0.25.0 before 0.35.0 contains a resource limit bypass in decode_frames_pynvvideocodec() that undercounts GPU IPC memory pool leases for decoded video frames. Unauthenticated att…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149677",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": 6.9,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T16:17:50.893Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 1,
+      "reasons": [
+        "affects vllm",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "vllm"
+      ],
+      "summary": "vLLM 0.25.0 to before 0.35.0: decode_frames_pynvvideocodec() undercounts GPU IPC memory pool leases for video frames. Unauthenticated requests with chosen num_frames can cause CUDA OOM for concurrent ",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:39.748Z"
+    },
+    {
+      "id": "CVE-2026-145477",
+      "kind": "vulnerability",
+      "title": "CVE-2026-145477: MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, content written to Confluence comments/pages is not sani…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145477",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": 6.9,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T16:18:03.713Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "affects mcp"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mcp",
+        "other"
+      ],
+      "summary": "MCP Atlassian (MCP server for Confluence and Jira) before 0.22.0 stored unsanitized content written to Confluence comments/pages. Injected JavaScript from an AI agent session runs when a human views t",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:38.786Z"
+    },
+    {
+      "id": "CVE-2026-145476",
+      "kind": "vulnerability",
+      "title": "CVE-2026-145476: MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, Jira Query Language (JQL) strings are constructed by con…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145476",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": 6.9,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T16:18:03.570Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "affects mcp"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mcp",
+        "other"
+      ],
+      "summary": "CVE-2026-145476 (CVSS 6.9) affects MCP Atlassian before 0.22.0. JQL queries built by concatenating unparameterized input let an attacker, e.g. via a crafted Confluence page, break query scope and exfi",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:37.845Z"
+    },
+    {
+      "id": "CVE-2026-64853",
+      "kind": "vulnerability",
+      "title": "CVE-2026-64853: Versity Gateway is an S3 object storage server for filesystems. Prior to 1.7.0, the CopyObject and UploadPartCopy operations parse the X-Amz-Copy-Source header differently during vali…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64853",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [],
+      "cvss": 7.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T20:18:10.853Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "CVE-2026-64853 affects Versity Gateway (S3 object storage server) before 1.7.0. CopyObject/UploadPartCopy parse X-Amz-Copy-Source inconsistently, enabling a key validation mismatch. Not a listed produ",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:31.392Z"
+    },
+    {
+      "id": "CVE-2026-104193",
+      "kind": "vulnerability",
+      "title": "CVE-2026-104193: Terragrunt is a flexible orchestration tool that allows Infrastructure as Code written in OpenTofu or Terraform to scale. Prior to 1.1.1, a Git source ?ref= value can be interpreted…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104193",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 7.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T18:17:44.443Z",
+      "changedAt": "2026-12-11T20:06:09.314Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "no watched product identified"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Terragrunt prior to 1.1.1: Git source ?ref= value passed to git fetch without end-of-options marker when CAS is enabled; ref starting with --upload-pack can run arbitrary commands. CVSS 7.7.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-11T20:09:29.036Z"
+    }
+  ],
+  "pending": [
+    {
+      "id": "CVE-2026-115761",
+      "kind": "vulnerability",
+      "title": "CVE-2026-115761: Terragrunt is a flexible orchestration tool that allows Infrastructure as Code written in OpenTofu or Terraform to scale. Prior to 1.1.2, the provider cache server's GET /downloads/…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115761",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 2.8,
+      "severity": "low",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T18:17:48.207Z",
+      "changedAt": "2026-12-11T20:06:09.314Z"
+    },
+    {
+      "id": "CVE-2026-123885",
+      "kind": "vulnerability",
+      "title": "CVE-2026-123885: Starting Spring Boot applications in Spring Tools with live information mode enabled makes the running application vulnerable to JMX-based remote code execution. It affects the live…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123885",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": 7.8,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-11T03:20:20.773Z",
+      "changedAt": "2026-12-11T20:06:09.314Z"
+    },
+    {
+      "id": "CVE-2026-133354",
+      "kind": "vulnerability",
+      "title": "CVE-2026-133354: A privilege escalation flaw was found in Operator Lifecycle Manager v0 (OLMv0). OLMv0 automatically aggregates permissions for operator-owned custom resources into built-in Kubernete…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133354",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 9.9,
+      "severity": "critical",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-08T11:17:35.690Z",
+      "changedAt": "2026-12-11T20:06:09.314Z"
+    },
+    {
+      "id": "CVE-2026-133570",
+      "kind": "vulnerability",
+      "title": "CVE-2026-133570: Description A vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with permission to create HTTPRoute resources in a namespace from which a shared Gateway accep…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133570",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-09T15:56:13.047Z",
+      "changedAt": "2026-12-11T20:06:09.314Z"
+    },
+    {
+      "id": "CVE-2026-138810",
+      "kind": "vulnerability",
+      "title": "CVE-2026-138810: An issue was discovered in Elastic Cloud on Kubernetes where a user with namespace-scoped permissions can bypass source-integrity validation for policy configurations. By submitting…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138810",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 4.9,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T19:17:31.900Z",
+      "changedAt": "2026-12-11T20:06:09.314Z"
+    },
+    {
+      "id": "CVE-2026-139934",
+      "kind": "vulnerability",
+      "title": "Microsoft Azure API Management (APIM): Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": true,
+      "malware": false,
+      "published": "2026-12-04T00:00:00.000Z",
+      "changedAt": "2026-12-11T20:06:09.314Z"
+    },
+    {
+      "id": "CVE-2026-145372",
+      "kind": "vulnerability",
+      "title": "CVE-2026-145372: Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.9, 1.31.5, and 1.32.1, when Kubernetes Gateway API support is disabled (PILOT_ENABLE_GA…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145372",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 7.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-04T22:18:19.377Z",
+      "changedAt": "2026-12-11T20:06:09.314Z"
+    },
+    {
+      "id": "CVE-2026-146661",
+      "kind": "vulnerability",
+      "title": "CVE-2026-146661: chessimg2pos from 0.2.0 before 0.2.1 contains an insecure deserialization vulnerability that allows attackers to execute code by supplying crafted PyTorch checkpoints loaded with tor…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146661",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": 8.5,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T15:22:54.307Z",
+      "changedAt": "2026-12-11T20:06:09.314Z"
+    },
+    {
+      "id": "CVE-2026-147440",
+      "kind": "vulnerability",
+      "title": "CVE-2026-147440: ClearML Python SDK before 2.4.0 contains a path traversal vulnerability in StorageManager.download_file and download_folder that allows attackers to write arbitrary files by crafting…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147440",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [],
+      "cvss": 8.6,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-08T16:18:06.580Z",
+      "changedAt": "2026-12-11T20:06:09.314Z"
+    },
+    {
+      "id": "CVE-2026-149665",
+      "kind": "vulnerability",
+      "title": "CVE-2026-149665: Monoscope through 0.6.32 contains a missing authorization vulnerability in project-scoped telemetry handlers under /p/{projectID}/ that skip Projects.sessionAndProject membership che…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149665",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 7.1,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T16:17:46.640Z",
+      "changedAt": "2026-12-11T20:06:09.314Z"
+    },
+    {
+      "id": "CVE-2026-150026",
+      "kind": "vulnerability",
+      "title": "CVE-2026-150026: Teleport 9.0.0 and later, including 19.0.2 and 18.11.14, reads WebSocket messages without a size limit when a user joins a Kubernetes session. The session stream in lib/kube/proxy/st…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150026",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 7.1,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-11T03:20:26.123Z",
+      "changedAt": "2026-12-11T20:06:09.314Z"
+    },
+    {
+      "id": "CVE-2026-64673",
+      "kind": "vulnerability",
+      "title": "CVE-2026-64673: Terragrunt is a flexible orchestration tool that allows Infrastructure as Code written in OpenTofu or Terraform to scale. Prior to 1.1.1, the experimental IaC engine extracts ZIP arch…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64673",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 6,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T18:18:04.077Z",
+      "changedAt": "2026-12-11T20:06:09.314Z"
+    },
+    {
+      "id": "CVE-2026-71860",
+      "kind": "vulnerability",
+      "title": "CVE-2026-71860: Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and artifact metadata. Prior to 0.3.11, six model-transfer-job routes…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71860",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 8.4,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T19:21:57.607Z",
+      "changedAt": "2026-12-11T20:06:09.314Z"
+    },
+    {
+      "id": "CVE-2026-77624",
+      "kind": "vulnerability",
+      "title": "CVE-2026-77624: Kargo manages and automates the promotion of software artifacts. From 0.1.0 until 1.9.10, 1.10.9, 1.11.12, and 1.12.0, the generic POST /v1beta1/resources and PUT /v1beta1/resources e…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77624",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 9.3,
+      "severity": "critical",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-09T20:29:13.823Z",
+      "changedAt": "2026-12-11T20:06:09.314Z"
+    },
+    {
+      "id": "CVE-2026-82297",
+      "kind": "vulnerability",
+      "title": "CVE-2026-82297: Incorrect Authorization (CWE-863) in Elastic Cloud on Kubernetes can lead to information disclosure via Exploiting Incorrectly Configured Access Control Security Levels (CAPEC-180).",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82297",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 5.3,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T19:17:46.660Z",
+      "changedAt": "2026-12-11T20:06:09.314Z"
+    },
+    {
+      "id": "CVE-2026-87006",
+      "kind": "vulnerability",
+      "title": "CVE-2026-87006: Terrapod is a self-hosted, open-source platform for OpenTofu, Terraform, Pulumi, and Ansible. Prior to 1.2.3 and 1.3.3, the GPG-key management routes in services/terrapod/api/routers/…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87006",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "cvss": 6.5,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-10T19:22:04.770Z",
+      "changedAt": "2026-12-11T20:06:09.314Z"
+    }
+  ],
+  "judge": {
+    "queued": 84,
+    "judged": 68,
+    "failed": 16,
+    "model": "claude-haiku-5-5"
+  }
+}
