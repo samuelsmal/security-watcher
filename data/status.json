@@ -1,0 +1,94 @@
+{
+  "lastRun": "2026-12-11T19:07:18.059Z",
+  "counts": {
+    "new": 84,
+    "changed": 2,
+    "escalatedKev": 1,
+    "pruned": 0,
+    "total": 84
+  },
+  "sources": {
+    "feed:bleepingcomputer": {
+      "ok": true,
+      "count": 0
+    },
+    "feed:github-blog-security": {
+      "ok": true,
+      "count": 1
+    },
+    "feed:hashicorp-security": {
+      "ok": true,
+      "count": 1
+    },
+    "feed:krebs": {
+      "ok": true,
+      "count": 0
+    },
+    "feed:kubernetes-blog": {
+      "ok": true,
+      "count": 0
+    },
+    "feed:msrc-blog": {
+      "ok": true,
+      "count": 0
+    },
+    "feed:pypi-blog": {
+      "ok": true,
+      "count": 0
+    },
+    "feed:securityweek": {
+      "ok": true,
+      "count": 0
+    },
+    "feed:socket": {
+      "ok": true,
+      "count": 3
+    },
+    "feed:stepsecurity": {
+      "ok": true,
+      "count": 10
+    },
+    "feed:thehackernews": {
+      "ok": true,
+      "count": 10
+    },
+    "feed:therecord": {
+      "ok": true,
+      "count": 0
+    },
+    "feed:wiz": {
+      "ok": true,
+      "count": 2
+    },
+    "feeds": {
+      "ok": true,
+      "count": 27,
+      "new": 27,
+      "ms": 857
+    },
+    "ghsa": {
+      "ok": true,
+      "count": 1,
+      "new": 1,
+      "ms": 2042
+    },
+    "k8s": {
+      "ok": true,
+      "count": 2,
+      "new": 2,
+      "ms": 47
+    },
+    "kev": {
+      "ok": true,
+      "count": 1,
+      "new": 1,
+      "ms": 313
+    },
+    "nvd": {
+      "ok": true,
+      "count": 57,
+      "new": 53,
+      "ms": 197801
+    }
+  }
+}
