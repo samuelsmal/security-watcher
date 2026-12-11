@@ -43,7 +43,7 @@ jobs:
           if git ls-remote --exit-code --heads origin data >/dev/null; then
             git fetch --depth 1 origin data
             rm -rf data
-            git checkout FETCH_HEAD -- data
+            if git cat-file -e FETCH_HEAD:data 2>/dev/null; then git checkout FETCH_HEAD -- data; fi
           fi
       - name: Collect
         env:
