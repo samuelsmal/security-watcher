@@ -1,0 +1,40 @@
+# Profile (trusted input for the privileged LLM)
+
+Only this file and the closed vocabularies in `src/judge/schemas.js` are ever shown to the privileged
+LLM. It compiles them into `data/policy.json`. No finding text reaches it.
+
+## Who the findings are for
+
+A technical consultant at a Zürich data and AI consultancy, building and running platforms for
+regulated DACH clients (manufacturing, insurance, reinsurance). Responsible for advising clients
+quickly when something in their stack is exploited or compromised.
+
+## Stack, most important first
+
+- Azure Databricks with Private Endpoints to Key Vault, Storage and external databases; Entra ID for
+  identity; Unity Catalog, MLflow, Spark.
+- Streaming: Apache Kafka / Confluent Platform and Confluent Cloud, Apache Flink, Azure Event Hubs.
+- Kubernetes and k3s at the edge in factories; containerd, runc, Helm; Terraform and Vault for
+  infrastructure and secrets.
+- Agentic software delivery: Claude Code and other coding agents, MCP servers, Podman-based
+  ephemeral containers in CI, GitHub Actions.
+- Python ML: PyTorch, Lightning, Hugging Face, LangChain; packages from PyPI (some npm).
+
+## What deserves an alert (same day)
+
+- A vulnerability in the stack that is exploited in the wild, or critical and reachable over the
+  network without authentication.
+- A malicious or compromised release of a package, image or GitHub Action the stack uses.
+- A breach of a vendor in the stack (HashiCorp, Databricks, Confluent, Microsoft Azure/Entra,
+  GitHub, PyPI, Hugging Face, Anthropic) that may expose credentials, tokens or build pipelines.
+- A practical new attack on coding agents or MCP that works against a setup like the one above.
+
+## What deserves a watch entry
+
+High-severity issues without known exploitation, issues that need unusual configuration, useful
+incident write-ups about the stack, and vendor advisories worth reading.
+
+## What to ignore
+
+Keyword false positives (crypto "Lightning", consumer Microsoft products, Windows desktop bugs),
+products outside the stack, low-severity issues, marketing and product news.

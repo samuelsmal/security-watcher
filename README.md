@@ -1,12 +1,32 @@
 # security-watcher
 
 Daily watch for vulnerabilities and incidents that touch my stack (streaming, Azure + Databricks,
-Kubernetes/edge/IaC, Python/ML/agents). Same two-step shape as `job-hunt`.
+Kubernetes/edge/IaC, Python/ML/agents), judged with a dual-LLM design so that untrusted
+third-party text never reaches a model that holds the profile, tools or the ability to notify.
 
-| Step | Runs where | What it does |
-| --- | --- | --- |
-| 1. Collect | GitHub Actions, `.github/workflows/collect.yml`, daily 04:07 UTC | Pulls the sources below, keeps what matches `watchlist.json`, merges into the JSON file database `data/findings.json`, writes `data/status.json`, commits to `main`. Deterministic, no LLM. |
-| 2. Judge | Claude scheduled task "Security watch judge", daily 06:52 Europe/Zurich | Checks out `main`, runs `node src/pending.js --since <cursor>`, judges each new or changed finding as alert / watch / ignore, writes results to the [Security inbox](https://claude.ai/artifact/WszgZVzmRkKMGhnAD8wLuK) page database, and sends a push notification when there is an alert. |
+| Step | Runs where | Sees | Does |
+| --- | --- | --- | --- |
+| 1. Collect | GitHub Actions `collect.yml`, daily 04:07 UTC | feeds | Pulls the sources below, keeps what matches `watchlist.json`, merges into the JSON file database `data/findings.json`. No LLM. All pipeline state is committed to the unprotected `data` branch, so `main` can require pull requests. |
+| 2a. Policy | same workflow, `src/policy.js` | `profile.md` only (trusted) | **Privileged LLM** compiles the profile into `data/policy.json` (product weights, signal weights, thresholds). Runs only when `profile.md` changes; never when the policy has `"locked": true`. |
+| 2b. Facts | same workflow, `src/judge.js` | one finding per call, no profile | **Quarantined LLM** returns typed facts (closed enums: products, event type, exploitation, vector, auth, impact, credentials at risk, fix available, injection suspected, plus a ≤ 200-character summary). One independent request per finding: one user message, no tools, no history. |
+| 2c. Score | same workflow, `src/judge/score.js` | policy + facts + collector fields | **Deterministic scorer**: alert / watch / ignore and reasons built from enums and numbers. Writes `data/judgments.json` and `data/inbox.json`. |
+| 3. Sync | Claude scheduled task "Security watcher sync", daily 06:52 Europe/Zurich | counts and ids only | Runs `node src/notify.js`, publishes `data/inbox.json` to the [Security inbox](https://claude.ai/artifact/WszgZVzmRkKMGhnAD8wLuK) by file path (the bytes never pass through the model), sends a push notification for new alerts. Prompt: `docs/sync-prompt.md`. |
+
+### Why this shape
+
+Findings are untrusted text and may contain prompt injection. Following the dual-LLM pattern of
+CaMeL (Debenedetti et al., 2025): the privileged LLM never sees a finding; the quarantined LLM sees
+one finding and nothing else, and its output is clamped by code to closed vocabularies
+(`src/judge/schemas.js`). Its free-text summary is tainted: it is only displayed (as text, marked
+"Source says"), never fed to another prompt. An injected finding can at most distort its own facts.
+The scheduled task is an agent with tools, so it reads only `notify.js` output, which re-validates
+ids and area names against strict patterns. Editing `data/policy.json` (with `"locked": true`)
+re-scores everything without LLM calls.
+
+Needs the repository secret `ANTHROPIC_API_KEY`. Without it the LLM steps skip and every finding
+shows as pending. Models: `claude-haiku-5-5` (quarantined) and `claude-sonnet-5-5` (privileged),
+overridable with the repository variables `QUARANTINED_MODEL` and `PRIVILEGED_MODEL`. At most 200
+quarantined calls per run, 4 in parallel.
 
 ## Sources
 
@@ -16,34 +36,22 @@ Kubernetes/edge/IaC, Python/ML/agents). Same two-step shape as `job-hunt`.
   CVE (or a CVE named in a news item) shows up in KEV is escalated and re-judged.
 - **Kubernetes official CVE feed**.
 - **NVD CVE API 2.0**: new CVEs per `nvdKeywords`, kept only if the description matches a watchlist
-  term. Optional `NVD_API_KEY` repository secret speeds this up (5 → 50 requests / 30 s).
+  term. An optional `NVD_API_KEY` secret raises the rate limit (5 → 50 requests per 30 s).
 - **RSS/Atom feeds** (`sources.json`): The Hacker News, BleepingComputer, Krebs, SecurityWeek, The
-  Record, StepSecurity, Socket, Wiz, GitHub security blog, PyPI blog, HashiCorp security
-  category, Kubernetes blog. Items need a watchlist term in title or summary. This is how vendor
-  breaches and supply-chain incidents (compromised PyPI releases, hijacked Actions, vendor hacks)
-  are caught.
+  Record, StepSecurity, Socket, Wiz, GitHub security blog, PyPI blog, HashiCorp security category,
+  Kubernetes blog. Items need a watchlist term in title or summary. This is how vendor breaches and
+  supply-chain incidents are caught.
 
 A failing source is recorded in `data/status.json` and shown on the inbox page; it never fails the
-run. The run fails only when GHSA, KEV and NVD all fail.
+run. The collector fails only when GHSA, KEV and NVD all fail.
 
 ## JSON file database
 
-`data/findings.json` maps a finding id to one record. Ids: the CVE when known (GHSA advisories with a
-CVE merge into it), else the GHSA id, else `news:<sha256(url)[:16]>`. A record keeps `firstSeen`,
-`changedAt` and `changes`; a finding is re-queued for the judge only when it is new or gains KEV,
-malware, a higher severity band (high/critical) or a new area. Records untouched for 120 days are
-pruned. `prior` (0–10, from KEV, malware, CVSS, direct package match, areas) is a hint for the judge.
-
-## Untrusted text
-
-Titles and summaries come from third parties. The collector strips markup, control and bidi
-characters, keeps only `https` links and caps lengths (title 200, summary 600; the judge sees 300).
-The judge treats finding text as data, never visits finding URLs, never writes to this repo, and
-builds push-notification text only from ids and area names. The page renders every value as text.
-This is lighter than job-hunt's dual-LLM split (ADR 7 there): the judge is an agent that reads
-finding text, so a crafted headline could at worst skew its own verdict or cause a spurious alert.
-Moving the per-finding classification into Actions with an API key (quarantined calls) is the
-upgrade path if that becomes a problem.
+`data/findings.json` maps a finding id to one record: the CVE when known (GHSA advisories with a CVE
+merge into it), else the GHSA id, else `news:<sha256(url)[:16]>`. A finding is re-judged only when
+it is new or gains KEV, malware, a higher severity band or a new area. Records untouched for 120
+days are pruned. The collector strips markup, control and bidi characters, keeps only `https`
+links and caps lengths before anything is stored.
 
 ## Repository security
 
@@ -57,16 +65,16 @@ upgrade path if that becomes a problem.
 | `scorecard.yml` | OpenSSF Scorecard | repository supply-chain posture, published to the Scorecard API |
 | all workflows | Harden-Runner | logs every outbound connection of each job (audit mode) |
 
-Results land in the repository's Security tab (SARIF). Supply chain rules, as in job-hunt ADR 17:
-zero npm dependencies; actions pinned to commit SHAs and adopted only once a release is at least
-7 days old; Dependabot proposes action updates with a 7-day (30 for majors) cooldown; scanner
-versions are exact pins in `security.yml` (`env:`), installed with `go install` (verified against
-the Go checksum database) or an exact pip pin rather than through wrapper actions. Dependabot cannot
-bump those `env:` pins: update them by hand, observing the same cooldown.
+Results land in the Security tab (SARIF). Supply-chain rules: zero npm dependencies; actions pinned
+to commit SHAs and adopted only once a release is at least 7 days old; Dependabot proposes action
+updates with a 7-day (30 for majors) cooldown; scanner versions are exact pins in `security.yml`
+(`env:`), installed with `go install` (verified against the Go checksum database) or an exact pip
+pin, never through wrapper actions. Dependabot cannot bump those `env:` pins: update them by hand,
+with the same cooldown.
 
 ## Tuning
 
-- Edit `watchlist.json` (terms, packages, KEV vendors, NVD keywords) or `sources.json`.
-- `node --test` runs the fixture tests; `node src/collect.js --only feeds --days 7` runs one source
-  locally (needs open network).
-- Backfill: run the workflow manually with a larger `days` input.
+- `profile.md`: who the alerts are for and what counts (recompiles the policy on the next run).
+- `watchlist.json` (terms, packages, KEV vendors, NVD keywords) and `sources.json`.
+- `node --test` runs the tests; `node src/judge.js --dry-run` rebuilds the inbox without LLM calls.
+- Backfill: run the collect workflow manually with a larger `days` input.

@@ -11,7 +11,6 @@ import * as k8s from '../src/sources/k8s.js';
 import * as nvd from '../src/sources/nvd.js';
 import * as feeds from '../src/sources/feeds.js';
 import { escalateKev, prune } from '../src/collect.js';
-import { selectPending, compact } from '../src/pending.js';
 
 const watchlist = JSON.parse(readFileSync('watchlist.json', 'utf8'));
 const matcher = makeMatcher(watchlist);
@@ -165,20 +164,9 @@ test('upsert merges sources and re-queues only on relevant changes; KEV escalati
   assert.equal(prune(store, new Date('2027-06-01T00:00:00Z')), 2);
 });
 
-test('prior and pending selection', () => {
+test('prior', () => {
   const store = {};
-  const t = '2026-12-11T05:00:00.000Z';
-  upsert(store, makeFinding({ id: 'CVE-2026-2', kind: 'vulnerability', kev: true, cvss: 9.8, packages: ['pip:torch'], areas: ['python-ml-agents'] }), t);
-  upsert(store, makeFinding({ id: 'news:y', kind: 'incident', areas: ['streaming'] }), '2026-12-09T05:00:00.000Z');
+  upsert(store, makeFinding({ id: 'CVE-2026-2', kind: 'vulnerability', kev: true, cvss: 9.8, packages: ['pip:torch'], areas: ['python-ml-agents'] }), '2026-12-11T05:00:00.000Z');
   assert.equal(prior(store['CVE-2026-2']), 10);
-  const { items, cursor, truncated } = selectPending(store, '2026-12-10T00:00:00.000Z', 10);
-  assert.deepEqual(
-    items.map((i) => i.id),
-    ['CVE-2026-2'],
-  );
-  assert.equal(cursor, t);
-  assert.equal(truncated, 0);
-  assert.equal(selectPending(store, 'never', 1).truncated, 1);
-  assert.equal(compact(store['CVE-2026-2']).docId, 'CVE-2026-2~202612110500');
   assert.equal(docId('news:ab/c'), 'news_ab_c');
 });

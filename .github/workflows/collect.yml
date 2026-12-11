@@ -5,7 +5,7 @@ on:
     - cron: '7 4 * * *' # daily 04:07 UTC (05:07 CET / 06:07 CEST); the Claude judge runs at 06:52 Zürich
   push: # a change to the collector or its config collects once right away (bot commits touch only data/)
     branches: [main]
-    paths: ['src/**', 'watchlist.json', 'sources.json', '.github/workflows/collect.yml']
+    paths: ['src/**', 'watchlist.json', 'sources.json', 'profile.md', '.github/workflows/collect.yml']
   workflow_dispatch:
     inputs:
       days:
@@ -37,23 +37,49 @@ jobs:
         with:
           node-version: 22
       - run: node --test
+      # Pipeline state lives on the unprotected `data` branch; `main` takes changes only through PRs.
+      - name: Load state from the data branch
+        run: |
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git fetch --depth 1 origin data
+            rm -rf data
+            git checkout FETCH_HEAD -- data
+          fi
       - name: Collect
         env:
           GITHUB_TOKEN: ${{ github.token }}
           NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
           DAYS: ${{ inputs.days || '7' }}
         run: node --no-warnings src/collect.js --days "$DAYS"
-      - name: Commit results
+      # Dual-LLM judge. Without the ANTHROPIC_API_KEY secret both steps skip their LLM calls and
+      # data/inbox.json lists everything as pending judgment.
+      - name: Policy (privileged LLM, sees only profile.md)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PRIVILEGED_MODEL: ${{ vars.PRIVILEGED_MODEL }}
+        run: node --no-warnings src/policy.js
+      - name: Judge (quarantined LLM per finding + deterministic scorer)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          QUARANTINED_MODEL: ${{ vars.QUARANTINED_MODEL }}
+        run: node --no-warnings src/judge.js
+      - name: Commit state to the data branch
         env:
           PUSH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name "security-watch-bot"
+          remote="https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          out="$(mktemp -d)/data-branch"
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git fetch --depth 1 origin data
+            git worktree add --detach "$out" FETCH_HEAD
+          else
+            git worktree add --orphan -b data "$out"
+          fi
+          mkdir -p "$out/data"
+          rsync -a --delete data/ "$out/data/"
+          cd "$out"
+          git config user.name "security-watcher-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/
-          git diff --cached --quiet || git commit -m "collect: $(date -u +%Y-%m-%dT%H:%MZ)"
-          for _ in 1 2 3; do
-            remote="https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-            git pull --rebase "$remote" "$GITHUB_REF_NAME" && git push "$remote" "HEAD:$GITHUB_REF_NAME" && exit 0
-            sleep 5
-          done
-          exit 1
+          git add -A data
+          git diff --cached --quiet || git commit -q -m "collect: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push "$remote" HEAD:refs/heads/data
