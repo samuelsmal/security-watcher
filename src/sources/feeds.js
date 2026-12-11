@@ -42,13 +42,18 @@ export function toFindings(xml, feedName, matcher, since) {
 export async function collect(ctx) {
   const out = [];
   const results = await Promise.allSettled(
-    ctx.sources.feeds.map(async (f) => toFindings(await getText(f.url, { retries: 1, headers: { accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml' } }), f.name, ctx.matcher, ctx.since)),
+    ctx.sources.feeds.map(async (f) => {
+      const xml = await getText(f.url, { retries: 1, headers: { accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml' } });
+      const parsed = parseFeed(xml).length;
+      if (!parsed) throw new Error('no items parsed (feed format changed?)');
+      return { parsed, findings: toFindings(xml, f.name, ctx.matcher, ctx.since) };
+    }),
   );
   results.forEach((r, i) => {
     const feed = ctx.sources.feeds[i].name;
     if (r.status === 'fulfilled') {
-      out.push(...r.value);
-      ctx.status[`feed:${feed}`] = { ok: true, count: r.value.length };
+      out.push(...r.value.findings);
+      ctx.status[`feed:${feed}`] = { ok: true, items: r.value.parsed, count: r.value.findings.length };
     } else {
       ctx.status[`feed:${feed}`] = { ok: false, error: String(r.reason?.message ?? r.reason).slice(0, 200) };
     }
