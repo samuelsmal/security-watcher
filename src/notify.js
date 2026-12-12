@@ -1,6 +1,7 @@
 // For the Claude scheduled task (privileged side): prints ONLY code-derived fields from
 // data/inbox.json — ids, area names, counts, timestamps. Never titles, summaries or URLs.
-// Usage: node src/notify.js --since <ISO|never>
+// Usage: node src/notify.js --hours <N>   (alerts judged in the last N hours count as new)
+//        node src/notify.js --since <ISO|never>
 import { parseArgs } from 'node:util';
 import { readJson } from './lib/store.js';
 import { INBOX } from './judge.js';
@@ -23,8 +24,9 @@ export function summarize(inbox, since) {
 }
 
 async function main() {
-  const { values } = parseArgs({ options: { since: { type: 'string' } } });
-  if (!values.since || (values.since !== 'never' && Number.isNaN(Date.parse(values.since)))) throw new Error('usage: --since <ISO|never>');
+  const { values } = parseArgs({ options: { since: { type: 'string' }, hours: { type: 'string' } } });
+  if (values.hours) values.since = new Date(Date.now() - Number(values.hours) * 36e5).toISOString();
+  if (!values.since || (values.since !== 'never' && Number.isNaN(Date.parse(values.since)))) throw new Error('usage: --hours <N> | --since <ISO|never>');
   const inbox = await readJson(INBOX, null);
   if (!inbox) throw new Error(`${INBOX} missing: has the collect workflow run?`);
   console.log(JSON.stringify(summarize(inbox, values.since)));

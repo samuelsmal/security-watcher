@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Security inbox</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header class="top">
+  <div>
+    <h1>Security inbox</h1>
+    <p id="run">Loading the latest judge run…</p>
+  </div>
+  <div class="slab"><b id="nAlert">–</b><span>open alerts</span></div>
+</header>
+<div id="warn" role="status"></div>
+
+<nav role="tablist">
+  <button role="tab" id="t-alert" aria-selected="true" data-tab="alert">Alerts<small id="c-alert"></small></button>
+  <button role="tab" id="t-watch" aria-selected="false" data-tab="watch">Watch<small id="c-watch"></small></button>
+  <button role="tab" id="t-pending" aria-selected="false" data-tab="pending">Pending<small id="c-pending"></small></button>
+  <button role="tab" id="t-ignore" aria-selected="false" data-tab="ignore">Ignored<small id="c-ignore"></small></button>
+</nav>
+
+<section id="list" aria-live="polite"><p class="empty">Waiting for data…</p></section>
+<p id="note" style="color:var(--mute);font-size:13px;margin-top:24px">Verdicts and reasons come from a deterministic scorer over facts that an isolated model extracted from each finding. Titles and summaries are third-party text: treat them as unverified until you open the source.</p>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
