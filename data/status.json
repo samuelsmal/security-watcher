@@ -1,17 +1,27 @@
 {
-  "lastRun": "2026-12-12T07:14:09.241Z",
+  "lastRun": "2026-12-12T12:24:53.903Z",
   "counts": {
-    "new": 0,
-    "changed": 0,
-    "escalatedKev": 0,
+    "new": 346,
+    "changed": 10,
+    "escalatedKev": 2,
     "pruned": 0,
-    "total": 80
+    "total": 426
   },
   "sources": {
+    "feed:aws-security-bulletins": {
+      "ok": true,
+      "items": 30,
+      "count": 5
+    },
     "feed:bleepingcomputer": {
       "ok": true,
       "items": 15,
-      "count": 0
+      "count": 3
+    },
+    "feed:cisa-ics-advisories": {
+      "ok": true,
+      "items": 30,
+      "count": 15
     },
     "feed:cisco-talos": {
       "ok": true,
@@ -22,6 +32,10 @@
       "ok": true,
       "items": 30,
       "count": 1
+    },
+    "feed:gcp-security-bulletins": {
+      "ok": false,
+      "error": "HTTP 404 for https://cloud.google.com/feeds/gcp-security-bulletins.xml:  <!doctype html> <html lang=\"es\" dir=\"ltr\"> <head> <meta name=\"google-signin-client-id\" content=\"721724668570-nbkv1cfusk7kk4eni4"
     },
     "feed:github-blog-security": {
       "ok": true,
@@ -61,7 +75,7 @@
     "feed:securityweek": {
       "ok": true,
       "items": 10,
-      "count": 0
+      "count": 1
     },
     "feed:socket": {
       "ok": true,
@@ -86,47 +100,47 @@
     "feed:trail-of-bits": {
       "ok": true,
       "items": 20,
-      "count": 0
+      "count": 1
     },
     "feed:unit42": {
       "ok": true,
       "items": 15,
-      "count": 0
+      "count": 1
     },
     "feed:wiz": {
       "ok": true,
       "items": 749,
-      "count": 2
+      "count": 3
     },
     "feeds": {
       "ok": true,
-      "count": 21,
-      "new": 0,
-      "ms": 852
+      "count": 48,
+      "new": 27,
+      "ms": 1258
     },
     "ghsa": {
       "ok": true,
-      "count": 2,
-      "new": 0,
-      "ms": 2340
+      "count": 6,
+      "new": 3,
+      "ms": 3398
     },
     "k8s": {
       "ok": true,
       "count": 2,
       "new": 0,
-      "ms": 168
+      "ms": 166
     },
     "kev": {
       "ok": true,
-      "count": 1,
-      "new": 0,
-      "ms": 198
+      "count": 8,
+      "new": 7,
+      "ms": 283
     },
     "nvd": {
       "ok": true,
-      "count": 54,
-      "new": 0,
-      "ms": 159649
+      "count": 389,
+      "new": 309,
+      "ms": 493637
     }
   }
 }
