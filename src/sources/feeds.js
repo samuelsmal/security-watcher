@@ -41,8 +41,10 @@ export function toFindings(xml, feedName, matcher, since) {
 /** Returns findings plus per-feed status; one bad feed never fails the rest. */
 export async function collect(ctx) {
   const out = [];
+  const feeds = ctx.sources.feeds.filter((f) => f.enabled !== false);
+  for (const f of ctx.sources.feeds) if (f.enabled === false) ctx.status[`feed:${f.name}`] = { ok: true, disabled: true, count: 0 };
   const results = await Promise.allSettled(
-    ctx.sources.feeds.map(async (f) => {
+    feeds.map(async (f) => {
       const xml = await getText(f.url, { retries: 1, headers: { accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml' } });
       const parsed = parseFeed(xml).length;
       if (!parsed) throw new Error('no items parsed (feed format changed?)');
@@ -50,7 +52,7 @@ export async function collect(ctx) {
     }),
   );
   results.forEach((r, i) => {
-    const feed = ctx.sources.feeds[i].name;
+    const feed = feeds[i].name;
     if (r.status === 'fulfilled') {
       out.push(...r.value.findings);
       ctx.status[`feed:${feed}`] = { ok: true, items: r.value.parsed, count: r.value.findings.length };
@@ -58,6 +60,6 @@ export async function collect(ctx) {
       ctx.status[`feed:${feed}`] = { ok: false, error: String(r.reason?.message ?? r.reason).slice(0, 200) };
     }
   });
-  if (results.every((r) => r.status === 'rejected')) throw new Error('all feeds failed');
+  if (results.length && results.every((r) => r.status === 'rejected')) throw new Error('all feeds failed');
   return out;
 }

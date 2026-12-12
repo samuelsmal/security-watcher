@@ -1,53 +1,113 @@
 {
-  "$comment": "RSS/Atom feeds for incident news. Items are kept only if they mention a watchlist term. A failing feed is logged in data/status.json and never fails the run.",
+  "$comment": "RSS/Atom feeds for incident news. Policy: original reporting, official vendor/project channels, or research teams of established security vendors with a track record of original discoveries; no aggregators. Set enabled:false to switch a feed off. Items are kept only if they mention a watchlist term. A failing feed is logged in data/status.json and never fails the run.",
   "feeds": [
     {
       "name": "thehackernews",
-      "url": "https://feeds.feedburner.com/TheHackersNews"
+      "url": "https://feeds.feedburner.com/TheHackersNews",
+      "kind": "news site, aggregates and republishes others’ research, much sponsored content",
+      "enabled": false
     },
     {
       "name": "bleepingcomputer",
-      "url": "https://www.bleepingcomputer.com/feed/"
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "kind": "news site, original reporting",
+      "enabled": true
     },
     {
       "name": "krebs",
-      "url": "https://krebsonsecurity.com/feed/"
+      "url": "https://krebsonsecurity.com/feed/",
+      "kind": "independent journalist, original reporting",
+      "enabled": true
     },
     {
       "name": "securityweek",
-      "url": "https://www.securityweek.com/feed/"
+      "url": "https://www.securityweek.com/feed/",
+      "kind": "news site, original reporting and press releases",
+      "enabled": true
     },
     {
       "name": "therecord",
-      "url": "https://therecord.media/feed"
+      "url": "https://therecord.media/feed",
+      "kind": "news site (Recorded Future News), original reporting",
+      "enabled": true
     },
     {
       "name": "stepsecurity",
-      "url": "https://www.stepsecurity.io/blog/rss.xml"
+      "url": "https://www.stepsecurity.io/blog/rss.xml",
+      "kind": "vendor research (supply-chain specialist, younger vendor; original discoveries such as tj-actions)",
+      "enabled": true
     },
     {
       "name": "socket",
-      "url": "https://socket.dev/api/blog/feed.atom"
+      "url": "https://socket.dev/api/blog/feed.atom",
+      "kind": "vendor research (package-malware specialist, younger vendor; original discoveries)",
+      "enabled": true
     },
     {
       "name": "wiz",
-      "url": "https://www.wiz.io/feed/rss.xml"
+      "url": "https://www.wiz.io/feed/rss.xml",
+      "kind": "vendor research (Wiz Research, established cloud-security research team)",
+      "enabled": true
     },
     {
       "name": "github-blog-security",
-      "url": "https://github.blog/security/feed/"
+      "url": "https://github.blog/security/feed/",
+      "kind": "official vendor blog",
+      "enabled": true
     },
     {
       "name": "pypi-blog",
-      "url": "https://blog.pypi.org/feed_rss_created.xml"
+      "url": "https://blog.pypi.org/feed_rss_created.xml",
+      "kind": "official registry blog",
+      "enabled": true
     },
     {
       "name": "hashicorp-security",
-      "url": "https://discuss.hashicorp.com/c/security/52.rss"
+      "url": "https://discuss.hashicorp.com/c/security/52.rss",
+      "kind": "official vendor security bulletins",
+      "enabled": true
     },
     {
       "name": "kubernetes-blog",
-      "url": "https://kubernetes.io/feed.xml"
+      "url": "https://kubernetes.io/feed.xml",
+      "kind": "official project blog",
+      "enabled": true
+    },
+    {
+      "name": "google-project-zero",
+      "url": "https://projectzero.google/feed.xml",
+      "kind": "vendor research (Google Project Zero)",
+      "enabled": true
+    },
+    {
+      "name": "cisco-talos",
+      "url": "https://blog.talosintelligence.com/rss/",
+      "kind": "vendor research (Cisco Talos)",
+      "enabled": true
+    },
+    {
+      "name": "unit42",
+      "url": "https://unit42.paloaltonetworks.com/feed/",
+      "kind": "vendor research (Palo Alto Networks Unit 42)",
+      "enabled": true
+    },
+    {
+      "name": "microsoft-threat-intelligence",
+      "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
+      "kind": "vendor research (Microsoft Threat Intelligence)",
+      "enabled": true
+    },
+    {
+      "name": "trail-of-bits",
+      "url": "https://blog.trailofbits.com/feed/",
+      "kind": "research firm (Trail of Bits)",
+      "enabled": true
+    },
+    {
+      "name": "datadog-security-labs",
+      "url": "https://securitylabs.datadoghq.com/rss/feed.xml",
+      "kind": "vendor research (Datadog Security Labs)",
+      "enabled": true
     }
   ]
 }

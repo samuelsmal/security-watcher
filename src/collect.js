@@ -28,6 +28,19 @@ export function prune(store, now) {
   return removed;
 }
 
+/** Drop findings that came only from feeds that are now disabled. Returns the count. */
+export function dropDisabled(store, sources) {
+  const off = new Set((sources.feeds ?? []).filter((f) => f.enabled === false).map((f) => `feed:${f.name}`));
+  let n = 0;
+  for (const [id, f] of Object.entries(store)) {
+    if (off.size && f.sources?.length && f.sources.every((s) => off.has(s))) {
+      delete store[id];
+      n++;
+    }
+  }
+  return n;
+}
+
 /** Mark every stored CVE (or alias) that is in KEV. Returns the escalated ids. */
 export function escalateKev(store, kevCves, now) {
   const escalated = [];
@@ -82,7 +95,7 @@ async function main() {
     console.log(`${src.name}: ${JSON.stringify(ctx.status[src.name])}`);
   }
   const escalated = ctx.kevCves ? escalateKev(store, ctx.kevCves, now) : [];
-  const pruned = prune(store, nowDate);
+  const pruned = prune(store, nowDate) + dropDisabled(store, ctx.sources);
 
   await writeJson(FINDINGS, sortByKey(store));
   await writeJson(STATUS, { lastRun: now, counts: { ...counts, escalatedKev: escalated.length, pruned, total: Object.keys(store).length }, sources: sortByKey(ctx.status) });

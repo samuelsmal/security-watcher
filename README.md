@@ -10,7 +10,8 @@ third-party text never reaches a model that holds the profile, tools or the abil
 | 2a. Policy | same workflow, `src/policy.js` | `profile.md` only (trusted) | **Privileged LLM** compiles the profile into `data/policy.json` (product weights, signal weights, thresholds). Runs only when `profile.md` changes; never when the policy has `"locked": true`. |
 | 2b. Facts | same workflow, `src/judge.js` | one finding per call, no profile | **Quarantined LLM** returns typed facts (closed enums: products, event type, exploitation, vector, auth, impact, credentials at risk, fix available, injection suspected, plus a ≤ 200-character summary). One independent request per finding: one user message, no tools, no history. |
 | 2c. Score | same workflow, `src/judge/score.js` | policy + facts + collector fields | **Deterministic scorer**: alert / watch / ignore and reasons built from enums and numbers. Writes `data/judgments.json` and `data/inbox.json`. |
-| 3. Sync | Claude scheduled task "Security watcher sync", daily 06:52 Europe/Zurich | counts and ids only | Runs `node src/notify.js`, publishes `data/inbox.json` to the [Security inbox](https://claude.ai/artifact/WszgZVzmRkKMGhnAD8wLuK) by file path (the bytes never pass through the model), sends a push notification for new alerts. Prompt: `docs/sync-prompt.md`. |
+| 3. Publish | same workflow, job `pages` | no model | Deploys `site/` plus `data/inbox.json` to [GitHub Pages](https://samuelsmal.github.io/security-watcher/): a static page with a strict Content-Security-Policy that renders every value as text. |
+| 4. Notify | Claude scheduled task "Security watcher notify", daily 06:52 Europe/Zurich | counts and ids only | Runs `node src/notify.js` for the last 24 hours and sends a push notification for alerts judged in the last 24 hours. Prompt: `docs/notify-prompt.md`. |
 
 ### Why this shape
 
@@ -19,7 +20,7 @@ CaMeL (Debenedetti et al., 2025): the privileged LLM never sees a finding; the q
 one finding and nothing else, and its output is clamped by code to closed vocabularies
 (`src/judge/schemas.js`). Its free-text summary is tainted: it is only displayed (as text, marked
 "Source says"), never fed to another prompt. An injected finding can at most distort its own facts.
-The scheduled task is an agent with tools, so it reads only `notify.js` output, which re-validates
+The scheduled task is an agent with tools, so it reads only `notify.js` output and writes nothing, which re-validates
 ids and area names against strict patterns. Editing `data/policy.json` (with `"locked": true`)
 re-scores everything without LLM calls.
 
@@ -37,10 +38,13 @@ quarantined calls per run, 4 in parallel.
 - **Kubernetes official CVE feed**.
 - **NVD CVE API 2.0**: new CVEs per `nvdKeywords`, kept only if the description matches a watchlist
   term. An optional `NVD_API_KEY` secret raises the rate limit (5 → 50 requests per 30 s).
-- **RSS/Atom feeds** (`sources.json`): The Hacker News, BleepingComputer, Krebs, SecurityWeek, The
-  Record, StepSecurity, Socket, Wiz, GitHub security blog, PyPI blog, HashiCorp security category,
-  Kubernetes blog. Items need a watchlist term in title or summary. This is how vendor breaches and
-  supply-chain incidents are caught.
+- **RSS/Atom feeds** (`sources.json`, each with `kind` and `enabled`). Policy: original reporting,
+  official vendor/project channels, or research teams of established security vendors; no
+  aggregators. Reporting: BleepingComputer, Krebs, SecurityWeek, The Record. Official: GitHub security
+  blog, PyPI blog, HashiCorp security bulletins, Kubernetes blog. Research: Google Project Zero, Cisco
+  Talos, Unit 42, Microsoft Threat Intelligence, Trail of Bits, Datadog Security Labs, Wiz Research,
+  StepSecurity, Socket. The Hacker News (thehackernews.com) is switched off as an aggregator. Items need a watchlist term in title or summary. Switching a feed off also drops the
+  findings that came only from it. The page's Sources tab lists every source with its last-run health.
 
 A failing source is recorded in `data/status.json` and shown on the inbox page; it never fails the
 run. The collector fails only when GHSA, KEV and NVD all fail.
