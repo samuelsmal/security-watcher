@@ -9342,6 +9342,95 @@
       "new"
     ]
   },
+  "CVE-2026-150639": {
+    "id": "CVE-2026-150639",
+    "kind": "vulnerability",
+    "title": "CVE-2026-150639: Glance from 0.7.0 before 0.8.8 contains a stored cross-site scripting vulnerability in the Docker Containers widget that renders unvalidated glance.url container labels through the s…",
+    "summary": "Glance from 0.7.0 before 0.8.8 contains a stored cross-site scripting vulnerability in the Docker Containers widget that renders unvalidated glance.url container labels through the safeURL template function. Attackers controlling a container label can set glance.url to a javascript: URL and glance.same-tab to true, executing JavaScript in the Glance origin when users click the container entry.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150639",
+    "published": "2026-12-12T17:19:21.683Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "dev-tooling",
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Docker",
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "cvss": 2.3,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-12T19:29:15.237Z",
+    "changedAt": "2026-12-12T19:29:15.237Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-150649": {
+    "id": "CVE-2026-150649",
+    "kind": "vulnerability",
+    "title": "CVE-2026-150649: Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Remo…",
+    "summary": "Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can log in to read and modify every tenant's agents, messages and secrets, and run OS commands via COPY FROM PROGRAM.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150649",
+    "published": "2026-12-12T17:19:23.550Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "PostgreSQL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "cvss": 9.3,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-12T19:29:15.237Z",
+    "changedAt": "2026-12-12T19:29:15.237Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-150689": {
+    "id": "CVE-2026-150689",
+    "kind": "vulnerability",
+    "title": "CVE-2026-150689: yet-another-react-lightbox from 3.4.0 before 3.33.2 contains a DOM-based cross-site scripting vulnerability in the Download plugin's saveAs() function, which assigns slide download U…",
+    "summary": "yet-another-react-lightbox from 3.4.0 before 3.33.2 contains a DOM-based cross-site scripting vulnerability in the Download plugin's saveAs() function, which assigns slide download URLs to anchor hrefs without scheme validation. Attackers who control a slide URL can set a javascript: URL that executes in the application's origin in Firefox when victims click Download, exposing DOM, non-HttpOnly cookies and storage.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150689",
+    "published": "2026-12-12T17:19:31.090Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "cvss": 5.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-12T19:29:15.237Z",
+    "changedAt": "2026-12-12T19:29:15.237Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-18407": {
     "id": "CVE-2026-18407",
     "kind": "vulnerability",
@@ -11412,6 +11501,37 @@
     "incident": false,
     "firstSeen": "2026-12-12T12:24:53.903Z",
     "changedAt": "2026-12-12T12:24:53.903Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:499d753c47d4b216": {
+    "id": "news:499d753c47d4b216",
+    "kind": "incident",
+    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "published": "2026-12-12T15:16:54.000Z",
+    "sources": [
+      "feed:bleepingcomputer"
+    ],
+    "areas": [
+      "other-clouds",
+      "python-ml-agents"
+    ],
+    "terms": [
+      "AI agent",
+      "AWS"
+    ],
+    "packages": [],
+    "aliases": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-12T19:29:15.237Z",
+    "changedAt": "2026-12-12T19:29:15.237Z",
     "changes": [
       "new"
     ]

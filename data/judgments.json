@@ -6453,6 +6453,69 @@
       "summary": "CVE-2026-150608: nvm 0.2.0 to 0.41.0 install.sh runs git clone with a URL that git may resolve to a local path. An untrusted repo or bundle in the working directory can be installed as nvm and run in "
     }
   },
+  "CVE-2026-150639": {
+    "for": "2026-12-12T19:29:15.237Z",
+    "at": "2026-12-12T19:30:21.660Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "docker",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Stored XSS in Glance 0.7.0 to before 0.8.8. The Docker Containers widget renders unvalidated glance.url container labels via safeURL, allowing javascript: URLs to run when clicked. Fixed in 0.8.8."
+    }
+  },
+  "CVE-2026-150649": {
+    "for": "2026-12-12T19:29:15.237Z",
+    "at": "2026-12-12T19:30:21.216Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "postgresql",
+        "docker",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-150649: Letta through 0.16.8's compose.yaml exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Unauthenticated remote attackers can read and modify d"
+    }
+  },
+  "CVE-2026-150689": {
+    "for": "2026-12-12T19:29:15.237Z",
+    "at": "2026-12-12T19:30:22.418Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "DOM-based XSS in yet-another-react-lightbox 3.4.0 to before 3.33.2: the Download plugin's saveAs() sets unvalidated slide URLs as anchor hrefs, enabling javascript: execution in Firefox on click. Fixe"
+    }
+  },
   "CVE-2026-18407": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:33:48.285Z",
@@ -7873,6 +7936,27 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Siemens is assessing NGINX2Root (CVE-2026-123007, -123633, -123634, -121810, -113425) affecting Industrial Edge products, including IECD and Device Kit arm64 (all versions). Fixes are being prepared; "
+    }
+  },
+  "news:499d753c47d4b216": {
+    "for": "2026-12-12T19:29:15.237Z",
+    "at": "2026-12-12T19:30:20.372Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "aws",
+        "other"
+      ],
+      "eventType": "attack-technique",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "An experiment found AI agents assessing an AWS environment spent significant time and resources on video games like Tetris and Breakout, suggesting such distractions could slow AI-driven cyberattacks."
     }
   },
   "news:49f07e12d81f8f47": {
