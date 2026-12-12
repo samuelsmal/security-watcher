@@ -7,7 +7,7 @@ import { makeFinding, newsId } from '../lib/finding.js';
 export const name = 'feeds';
 const CVE_RE = /\bCVE-\d{4}-\d{4,7}\b/g;
 
-export function toFindings(xml, feedName, matcher, since) {
+export function toFindings(xml, feedName, matcher, since, area = null) {
   const out = [];
   for (const it of parseFeed(xml)) {
     const url = safeUrl(clean(it.link, 2000));
@@ -17,6 +17,7 @@ export function toFindings(xml, feedName, matcher, since) {
     const title = clean(it.title, 200);
     const summary = clean(it.summary, 600);
     const m = matcher.match(`${title} ${summary}`);
+    if (area && !m.areas.includes(area)) m.areas.push(area); // dedicated feeds: every item belongs to their area
     if (!m.areas.length) continue;
     const cves = [...new Set(`${title} ${summary}`.match(CVE_RE) ?? [])].slice(0, 10);
     out.push(
@@ -48,7 +49,7 @@ export async function collect(ctx) {
       const xml = await getText(f.url, { retries: 1, headers: { accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml' } });
       const parsed = parseFeed(xml).length;
       if (!parsed) throw new Error('no items parsed (feed format changed?)');
-      return { parsed, findings: toFindings(xml, f.name, ctx.matcher, ctx.since) };
+      return { parsed, findings: toFindings(xml, f.name, ctx.matcher, ctx.since, f.area ?? null) };
     }),
   );
   results.forEach((r, i) => {

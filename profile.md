@@ -24,6 +24,18 @@ quickly when something in their stack is exploited or compromised.
   Python (CPython, pip). A vulnerability in a runtime, compiler, package manager or registry, or a
   compromised popular package in these ecosystems, matters as much as one in a platform product.
 
+- Other clouds and data platforms some clients use: AWS, Google Cloud, Snowflake.
+- Enterprise and industrial systems at manufacturing and insurance clients: SAP (S/4HANA, NetWeaver,
+  BTP, Datasphere) as a key data source; OT/ICS at factories (Siemens, Rockwell, Schneider, OPC UA,
+  MQTT brokers), which the edge platforms connect to.
+- Delivery tooling: GitLab, Jenkins, Atlassian Jira/Confluence, Docker and container registries.
+- Infrastructure underneath: Linux on edge nodes (kernel, OpenSSH, glibc, OpenSSL), databases
+  (PostgreSQL, SQL Server, Redis, MongoDB, Elasticsearch), observability (Grafana, Prometheus,
+  OpenTelemetry).
+- Client perimeter appliances (Fortinet, Palo Alto, Ivanti, Citrix, Cisco ASA, SonicWall): not
+  operated by the consultant, but worth an alert when actively exploited so clients can be warned;
+  otherwise low priority.
+
 ## What deserves an alert (same day)
 
 - A vulnerability in the stack that is exploited in the wild, or critical and reachable over the

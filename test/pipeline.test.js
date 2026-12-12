@@ -189,3 +189,14 @@ test('Bun is watched without matching "bundle"', () => {
   assert.deepEqual(matcher.match('oven-sh/bun release 1.4').areas, ['languages-runtimes']);
   assert.deepEqual(areasForPackage(watchlist, 'npm', 'bun'), ['languages-runtimes']);
 });
+
+test('feeds with an area keep every item; new areas match', () => {
+  const xml = '<rss><channel><item><title>Delta Electronics DIAEnergie</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-1</link><description>Advisory</description></item></channel></rss>';
+  const [f] = feeds.toFindings(xml, 'cisa-ics-advisories', matcher, since, 'ot-ics');
+  assert.deepEqual(f.areas, ['ot-ics']);
+  assert.equal(feeds.toFindings(xml, 'other', matcher, since).length, 0);
+  assert.deepEqual(areasForKev(watchlist, 'SAP', 'NetWeaver'), ['sap']);
+  assert.deepEqual(areasForKev(watchlist, 'Fortinet', 'FortiOS'), ['perimeter']);
+  assert.ok(matcher.match('Snowflake customers hit by credential stuffing').areas.includes('other-clouds'));
+  assert.deepEqual(matcher.match('Sapphire and sapling').areas, [], 'SAP terms are specific phrases');
+});

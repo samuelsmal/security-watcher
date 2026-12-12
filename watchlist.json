@@ -412,6 +412,403 @@
         "CPython",
         "Bun runtime"
       ]
+    },
+    "other-clouds": {
+      "terms": [
+        "AWS",
+        "Amazon Web Services",
+        "Amazon S3",
+        "Amazon EKS",
+        "Amazon Bedrock",
+        "AWS IAM",
+        "Google Cloud",
+        "GCP",
+        "GKE",
+        "Vertex AI",
+        "BigQuery",
+        "Cloud Run",
+        "Snowflake",
+        "Snowpark"
+      ],
+      "packages": {
+        "pip": [
+          "boto3",
+          "botocore",
+          "google-cloud-storage",
+          "google-auth",
+          "google-cloud-aiplatform",
+          "snowflake-connector-python",
+          "snowflake-snowpark-python"
+        ],
+        "go": [
+          "github.com/aws/aws-sdk-go-v2",
+          "cloud.google.com/go/storage"
+        ],
+        "maven": [
+          "software.amazon.awssdk:auth",
+          "com.google.cloud:google-cloud-storage",
+          "net.snowflake:snowflake-jdbc"
+        ],
+        "npm": [
+          "@aws-sdk/client-s3",
+          "snowflake-sdk"
+        ]
+      },
+      "kev": [
+        {
+          "vendor": "Amazon"
+        },
+        {
+          "vendor": "Google",
+          "product": "Cloud"
+        },
+        {
+          "vendor": "Snowflake"
+        }
+      ],
+      "nvdKeywords": [
+        "Amazon Web Services",
+        "AWS SDK",
+        "Google Cloud",
+        "Snowflake"
+      ]
+    },
+    "sap": {
+      "terms": [
+        "SAP NetWeaver",
+        "SAP S/4HANA",
+        "SAP HANA",
+        "SAP BTP",
+        "SAP Datasphere",
+        "SAP BusinessObjects",
+        "SAP Business Technology Platform",
+        "SAP Security Patch Day",
+        "SAP GUI"
+      ],
+      "packages": {
+        "pip": [
+          "hdbcli"
+        ],
+        "npm": [
+          "@sap/hana-client"
+        ]
+      },
+      "kev": [
+        {
+          "vendor": "SAP"
+        }
+      ],
+      "nvdKeywords": [
+        "SAP NetWeaver",
+        "SAP S/4HANA",
+        "SAP HANA",
+        "SAP BusinessObjects",
+        "SAP BTP"
+      ]
+    },
+    "ot-ics": {
+      "terms": [
+        "ICS",
+        "SCADA",
+        "PLC",
+        "OPC UA",
+        "MQTT",
+        "Mosquitto",
+        "HiveMQ",
+        "Siemens",
+        "SIMATIC",
+        "Rockwell Automation",
+        "Schneider Electric",
+        "Beckhoff",
+        "Phoenix Contact",
+        "industrial control"
+      ],
+      "packages": {
+        "pip": [
+          "paho-mqtt",
+          "asyncua",
+          "opcua"
+        ],
+        "maven": [
+          "org.eclipse.milo:sdk-client",
+          "org.eclipse.paho:org.eclipse.paho.client.mqttv3"
+        ],
+        "npm": [
+          "mqtt",
+          "node-opcua"
+        ]
+      },
+      "kev": [
+        {
+          "vendor": "Siemens"
+        },
+        {
+          "vendor": "Rockwell"
+        },
+        {
+          "vendor": "Schneider"
+        },
+        {
+          "vendor": "Eclipse",
+          "product": "Mosquitto"
+        }
+      ],
+      "nvdKeywords": [
+        "SIMATIC",
+        "Rockwell Automation",
+        "Schneider Electric",
+        "OPC UA",
+        "Mosquitto",
+        "HiveMQ"
+      ]
+    },
+    "dev-tooling": {
+      "terms": [
+        "GitLab",
+        "Jenkins",
+        "Atlassian",
+        "Jira",
+        "Confluence",
+        "Bitbucket",
+        "Docker",
+        "Docker Hub",
+        "Harbor",
+        "Artifactory",
+        "JFrog",
+        "Sonatype Nexus",
+        "container registry"
+      ],
+      "packages": {
+        "go": [
+          "github.com/docker/docker",
+          "github.com/moby/moby",
+          "github.com/goharbor/harbor"
+        ],
+        "maven": [
+          "org.jenkins-ci.main:jenkins-core"
+        ]
+      },
+      "kev": [
+        {
+          "vendor": "GitLab"
+        },
+        {
+          "vendor": "Jenkins"
+        },
+        {
+          "vendor": "Atlassian"
+        },
+        {
+          "vendor": "Docker"
+        },
+        {
+          "vendor": "JFrog"
+        },
+        {
+          "vendor": "Sonatype"
+        }
+      ],
+      "nvdKeywords": [
+        "GitLab",
+        "Jenkins",
+        "Atlassian Confluence",
+        "Atlassian Jira",
+        "Docker Desktop",
+        "Harbor"
+      ]
+    },
+    "perimeter": {
+      "$comment": "Client VPNs and firewalls: KEV and news only (no NVD keywords), to keep the volume down.",
+      "terms": [
+        "Fortinet",
+        "FortiGate",
+        "FortiOS",
+        "FortiWeb",
+        "PAN-OS",
+        "GlobalProtect",
+        "Palo Alto Networks",
+        "Ivanti",
+        "Connect Secure",
+        "Citrix",
+        "NetScaler",
+        "Cisco ASA",
+        "Firepower",
+        "SonicWall",
+        "Check Point",
+        "F5 BIG-IP"
+      ],
+      "packages": {},
+      "kev": [
+        {
+          "vendor": "Fortinet"
+        },
+        {
+          "vendor": "Palo Alto Networks"
+        },
+        {
+          "vendor": "Ivanti"
+        },
+        {
+          "vendor": "Citrix"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Adaptive Security"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Firepower"
+        },
+        {
+          "vendor": "SonicWall"
+        },
+        {
+          "vendor": "Check Point"
+        },
+        {
+          "vendor": "F5"
+        }
+      ],
+      "nvdKeywords": []
+    },
+    "linux-edge": {
+      "$comment": "Linux kernel CVEs are too many for NVD keywords; the kernel comes in via KEV and news.",
+      "terms": [
+        "Linux kernel",
+        "OpenSSH",
+        "glibc",
+        "sudo",
+        "systemd",
+        "OpenSSL",
+        "XZ Utils",
+        "libssh",
+        "polkit"
+      ],
+      "packages": {},
+      "kev": [
+        {
+          "vendor": "Linux",
+          "product": "Kernel"
+        },
+        {
+          "vendor": "OpenBSD",
+          "product": "OpenSSH"
+        },
+        {
+          "vendor": "GNU",
+          "product": "glibc"
+        },
+        {
+          "vendor": "Sudo"
+        },
+        {
+          "vendor": "OpenSSL"
+        },
+        {
+          "vendor": "Tukaani"
+        }
+      ],
+      "nvdKeywords": [
+        "OpenSSH",
+        "glibc",
+        "OpenSSL",
+        "sudo"
+      ]
+    },
+    "databases": {
+      "terms": [
+        "PostgreSQL",
+        "SQL Server",
+        "Redis",
+        "MongoDB",
+        "Elasticsearch",
+        "OpenSearch",
+        "MySQL",
+        "MariaDB"
+      ],
+      "packages": {
+        "pip": [
+          "psycopg",
+          "psycopg2",
+          "pymongo",
+          "redis",
+          "elasticsearch"
+        ],
+        "maven": [
+          "org.postgresql:postgresql",
+          "com.microsoft.sqlserver:mssql-jdbc"
+        ],
+        "npm": [
+          "pg",
+          "mongodb",
+          "redis"
+        ]
+      },
+      "kev": [
+        {
+          "vendor": "PostgreSQL"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "SQL Server"
+        },
+        {
+          "vendor": "Redis"
+        },
+        {
+          "vendor": "MongoDB"
+        },
+        {
+          "vendor": "Elastic"
+        },
+        {
+          "vendor": "Oracle",
+          "product": "MySQL"
+        }
+      ],
+      "nvdKeywords": [
+        "PostgreSQL",
+        "Microsoft SQL Server",
+        "Redis",
+        "MongoDB",
+        "Elasticsearch"
+      ]
+    },
+    "observability": {
+      "terms": [
+        "Grafana",
+        "Prometheus",
+        "Loki",
+        "OpenTelemetry",
+        "Fluent Bit",
+        "Alertmanager"
+      ],
+      "packages": {
+        "go": [
+          "github.com/grafana/grafana",
+          "github.com/prometheus/prometheus",
+          "github.com/grafana/loki/v3",
+          "go.opentelemetry.io/collector",
+          "github.com/open-telemetry/opentelemetry-collector-contrib"
+        ],
+        "pip": [
+          "opentelemetry-sdk"
+        ]
+      },
+      "kev": [
+        {
+          "vendor": "Grafana"
+        },
+        {
+          "vendor": "Prometheus"
+        }
+      ],
+      "nvdKeywords": [
+        "Grafana",
+        "Prometheus",
+        "OpenTelemetry",
+        "Fluent Bit"
+      ]
     }
   },
   "incidentTerms": [
