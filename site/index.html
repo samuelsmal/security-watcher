@@ -27,6 +27,19 @@
   <button role="tab" id="t-ignore" aria-selected="false" data-tab="ignore">Ignored<small id="c-ignore"></small></button>
   <button role="tab" id="t-sources" aria-selected="false" data-tab="sources">Sources<small id="c-sources"></small></button>
 </nav>
+<p id="explain" class="explain"></p>
+<div id="tools" class="tools">
+  <label>Sort <select id="sort">
+    <option value="score">Score, highest first</option>
+    <option value="published">Published, newest first</option>
+    <option value="judged">Judged, newest first</option>
+    <option value="cvss">CVSS, highest first</option>
+  </select></label>
+  <label>Technology <select id="tech"><option value="">All</option></select></label>
+  <label>Type <select id="etype"><option value="">All</option></select></label>
+  <label class="grow">Search <input id="q" type="search" placeholder="Title, CVE or package" autocomplete="off"></label>
+  <label class="check"><input id="kevOnly" type="checkbox"> Known exploited only</label>
+</div>
 
 <section id="list" aria-live="polite"><p class="empty">Waiting for data…</p></section>
 <p id="note" style="color:var(--mute);font-size:13px;margin-top:24px">Verdicts and reasons come from a deterministic scorer over facts that an isolated model extracted from each finding. Titles and summaries are third-party text: treat them as unverified until you open the source.</p>

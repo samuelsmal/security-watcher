@@ -9,6 +9,49 @@ const day = (iso) => { const d = new Date(iso); return Number.isNaN(d.getTime())
 const TABS = ['alert', 'watch', 'pending', 'ignore', 'sources'];
 
 let tab = 'alert', inbox = null;
+const state = { sort: 'score', tech: '', etype: '', q: '', kevOnly: false };
+try { Object.assign(state, JSON.parse(localStorage.getItem('sw-filters') || '{}')); } catch { /* storage unavailable */ }
+const save = () => { try { localStorage.setItem('sw-filters', JSON.stringify(state)); } catch { /* storage unavailable */ } };
+
+// Products come from the judge; pending items only have collector areas.
+const techOf = (f) => (f.products && f.products.length ? f.products : f.areas || []);
+const SORTS = {
+  score: (a, b) => (b.score ?? -1) - (a.score ?? -1) || (b.published ?? '').localeCompare(a.published ?? ''),
+  published: (a, b) => (b.published ?? '').localeCompare(a.published ?? ''),
+  judged: (a, b) => (b.judgedAt ?? b.changedAt ?? '').localeCompare(a.judgedAt ?? a.changedAt ?? ''),
+  cvss: (a, b) => (b.cvss ?? -1) - (a.cvss ?? -1) || (b.score ?? -1) - (a.score ?? -1),
+};
+
+function applyFilters(items) {
+  const q = state.q.trim().toLowerCase();
+  return items
+    .filter((f) => !state.tech || techOf(f).includes(state.tech))
+    .filter((f) => !state.etype || (f.eventType || f.kind) === state.etype)
+    .filter((f) => !state.kevOnly || f.kev)
+    .filter((f) => !q || [f.title, f.id, ...(f.packages || [])].some((x) => String(x || '').toLowerCase().includes(q)))
+    .sort(SORTS[state.sort] || SORTS.score);
+}
+
+function fillSelect(id, values, current) {
+  const counts = new Map();
+  for (const v of values) counts.set(v, (counts.get(v) || 0) + 1);
+  const opts = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  if (current && !counts.has(current)) opts.push([current, 0]);
+  $(id).innerHTML = '<option value="">All</option>' + opts.map(([v, n]) => `<option value="${esc(v)}">${esc(v)} (${n})</option>`).join('');
+  $(id).value = current;
+}
+
+function explain(t) {
+  const th = inbox?.policy?.thresholds || {};
+  const text = {
+    alert: `Act today. Score ${th.alert ?? '?'} or more: typically exploited in the wild, a malicious or compromised release, a vendor breach exposing credentials, or a critical flaw reachable without authentication, in a product your stack relies on.`,
+    watch: `Read when you have time. Score ${th.watch ?? '?'} to ${th.alert ?? '?'}: relevant to your stack but not urgent, such as high severity without known exploitation, issues that need an unusual setup, or useful incident write-ups. Unclear relevance is capped here.`,
+    pending: 'Collected but not judged yet. The next collector run retries these.',
+    ignore: `Score below ${th.watch ?? '?'}, keyword false positives, or products outside your stack. Kept for 14 days so you can check the judge.`,
+    sources: 'Where findings come from, and how each source did in the last collector run.',
+  };
+  $('explain').textContent = (text[t] || '') + (t === 'sources' ? '' : ' Score = sum of signal points (exploitation, severity, impact) × the product\'s weight in your profile ÷ 3.');
+}
 
 function card(f) {
   const url = https(f.url);
@@ -46,8 +89,16 @@ function render() {
   for (const t of TABS) $('c-' + t).textContent = ` ${t === 'pending' ? (inbox.counts?.pending ?? lists.pending.length) : lists[t].length}`;
   for (const b of document.querySelectorAll('nav button')) b.setAttribute('aria-selected', String(b.dataset.tab === tab));
   const empty = { alert: 'No open alerts.', watch: 'Nothing on the watch list.', pending: 'Nothing waiting for the judge.', ignore: 'No ignored findings in the last 14 days.' };
+  explain(tab);
+  $('tools').hidden = tab === 'sources';
   if (tab === 'sources') { $('list').innerHTML = sourcesHtml(inbox.sources || []); return; }
-  $('list').innerHTML = lists[tab].map((f) => card(f)).join('') || `<p class="empty">${empty[tab]}</p>`;
+  const all = lists[tab];
+  fillSelect('tech', all.flatMap(techOf), state.tech);
+  fillSelect('etype', all.map((f) => f.eventType || f.kind).filter(Boolean), state.etype);
+  $('sort').value = state.sort; $('q').value = state.q; $('kevOnly').checked = state.kevOnly;
+  const shown = applyFilters(all);
+  const filtered = shown.length !== all.length ? `<p class="shown">Showing ${shown.length} of ${all.length}</p>` : '';
+  $('list').innerHTML = filtered + (shown.map((f) => card(f)).join('') || `<p class="empty">${all.length ? 'Nothing matches these filters.' : empty[tab]}</p>`);
 }
 
 function showRun(r) {
@@ -62,6 +113,10 @@ function showRun(r) {
   $('warn').textContent = w.join(' ');
 }
 
+for (const id of ['sort', 'tech', 'etype']) $(id).addEventListener('change', (e) => { state[id] = e.target.value; save(); render(); });
+$('kevOnly').addEventListener('change', (e) => { state.kevOnly = e.target.checked; save(); render(); });
+let qTimer;
+$('q').addEventListener('input', (e) => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value; save(); render(); }, 150); });
 document.querySelector('nav').addEventListener('click', (e) => { const b = e.target.closest('button[data-tab]'); if (b) { tab = b.dataset.tab; render(); } });
 
 (async () => {

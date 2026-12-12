@@ -33,3 +33,14 @@ nav small{font-weight:600;margin-left:4px}
 .ig{padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
 .ig b{font-weight:700}
 @media(max-width:600px){.f{grid-template-columns:minmax(0,1fr)}.act{flex-direction:row;align-items:start}}
+
+.explain{color:var(--mute);font-size:14px;margin:4px 0 12px}
+.explain:empty{display:none}
+.tools{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:end;margin:0 0 8px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.tools[hidden]{display:none}
+.tools label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:var(--mute)}
+.tools label.grow{flex:1 1 200px}
+.tools label.check{flex-direction:row;align-items:center;min-height:44px;gap:8px;color:var(--ink)}
+.tools select,.tools input[type=search]{font:inherit;font-size:16px;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink)}
+.tools input[type=checkbox]{width:20px;height:20px}
+.shown{color:var(--mute);font-size:13px;padding:8px 0 0}
