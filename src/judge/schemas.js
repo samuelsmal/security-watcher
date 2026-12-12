@@ -9,7 +9,8 @@ export const PRODUCTS = [
   'terraform', 'opentofu', 'vault', 'consul', 'hashicorp-other',
   'claude-code', 'coding-agents', 'mcp', 'github-actions', 'github',
   'pytorch', 'lightning', 'huggingface', 'langchain', 'vllm', 'ollama', 'jupyter', 'pypi', 'npm',
-  'anthropic', 'other',
+  'anthropic',
+  'java-jvm', 'spring', 'log4j', 'tomcat', 'netty', 'maven', 'nodejs', 'typescript', 'express', 'nextjs', 'rust', 'crates-io', 'tokio', 'python', 'other',
 ];
 
 export const EVENT_TYPES = ['vulnerability', 'malicious-package', 'supply-chain-compromise', 'vendor-breach', 'attack-technique', 'advisory-update', 'product-news', 'other'];

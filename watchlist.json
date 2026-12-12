@@ -2,9 +2,24 @@
   "$comment": "What counts as 'my stack'. terms: word-start, case-insensitive matches in titles/descriptions. packages: exact names for the GitHub Advisory Database. kev: CISA KEV vendorProject/product substrings. nvdKeywords: one NVD keywordSearch each.",
   "areas": {
     "streaming": {
-      "terms": ["Kafka", "Confluent", "Flink", "Event Hubs", "Schema Registry", "Kafka Connect", "Redpanda", "ksqlDB", "Debezium"],
+      "terms": [
+        "Kafka",
+        "Confluent",
+        "Flink",
+        "Event Hubs",
+        "Schema Registry",
+        "Kafka Connect",
+        "Redpanda",
+        "ksqlDB",
+        "Debezium"
+      ],
       "packages": {
-        "pip": ["confluent-kafka", "kafka-python", "apache-flink", "aiokafka"],
+        "pip": [
+          "confluent-kafka",
+          "kafka-python",
+          "apache-flink",
+          "aiokafka"
+        ],
         "maven": [
           "org.apache.kafka:kafka-clients",
           "org.apache.kafka:kafka_2.13",
@@ -18,20 +33,109 @@
           "io.debezium:debezium-core"
         ]
       },
-      "kev": [{ "vendor": "Apache", "product": "Kafka" }, { "vendor": "Apache", "product": "Flink" }, { "vendor": "Confluent" }],
-      "nvdKeywords": ["Apache Kafka", "Apache Flink", "Confluent"]
+      "kev": [
+        {
+          "vendor": "Apache",
+          "product": "Kafka"
+        },
+        {
+          "vendor": "Apache",
+          "product": "Flink"
+        },
+        {
+          "vendor": "Confluent"
+        }
+      ],
+      "nvdKeywords": [
+        "Apache Kafka",
+        "Apache Flink",
+        "Confluent"
+      ]
     },
     "azure-databricks": {
-      "terms": ["Azure", "Databricks", "Key Vault", "Entra", "Azure AD", "Private Endpoint", "Unity Catalog", "MLflow", "Spark", "Delta Lake", "Microsoft 365"],
+      "terms": [
+        "Azure",
+        "Databricks",
+        "Key Vault",
+        "Entra",
+        "Azure AD",
+        "Private Endpoint",
+        "Unity Catalog",
+        "MLflow",
+        "Spark",
+        "Delta Lake",
+        "Microsoft 365"
+      ],
       "packages": {
-        "pip": ["databricks-sdk", "databricks-connect", "databricks-sql-connector", "mlflow", "pyspark", "delta-spark", "azure-identity", "azure-keyvault-secrets", "azure-storage-blob", "msal"],
-        "maven": ["com.azure:azure-identity", "com.azure:azure-security-keyvault-secrets", "com.databricks:databricks-jdbc", "com.databricks:databricks-sdk-java", "org.apache.spark:spark-core_2.12", "org.apache.spark:spark-core_2.13", "com.microsoft.azure:msal4j"]
+        "pip": [
+          "databricks-sdk",
+          "databricks-connect",
+          "databricks-sql-connector",
+          "mlflow",
+          "pyspark",
+          "delta-spark",
+          "azure-identity",
+          "azure-keyvault-secrets",
+          "azure-storage-blob",
+          "msal"
+        ],
+        "maven": [
+          "com.azure:azure-identity",
+          "com.azure:azure-security-keyvault-secrets",
+          "com.databricks:databricks-jdbc",
+          "com.databricks:databricks-sdk-java",
+          "org.apache.spark:spark-core_2.12",
+          "org.apache.spark:spark-core_2.13",
+          "com.microsoft.azure:msal4j"
+        ]
       },
-      "kev": [{ "vendor": "Microsoft", "product": "Azure" }, { "vendor": "Microsoft", "product": "Entra" }, { "vendor": "Databricks" }, { "vendor": "Apache", "product": "Spark" }],
-      "nvdKeywords": ["Databricks", "Azure Key Vault", "Azure Storage", "Microsoft Entra", "Azure Databricks", "MLflow", "Apache Spark"]
+      "kev": [
+        {
+          "vendor": "Microsoft",
+          "product": "Azure"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Entra"
+        },
+        {
+          "vendor": "Databricks"
+        },
+        {
+          "vendor": "Apache",
+          "product": "Spark"
+        }
+      ],
+      "nvdKeywords": [
+        "Databricks",
+        "Azure Key Vault",
+        "Azure Storage",
+        "Microsoft Entra",
+        "Azure Databricks",
+        "MLflow",
+        "Apache Spark"
+      ]
     },
     "k8s-edge-iac": {
-      "terms": ["Kubernetes", "k3s", "k8s", "kubelet", "containerd", "runc", "Podman", "Helm", "Terraform", "HashiCorp", "Vault", "Consul", "OpenTofu", "Argo CD", "ingress-nginx", "etcd", "Istio"],
+      "terms": [
+        "Kubernetes",
+        "k3s",
+        "k8s",
+        "kubelet",
+        "containerd",
+        "runc",
+        "Podman",
+        "Helm",
+        "Terraform",
+        "HashiCorp",
+        "Vault",
+        "Consul",
+        "OpenTofu",
+        "Argo CD",
+        "ingress-nginx",
+        "etcd",
+        "Istio"
+      ],
       "packages": {
         "go": [
           "k8s.io/kubernetes",
@@ -53,20 +157,272 @@
           "go.etcd.io/etcd/server/v3"
         ]
       },
-      "kev": [{ "vendor": "Kubernetes" }, { "vendor": "HashiCorp" }, { "vendor": "Red Hat", "product": "Podman" }, { "vendor": "Linux Foundation", "product": "runc" }],
-      "nvdKeywords": ["Kubernetes", "k3s", "HashiCorp", "Terraform", "Podman", "containerd", "runc", "Helm"]
+      "kev": [
+        {
+          "vendor": "Kubernetes"
+        },
+        {
+          "vendor": "HashiCorp"
+        },
+        {
+          "vendor": "Red Hat",
+          "product": "Podman"
+        },
+        {
+          "vendor": "Linux Foundation",
+          "product": "runc"
+        }
+      ],
+      "nvdKeywords": [
+        "Kubernetes",
+        "k3s",
+        "HashiCorp",
+        "Terraform",
+        "Podman",
+        "containerd",
+        "runc",
+        "Helm"
+      ]
     },
     "python-ml-agents": {
-      "terms": ["PyTorch", "Lightning", "PyPI", "Hugging Face", "LangChain", "LangGraph", "MCP", "Model Context Protocol", "Claude Code", "Anthropic", "coding agent", "AI agent", "prompt injection", "GitHub Actions", "safetensors", "vLLM", "Ollama", "llama.cpp", "Jupyter", "supply chain", "supply-chain", "malicious package", "typosquat", "npm", "CI/CD"],
+      "terms": [
+        "PyTorch",
+        "Lightning",
+        "PyPI",
+        "Hugging Face",
+        "LangChain",
+        "LangGraph",
+        "MCP",
+        "Model Context Protocol",
+        "Claude Code",
+        "Anthropic",
+        "coding agent",
+        "AI agent",
+        "prompt injection",
+        "GitHub Actions",
+        "safetensors",
+        "vLLM",
+        "Ollama",
+        "llama.cpp",
+        "Jupyter",
+        "supply chain",
+        "supply-chain",
+        "malicious package",
+        "typosquat",
+        "npm",
+        "CI/CD"
+      ],
       "packages": {
-        "pip": ["torch", "lightning", "pytorch-lightning", "transformers", "huggingface-hub", "safetensors", "langchain", "langchain-core", "langchain-community", "langgraph", "mcp", "anthropic", "openai", "vllm", "llama-cpp-python", "jupyterlab", "notebook", "jupyter-server"],
-        "npm": ["@anthropic-ai/claude-code", "@anthropic-ai/sdk", "@modelcontextprotocol/sdk", "@modelcontextprotocol/inspector"],
-        "go": ["github.com/ollama/ollama"],
-        "actions": ["*"]
+        "pip": [
+          "torch",
+          "lightning",
+          "pytorch-lightning",
+          "transformers",
+          "huggingface-hub",
+          "safetensors",
+          "langchain",
+          "langchain-core",
+          "langchain-community",
+          "langgraph",
+          "mcp",
+          "anthropic",
+          "openai",
+          "vllm",
+          "llama-cpp-python",
+          "jupyterlab",
+          "notebook",
+          "jupyter-server"
+        ],
+        "npm": [
+          "@anthropic-ai/claude-code",
+          "@anthropic-ai/sdk",
+          "@modelcontextprotocol/sdk",
+          "@modelcontextprotocol/inspector"
+        ],
+        "go": [
+          "github.com/ollama/ollama"
+        ],
+        "actions": [
+          "*"
+        ]
       },
-      "kev": [{ "vendor": "PyTorch" }, { "vendor": "Linux Foundation", "product": "PyTorch" }, { "vendor": "LangChain" }, { "vendor": "Ollama" }, { "vendor": "GitHub" }, { "vendor": "Jupyter" }],
-      "nvdKeywords": ["PyTorch", "LangChain", "Model Context Protocol", "Hugging Face", "vLLM", "Ollama", "Claude Code"]
+      "kev": [
+        {
+          "vendor": "PyTorch"
+        },
+        {
+          "vendor": "Linux Foundation",
+          "product": "PyTorch"
+        },
+        {
+          "vendor": "LangChain"
+        },
+        {
+          "vendor": "Ollama"
+        },
+        {
+          "vendor": "GitHub"
+        },
+        {
+          "vendor": "Jupyter"
+        }
+      ],
+      "nvdKeywords": [
+        "PyTorch",
+        "LangChain",
+        "Model Context Protocol",
+        "Hugging Face",
+        "vLLM",
+        "Ollama",
+        "Claude Code"
+      ]
+    },
+    "languages-runtimes": {
+      "terms": [
+        "Java",
+        "OpenJDK",
+        "JDK",
+        "JVM",
+        "Spring Framework",
+        "Spring Boot",
+        "Log4j",
+        "Jackson",
+        "Netty",
+        "Tomcat",
+        "Gradle",
+        "Maven",
+        "Node.js",
+        "Nodejs",
+        "TypeScript",
+        "Deno",
+        "Next.js",
+        "Express.js",
+        "Rust",
+        "rustc",
+        "Cargo",
+        "crates.io",
+        "Tokio",
+        "rustls",
+        "CPython"
+      ],
+      "packages": {
+        "maven": [
+          "org.springframework:spring-core",
+          "org.springframework:spring-web",
+          "org.springframework:spring-webmvc",
+          "org.springframework.boot:spring-boot",
+          "org.springframework.security:spring-security-core",
+          "org.apache.logging.log4j:log4j-core",
+          "com.fasterxml.jackson.core:jackson-databind",
+          "io.netty:netty-handler",
+          "io.netty:netty-codec-http",
+          "io.netty:netty-codec-http2",
+          "org.apache.tomcat.embed:tomcat-embed-core",
+          "org.yaml:snakeyaml",
+          "org.apache.commons:commons-text",
+          "com.google.protobuf:protobuf-java",
+          "io.grpc:grpc-netty",
+          "org.apache.avro:avro"
+        ],
+        "npm": [
+          "express",
+          "next",
+          "axios",
+          "ws",
+          "undici",
+          "jsonwebtoken",
+          "node-fetch",
+          "typescript",
+          "esbuild",
+          "vite"
+        ],
+        "rust": [
+          "tokio",
+          "hyper",
+          "h2",
+          "rustls",
+          "openssl",
+          "reqwest",
+          "axum",
+          "ring",
+          "serde_json",
+          "time",
+          "rdkafka"
+        ],
+        "pip": [
+          "pip",
+          "setuptools",
+          "requests",
+          "urllib3",
+          "cryptography",
+          "pyyaml",
+          "jinja2"
+        ]
+      },
+      "kev": [
+        {
+          "vendor": "Oracle",
+          "product": "Java"
+        },
+        {
+          "vendor": "VMware",
+          "product": "Spring"
+        },
+        {
+          "vendor": "Broadcom",
+          "product": "Spring"
+        },
+        {
+          "vendor": "Apache",
+          "product": "Log4j"
+        },
+        {
+          "vendor": "Apache",
+          "product": "Tomcat"
+        },
+        {
+          "vendor": "Node.js"
+        },
+        {
+          "vendor": "OpenJS"
+        },
+        {
+          "vendor": "Rust"
+        },
+        {
+          "vendor": "Python"
+        }
+      ],
+      "nvdKeywords": [
+        "Java SE",
+        "OpenJDK",
+        "Spring Framework",
+        "Log4j",
+        "Apache Tomcat",
+        "Netty",
+        "Node.js",
+        "Next.js",
+        "Rust",
+        "crates.io",
+        "CPython"
+      ]
     }
   },
-  "incidentTerms": ["breach", "breached", "hacked", "hack", "compromise", "compromised", "backdoor", "stolen", "leak", "leaked", "ransomware", "intrusion", "hijacked", "malware", "exfiltrated"]
+  "incidentTerms": [
+    "breach",
+    "breached",
+    "hacked",
+    "hack",
+    "compromise",
+    "compromised",
+    "backdoor",
+    "stolen",
+    "leak",
+    "leaked",
+    "ransomware",
+    "intrusion",
+    "hijacked",
+    "malware",
+    "exfiltrated"
+  ]
 }

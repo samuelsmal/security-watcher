@@ -1,7 +1,8 @@
 # security-watcher
 
 Daily watch for vulnerabilities and incidents that touch my stack (streaming, Azure + Databricks,
-Kubernetes/edge/IaC, Python/ML/agents), judged with a dual-LLM design so that untrusted
+Kubernetes/edge/IaC, Python/ML/agents, and the Java, JavaScript/Node.js, Rust and Python runtimes and
+ecosystems), judged with a dual-LLM design so that untrusted
 third-party text never reaches a model that holds the profile, tools or the ability to notify.
 
 | Step | Runs where | Sees | Does |

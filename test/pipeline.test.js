@@ -41,7 +41,7 @@ test('matcher: word-start, case-insensitive, area tagging', () => {
 test('package and KEV area lookup', () => {
   assert.deepEqual(areasForPackage(watchlist, 'pip', 'Lightning'), ['python-ml-agents']);
   assert.deepEqual(areasForPackage(watchlist, 'actions', 'tj-actions/changed-files'), ['python-ml-agents']);
-  assert.deepEqual(areasForPackage(watchlist, 'pip', 'requests'), []);
+  assert.deepEqual(areasForPackage(watchlist, 'pip', 'some-unwatched-package'), []);
   assert.deepEqual(areasForKev(watchlist, 'HashiCorp', 'Vault'), ['k8s-edge-iac']);
   assert.deepEqual(areasForKev(watchlist, 'Microsoft', 'Windows'), []);
 });
@@ -98,7 +98,7 @@ const GHSA_ADV = [
     summary: 'Unrelated',
     type: 'reviewed',
     severity: 'low',
-    vulnerabilities: [{ package: { ecosystem: 'pip', name: 'requests' } }],
+    vulnerabilities: [{ package: { ecosystem: 'pip', name: 'some-unwatched-package' } }],
   },
 ];
 
@@ -169,4 +169,17 @@ test('prior', () => {
   upsert(store, makeFinding({ id: 'CVE-2026-2', kind: 'vulnerability', kev: true, cvss: 9.8, packages: ['pip:torch'], areas: ['python-ml-agents'] }), '2026-12-11T05:00:00.000Z');
   assert.equal(prior(store['CVE-2026-2']), 10);
   assert.equal(docId('news:ab/c'), 'news_ab_c');
+});
+
+test('languages and runtimes are watched', () => {
+  assert.deepEqual(areasForPackage(watchlist, 'rust', 'tokio'), ['languages-runtimes']);
+  assert.deepEqual(areasForPackage(watchlist, 'maven', 'org.apache.logging.log4j:log4j-core'), ['languages-runtimes']);
+  assert.deepEqual(areasForPackage(watchlist, 'npm', 'express'), ['languages-runtimes']);
+  assert.deepEqual(areasForKev(watchlist, 'Apache', 'Log4j2'), ['languages-runtimes']);
+  assert.deepEqual(matcher.match('Node.js fixes HTTP request smuggling').areas, ['languages-runtimes']);
+  assert.deepEqual(matcher.match('Trust and safety report').areas, [], '"Rust" must not match inside "Trust"');
+});
+
+test('short language terms do not match common words', () => {
+  for (const s of ['CI pipeline outage', 'expression parser', 'bundle size']) assert.deepEqual(matcher.match(s).areas.filter((a) => a === 'languages-runtimes'), [], s);
 });
