@@ -20,7 +20,7 @@ quickly when something in their stack is exploited or compromised.
   ephemeral containers in CI, GitHub Actions.
 - Python ML: PyTorch, Lightning, Hugging Face, LangChain; packages from PyPI.
 - Languages and runtimes used across client and internal code: Java/JVM (Kafka, Flink and Spark
-  apps, Spring, Maven/Gradle), JavaScript/TypeScript on Node.js (npm), Rust (Cargo, crates.io, Tokio),
+  apps, Spring, Maven/Gradle), JavaScript/TypeScript on Node.js and Bun (npm), Rust (Cargo, crates.io, Tokio),
   Python (CPython, pip). A vulnerability in a runtime, compiler, package manager or registry, or a
   compromised popular package in these ecosystems, matters as much as one in a platform product.
 

@@ -183,3 +183,9 @@ test('languages and runtimes are watched', () => {
 test('short language terms do not match common words', () => {
   for (const s of ['CI pipeline outage', 'expression parser', 'bundle size']) assert.deepEqual(matcher.match(s).areas.filter((a) => a === 'languages-runtimes'), [], s);
 });
+
+test('Bun is watched without matching "bundle"', () => {
+  assert.deepEqual(matcher.match('Bun runtime fixes path traversal in Bun.serve').areas, ['languages-runtimes']);
+  assert.deepEqual(matcher.match('oven-sh/bun release 1.4').areas, ['languages-runtimes']);
+  assert.deepEqual(areasForPackage(watchlist, 'npm', 'bun'), ['languages-runtimes']);
+});

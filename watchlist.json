@@ -295,6 +295,10 @@
         "Nodejs",
         "TypeScript",
         "Deno",
+        "Bun runtime",
+        "Bun.js",
+        "bun.sh",
+        "oven-sh",
         "Next.js",
         "Express.js",
         "Rust",
@@ -334,7 +338,8 @@
           "node-fetch",
           "typescript",
           "esbuild",
-          "vite"
+          "vite",
+          "bun"
         ],
         "rust": [
           "tokio",
@@ -404,7 +409,8 @@
         "Next.js",
         "Rust",
         "crates.io",
-        "CPython"
+        "CPython",
+        "Bun runtime"
       ]
     }
   },
