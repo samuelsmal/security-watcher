@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T06:55:15.174Z",
+  "generatedAt": "2026-12-12T07:16:52.541Z",
   "collector": {
-    "lastRun": "2026-12-12T06:52:21.974Z",
+    "lastRun": "2026-12-12T07:14:09.241Z",
     "failingSources": []
   },
   "policy": {
@@ -2666,8 +2666,8 @@
   ],
   "pending": [],
   "judge": {
-    "queued": 6,
-    "judged": 6,
+    "queued": 0,
+    "judged": 0,
     "failed": 0,
     "model": "claude-haiku-5-5"
   }
