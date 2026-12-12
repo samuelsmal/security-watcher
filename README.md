@@ -38,10 +38,12 @@ quarantined calls per run, 4 in parallel.
 - **Kubernetes official CVE feed**.
 - **NVD CVE API 2.0**: new CVEs per `nvdKeywords`, kept only if the description matches a watchlist
   term. An optional `NVD_API_KEY` secret raises the rate limit (5 → 50 requests per 30 s).
-- **RSS/Atom feeds** (`sources.json`, each with `kind` and `enabled`): BleepingComputer, Krebs,
-  SecurityWeek, The Record, StepSecurity, Socket, Wiz, GitHub security blog, PyPI blog, HashiCorp
-  security bulletins, Kubernetes blog. The Hacker News (thehackernews.com) is switched off as an
-  aggregator. Items need a watchlist term in title or summary. Switching a feed off also drops the
+- **RSS/Atom feeds** (`sources.json`, each with `kind` and `enabled`). Policy: original reporting,
+  official vendor/project channels, or research teams of established security vendors; no
+  aggregators. Reporting: BleepingComputer, Krebs, SecurityWeek, The Record. Official: GitHub security
+  blog, PyPI blog, HashiCorp security bulletins, Kubernetes blog. Research: Google Project Zero, Cisco
+  Talos, Unit 42, Microsoft Threat Intelligence, Trail of Bits, Datadog Security Labs, Wiz Research,
+  StepSecurity, Socket. The Hacker News (thehackernews.com) is switched off as an aggregator. Items need a watchlist term in title or summary. Switching a feed off also drops the
   findings that came only from it. The page's Sources tab lists every source with its last-run health.
 
 A failing source is recorded in `data/status.json` and shown on the inbox page; it never fails the
