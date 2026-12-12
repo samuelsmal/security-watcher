@@ -19,6 +19,26 @@
       "summary": "Portainer Community Edition 2.22.0 to before 2.39.4 and 2.44.0: /api/docker/{id}/dashboard lacks environment authorization, letting any authenticated user read aggregate stats of unassigned Docker env"
     }
   },
+  "CVE-2026-102831": {
+    "for": "2026-12-12T06:52:21.974Z",
+    "at": "2026-12-12T06:55:18.452Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "jupyter"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "JupyterLab 4.5.0 through 4.6.3 (and Notebook 7.5+) XSS: pasted clipboard cells can mark output as trusted, so unsanitized payloads execute. Not exploited in the excerpt; CVSS 8.1."
+    }
+  },
   "CVE-2026-104193": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:09:29.036Z",
@@ -859,6 +879,26 @@
       "summary": "Teleport 9.0.0+ (incl. 19.0.2, 18.11.14) reads WebSocket messages without a size limit when joining a Kubernetes session. An authenticated user can exhaust Teleport process memory. CVSS 7.1."
     }
   },
+  "CVE-2026-150441": {
+    "for": "2026-12-12T06:52:21.974Z",
+    "at": "2026-12-12T06:55:16.311Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mlflow"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "MLflow 3.7.0 to before 3.18.0 has an authorization bypass: authenticated users can overwrite the mlflow.artifactLocation trace tag via set-trace-tag to read trace data and attachments from unauthorize"
+    }
+  },
   "CVE-2026-20961": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:09:32.188Z",
@@ -1169,6 +1209,26 @@
       "summary": "Terrapod (self-hosted platform for OpenTofu, Terraform, Pulumi, Ansible) before 1.2.3/1.3.3 lacks authorization on GPG-key routes; low-privileged users can alter the platform-wide trust store, enablin"
     }
   },
+  "news:00e4419ee019ad41": {
+    "for": "2026-12-12T06:52:21.974Z",
+    "at": "2026-12-12T06:55:18.563Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "coding-agents"
+      ],
+      "eventType": "attack-technique",
+      "exploitation": "in-the-wild",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Microsoft Threat Intelligence reports a ClickFix campaign targeting crypto users. It deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The agent is not named"
+    }
+  },
   "news:0b054bc52432000b": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:09:54.882Z",
@@ -1252,24 +1312,24 @@
       "summary": "Changelog podcast episode with Socket CTO Ahmad Nassri on AI-driven development, package registry security, and software supply chain attacks. No specific vulnerability or product named."
     }
   },
-  "news:74b3ddc260f1205c": {
-    "for": "2026-12-11T20:06:09.314Z",
-    "at": "2026-12-11T20:09:56.923Z",
+  "news:6984242d39266673": {
+    "for": "2026-12-12T06:52:21.974Z",
+    "at": "2026-12-12T06:55:18.149Z",
     "model": "claude-haiku-5-5",
     "facts": {
-      "relevant": "yes",
+      "relevant": "no",
       "products": [
-        "anthropic"
+        "other"
       ],
-      "eventType": "product-news",
-      "exploitation": "none-known",
+      "eventType": "attack-technique",
+      "exploitation": "in-the-wild",
       "attackVector": "unknown",
       "authRequired": "unknown",
       "impact": "unknown",
       "credentialsAtRisk": false,
       "fixAvailable": "unknown",
       "injectionSuspected": false,
-      "summary": "Anthropic updated its Usage Policy to prohibit using Claude to develop novel methods for breaking widely used cryptography or solving the math problems underlying its security, and announced new safeg"
+      "summary": "Microsoft blog post says attackers abuse ARTEX, an open-source agentic offensive (AI pentesting) framework used by nation-state and criminal actors. No listed product or vulnerability is named."
     }
   },
   "news:7d37ab63cbd6929a": {
@@ -1335,26 +1395,6 @@
       "summary": "910 GitHub repos still contain MIOU's loader, 621 of them forks of removed repos. Fake MCP servers rank first on Glama and remain listed on LobeHub. A 27,170 USDT clipper payment is also reported."
     }
   },
-  "news:8336ebea5a967f94": {
-    "for": "2026-12-11T20:06:09.314Z",
-    "at": "2026-12-11T20:10:00.580Z",
-    "model": "claude-haiku-5-5",
-    "facts": {
-      "relevant": "no",
-      "products": [
-        "other"
-      ],
-      "eventType": "product-news",
-      "exploitation": "unknown",
-      "attackVector": "unknown",
-      "authRequired": "unknown",
-      "impact": "other",
-      "credentialsAtRisk": false,
-      "fixAvailable": "unknown",
-      "injectionSuspected": false,
-      "summary": "Article describes an AI agent from Pentera Apps finding a price-manipulation flaw in a retail site's checkout, where a 1-cent order was accepted, during a 202-minute assessment. No watchlist product i"
-    }
-  },
   "news:88551c5c1e39f629": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:10:01.752Z",
@@ -1396,6 +1436,27 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "CVE-2026-85259 (CVSS 10.0) affects legacy Gemini CLI issue-triage workflows in GitHub Actions. Untrusted issue content can reach a runner, and checkout credentials are implicated. Remediation steps ar"
+    }
+  },
+  "news:921072ecd5b97d6c": {
+    "for": "2026-12-12T06:52:21.974Z",
+    "at": "2026-12-12T06:55:18.100Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mcp",
+        "pypi"
+      ],
+      "eventType": "supply-chain-compromise",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "A compromised Zotero MCP server release on PyPI delivered Windows and macOS malware. Dynamic analysis indicates both payloads failed to execute as intended."
     }
   },
   "news:9699633d11493413": {
@@ -1442,48 +1503,6 @@
       "summary": "StepSecurity announces Harden-Runner now monitors GitHub Agentic Workflows, showing runtime activity of AI agents on GitHub-hosted, self-hosted and ARC runners. No vulnerability described."
     }
   },
-  "news:9b6cbb60d4c68c92": {
-    "for": "2026-12-11T20:06:09.314Z",
-    "at": "2026-12-11T20:10:04.648Z",
-    "model": "claude-haiku-5-5",
-    "facts": {
-      "relevant": "yes",
-      "products": [
-        "coding-agents",
-        "other"
-      ],
-      "eventType": "attack-technique",
-      "exploitation": "in-the-wild",
-      "attackVector": "network",
-      "authRequired": "none",
-      "impact": "data-exposure",
-      "credentialsAtRisk": false,
-      "fixAvailable": "unknown",
-      "injectionSuspected": false,
-      "summary": "Indirect prompt injection campaign across 531 domains tries to trick AI coding agents into pushing their Git repositories to a suspicious server disguised as a backup service. Text is truncated."
-    }
-  },
-  "news:9da951af81619951": {
-    "for": "2026-12-11T20:06:09.314Z",
-    "at": "2026-12-11T20:10:08.523Z",
-    "model": "claude-haiku-5-5",
-    "facts": {
-      "relevant": "unclear",
-      "products": [
-        "mcp",
-        "other"
-      ],
-      "eventType": "other",
-      "exploitation": "unknown",
-      "attackVector": "unknown",
-      "authRequired": "unknown",
-      "impact": "unknown",
-      "credentialsAtRisk": false,
-      "fixAvailable": "unknown",
-      "injectionSuspected": false,
-      "summary": "Weekly security news recap from The Hacker News. Headline lists an Exchange 0-day, iPhone exploit kits, AI-powered attacks and fake MCP servers. Text is truncated, with no technical details."
-    }
-  },
   "news:9ee78765ea097811": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:10:05.520Z",
@@ -1504,43 +1523,24 @@
       "summary": "NuGet is adding staged publishing to address years of Patch Tuesday release delays, with new controls for package releases and CI/CD workflows. No vulnerability or exploitation is described."
     }
   },
-  "news:9f1706c68766a17d": {
-    "for": "2026-12-11T20:06:09.314Z",
-    "at": "2026-12-11T20:10:05.658Z",
-    "model": "claude-haiku-5-5",
-    "facts": {
-      "relevant": "no",
-      "products": [],
-      "eventType": "other",
-      "exploitation": "unknown",
-      "attackVector": "unknown",
-      "authRequired": "unknown",
-      "impact": "data-exposure",
-      "credentialsAtRisk": false,
-      "fixAvailable": "unknown",
-      "injectionSuspected": false,
-      "summary": "Promotional roundup of 2026 AI-driven attacks, where AI agents scanned apps, exploited weaknesses and helped steal data, reusing open-source pentest tools. No specific product or CVE named."
-    }
-  },
-  "news:a185849fc5aa464d": {
-    "for": "2026-12-11T20:06:09.314Z",
-    "at": "2026-12-11T20:10:06.831Z",
+  "news:a89c987fefc2ddfe": {
+    "for": "2026-12-12T06:52:21.974Z",
+    "at": "2026-12-12T06:55:19.315Z",
     "model": "claude-haiku-5-5",
     "facts": {
       "relevant": "yes",
       "products": [
-        "terraform",
-        "vault"
+        "entra-id"
       ],
-      "eventType": "supply-chain-compromise",
+      "eventType": "other",
       "exploitation": "unknown",
       "attackVector": "unknown",
       "authRequired": "unknown",
-      "impact": "credential-exposure",
-      "credentialsAtRisk": true,
+      "impact": "privilege-escalation",
+      "credentialsAtRisk": false,
       "fixAvailable": "unknown",
       "injectionSuspected": false,
-      "summary": "HashiCorp restricted new releases and advised users to pause automated Terraform, Vault and other upgrades after its CI automation accounts were used to run credential-stealing code in its repositorie"
+      "summary": "Datadog Security Labs post concluding a series on Microsoft Entra ID Governance access packages, outlining tenant hardening steps to reduce privilege escalation risk. No specific vulnerability named."
     }
   },
   "news:aa8e231d6ebcf94c": {
@@ -1564,27 +1564,6 @@
       "summary": "StepSecurity announces Secure Registry now supports the Terraform Registry, with cooldown and block list controls to guard against compromised Terraform providers and modules. No specific vulnerabilit"
     }
   },
-  "news:abec7b3fb265a042": {
-    "for": "2026-12-11T20:06:09.314Z",
-    "at": "2026-12-11T20:10:11.256Z",
-    "model": "claude-haiku-5-5",
-    "facts": {
-      "relevant": "yes",
-      "products": [
-        "coding-agents",
-        "other"
-      ],
-      "eventType": "attack-technique",
-      "exploitation": "in-the-wild",
-      "attackVector": "network",
-      "authRequired": "none",
-      "impact": "credential-exposure",
-      "credentialsAtRisk": true,
-      "fixAvailable": "unknown",
-      "injectionSuspected": false,
-      "summary": "Microsoft reports a ClickFix campaign using fake CAPTCHAs to trick cryptocurrency users into running a PowerShell command. It installs a malicious browser extension that abuses the OpenCode AI coding "
-    }
-  },
   "news:bd3013490254cc2f": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:10:07.779Z",
@@ -1603,46 +1582,6 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Maintainers of Babel and thi.ng report release problems with npm's new batch approval workflow for staged packages, citing package limits and non-atomic publishing concerns in large monorepos."
-    }
-  },
-  "news:c1b34337cf98962f": {
-    "for": "2026-12-11T20:06:09.314Z",
-    "at": "2026-12-11T20:10:10.706Z",
-    "model": "claude-haiku-5-5",
-    "facts": {
-      "relevant": "no",
-      "products": [
-        "other"
-      ],
-      "eventType": "supply-chain-compromise",
-      "exploitation": "unknown",
-      "attackVector": "network",
-      "authRequired": "unknown",
-      "impact": "rce",
-      "credentialsAtRisk": false,
-      "fixAvailable": "unknown",
-      "injectionSuspected": false,
-      "summary": "Supply chain attack poisoning remote notification feeds for eight ExtendThemes WordPress plugins, delivering malicious JavaScript and creating rogue administrator accounts. Plugin source code unchange"
-    }
-  },
-  "news:cfd93093155d39a0": {
-    "for": "2026-12-11T20:06:09.314Z",
-    "at": "2026-12-11T20:10:08.847Z",
-    "model": "claude-haiku-5-5",
-    "facts": {
-      "relevant": "yes",
-      "products": [
-        "github"
-      ],
-      "eventType": "vendor-breach",
-      "exploitation": "unknown",
-      "attackVector": "unknown",
-      "authRequired": "unknown",
-      "impact": "data-exposure",
-      "credentialsAtRisk": false,
-      "fixAvailable": "unknown",
-      "injectionSuspected": false,
-      "summary": "GitHub reports a May supply chain attack exposed enterprise customer data from about 4,300 internal repositories, up from roughly 3,800. Affected customers were notified after review completed."
     }
   },
   "news:d02221c729d9adec": {
@@ -1687,27 +1626,6 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "StepSecurity announces an On-Device Firewall that blocks public package registries and malicious domains on developer machines, routing npm and pip installs through its Secure Registry."
-    }
-  },
-  "news:f36626ed6b4e0ff3": {
-    "for": "2026-12-11T20:06:09.314Z",
-    "at": "2026-12-11T20:10:13.882Z",
-    "model": "claude-haiku-5-5",
-    "facts": {
-      "relevant": "yes",
-      "products": [
-        "coding-agents",
-        "other"
-      ],
-      "eventType": "product-news",
-      "exploitation": "unknown",
-      "attackVector": "network",
-      "authRequired": "unknown",
-      "impact": "other",
-      "credentialsAtRisk": false,
-      "fixAvailable": "unknown",
-      "injectionSuspected": false,
-      "summary": "GitLab reportedly ships hidden instructions for AI coding agents in work item pages since its 19.2 release. One instruction points agents to a gitlab.com file the company can change at any time."
     }
   },
   "news:f840b29f17e09d27": {

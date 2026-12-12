@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-11T20:18:13.901Z",
+  "lastRun": "2026-12-12T06:52:21.974Z",
   "counts": {
-    "new": 0,
+    "new": 6,
     "changed": 0,
     "escalatedKev": 0,
-    "pruned": 0,
-    "total": 84
+    "pruned": 10,
+    "total": 80
   },
   "sources": {
     "feed:bleepingcomputer": {
@@ -13,10 +13,25 @@
       "items": 15,
       "count": 0
     },
+    "feed:cisco-talos": {
+      "ok": true,
+      "items": 15,
+      "count": 0
+    },
+    "feed:datadog-security-labs": {
+      "ok": true,
+      "items": 30,
+      "count": 1
+    },
     "feed:github-blog-security": {
       "ok": true,
       "items": 10,
       "count": 1
+    },
+    "feed:google-project-zero": {
+      "ok": true,
+      "items": 10,
+      "count": 0
     },
     "feed:hashicorp-security": {
       "ok": true,
@@ -33,6 +48,11 @@
       "items": 50,
       "count": 0
     },
+    "feed:microsoft-threat-intelligence": {
+      "ok": true,
+      "items": 10,
+      "count": 2
+    },
     "feed:pypi-blog": {
       "ok": true,
       "items": 20,
@@ -46,7 +66,7 @@
     "feed:socket": {
       "ok": true,
       "items": 10,
-      "count": 3
+      "count": 4
     },
     "feed:stepsecurity": {
       "ok": true,
@@ -55,12 +75,22 @@
     },
     "feed:thehackernews": {
       "ok": true,
-      "items": 50,
-      "count": 10
+      "disabled": true,
+      "count": 0
     },
     "feed:therecord": {
       "ok": true,
       "items": 5,
+      "count": 0
+    },
+    "feed:trail-of-bits": {
+      "ok": true,
+      "items": 20,
+      "count": 0
+    },
+    "feed:unit42": {
+      "ok": true,
+      "items": 15,
       "count": 0
     },
     "feed:wiz": {
@@ -70,33 +100,33 @@
     },
     "feeds": {
       "ok": true,
-      "count": 27,
-      "new": 0,
-      "ms": 606
+      "count": 21,
+      "new": 4,
+      "ms": 778
     },
     "ghsa": {
       "ok": true,
-      "count": 1,
-      "new": 0,
-      "ms": 2524
+      "count": 2,
+      "new": 1,
+      "ms": 2094
     },
     "k8s": {
       "ok": true,
       "count": 2,
       "new": 0,
-      "ms": 113
+      "ms": 151
     },
     "kev": {
       "ok": true,
       "count": 1,
       "new": 0,
-      "ms": 205
+      "ms": 206
     },
     "nvd": {
       "ok": true,
-      "count": 57,
-      "new": 0,
-      "ms": 170997
+      "count": 54,
+      "new": 1,
+      "ms": 169872
     }
   }
 }

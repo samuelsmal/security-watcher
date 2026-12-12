@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T20:21:08.459Z",
+  "generatedAt": "2026-12-12T06:55:15.174Z",
   "collector": {
-    "lastRun": "2026-12-11T20:18:13.901Z",
+    "lastRun": "2026-12-12T06:52:21.974Z",
     "failingSources": []
   },
   "policy": {
@@ -11,46 +11,257 @@
       "watch": 4
     }
   },
+  "sources": [
+    {
+      "name": "ghsa",
+      "label": "GitHub Advisory Database",
+      "kind": "official advisory database",
+      "url": "https://github.com/advisories",
+      "enabled": true,
+      "ok": true,
+      "items": null,
+      "kept": 2,
+      "error": null
+    },
+    {
+      "name": "kev",
+      "label": "CISA Known Exploited Vulnerabilities",
+      "kind": "official government catalogue",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "enabled": true,
+      "ok": true,
+      "items": null,
+      "kept": 1,
+      "error": null
+    },
+    {
+      "name": "k8s",
+      "label": "Kubernetes official CVE feed",
+      "kind": "official project feed",
+      "url": "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/",
+      "enabled": true,
+      "ok": true,
+      "items": null,
+      "kept": 2,
+      "error": null
+    },
+    {
+      "name": "nvd",
+      "label": "NIST National Vulnerability Database",
+      "kind": "official government database",
+      "url": "https://nvd.nist.gov/",
+      "enabled": true,
+      "ok": true,
+      "items": null,
+      "kept": 54,
+      "error": null
+    },
+    {
+      "name": "thehackernews",
+      "label": "thehackernews",
+      "kind": "news site, aggregates and republishes others’ research, much sponsored content",
+      "url": "https://feeds.feedburner.com/TheHackersNews",
+      "enabled": false,
+      "ok": true,
+      "items": null,
+      "kept": 0,
+      "error": null
+    },
+    {
+      "name": "bleepingcomputer",
+      "label": "bleepingcomputer",
+      "kind": "news site, original reporting",
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "enabled": true,
+      "ok": true,
+      "items": 15,
+      "kept": 0,
+      "error": null
+    },
+    {
+      "name": "krebs",
+      "label": "krebs",
+      "kind": "independent journalist, original reporting",
+      "url": "https://krebsonsecurity.com/feed/",
+      "enabled": true,
+      "ok": true,
+      "items": 10,
+      "kept": 0,
+      "error": null
+    },
+    {
+      "name": "securityweek",
+      "label": "securityweek",
+      "kind": "news site, original reporting and press releases",
+      "url": "https://www.securityweek.com/feed/",
+      "enabled": true,
+      "ok": true,
+      "items": 10,
+      "kept": 0,
+      "error": null
+    },
+    {
+      "name": "therecord",
+      "label": "therecord",
+      "kind": "news site (Recorded Future News), original reporting",
+      "url": "https://therecord.media/feed",
+      "enabled": true,
+      "ok": true,
+      "items": 5,
+      "kept": 0,
+      "error": null
+    },
+    {
+      "name": "stepsecurity",
+      "label": "stepsecurity",
+      "kind": "vendor research (supply-chain specialist, younger vendor; original discoveries such as tj-actions)",
+      "url": "https://www.stepsecurity.io/blog/rss.xml",
+      "enabled": true,
+      "ok": true,
+      "items": 100,
+      "kept": 10,
+      "error": null
+    },
+    {
+      "name": "socket",
+      "label": "socket",
+      "kind": "vendor research (package-malware specialist, younger vendor; original discoveries)",
+      "url": "https://socket.dev/api/blog/feed.atom",
+      "enabled": true,
+      "ok": true,
+      "items": 10,
+      "kept": 4,
+      "error": null
+    },
+    {
+      "name": "wiz",
+      "label": "wiz",
+      "kind": "vendor research (Wiz Research, established cloud-security research team)",
+      "url": "https://www.wiz.io/feed/rss.xml",
+      "enabled": true,
+      "ok": true,
+      "items": 749,
+      "kept": 2,
+      "error": null
+    },
+    {
+      "name": "github-blog-security",
+      "label": "github-blog-security",
+      "kind": "official vendor blog",
+      "url": "https://github.blog/security/feed/",
+      "enabled": true,
+      "ok": true,
+      "items": 10,
+      "kept": 1,
+      "error": null
+    },
+    {
+      "name": "pypi-blog",
+      "label": "pypi-blog",
+      "kind": "official registry blog",
+      "url": "https://blog.pypi.org/feed_rss_created.xml",
+      "enabled": true,
+      "ok": true,
+      "items": 20,
+      "kept": 0,
+      "error": null
+    },
+    {
+      "name": "hashicorp-security",
+      "label": "hashicorp-security",
+      "kind": "official vendor security bulletins",
+      "url": "https://discuss.hashicorp.com/c/security/52.rss",
+      "enabled": true,
+      "ok": true,
+      "items": 25,
+      "kept": 1,
+      "error": null
+    },
+    {
+      "name": "kubernetes-blog",
+      "label": "kubernetes-blog",
+      "kind": "official project blog",
+      "url": "https://kubernetes.io/feed.xml",
+      "enabled": true,
+      "ok": true,
+      "items": 50,
+      "kept": 0,
+      "error": null
+    },
+    {
+      "name": "google-project-zero",
+      "label": "google-project-zero",
+      "kind": "vendor research (Google Project Zero)",
+      "url": "https://projectzero.google/feed.xml",
+      "enabled": true,
+      "ok": true,
+      "items": 10,
+      "kept": 0,
+      "error": null
+    },
+    {
+      "name": "cisco-talos",
+      "label": "cisco-talos",
+      "kind": "vendor research (Cisco Talos)",
+      "url": "https://blog.talosintelligence.com/rss/",
+      "enabled": true,
+      "ok": true,
+      "items": 15,
+      "kept": 0,
+      "error": null
+    },
+    {
+      "name": "unit42",
+      "label": "unit42",
+      "kind": "vendor research (Palo Alto Networks Unit 42)",
+      "url": "https://unit42.paloaltonetworks.com/feed/",
+      "enabled": true,
+      "ok": true,
+      "items": 15,
+      "kept": 0,
+      "error": null
+    },
+    {
+      "name": "microsoft-threat-intelligence",
+      "label": "microsoft-threat-intelligence",
+      "kind": "vendor research (Microsoft Threat Intelligence)",
+      "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
+      "enabled": true,
+      "ok": true,
+      "items": 10,
+      "kept": 2,
+      "error": null
+    },
+    {
+      "name": "trail-of-bits",
+      "label": "trail-of-bits",
+      "kind": "research firm (Trail of Bits)",
+      "url": "https://blog.trailofbits.com/feed/",
+      "enabled": true,
+      "ok": true,
+      "items": 20,
+      "kept": 0,
+      "error": null
+    },
+    {
+      "name": "datadog-security-labs",
+      "label": "datadog-security-labs",
+      "kind": "vendor research (Datadog Security Labs)",
+      "url": "https://securitylabs.datadoghq.com/rss/feed.xml",
+      "enabled": true,
+      "ok": true,
+      "items": 30,
+      "kept": 1,
+      "error": null
+    }
+  ],
   "counts": {
-    "alert": 14,
+    "alert": 12,
     "watch": 29,
-    "ignore": 41,
+    "ignore": 39,
     "pending": 0
   },
   "alert": [
-    {
-      "id": "news:abec7b3fb265a042",
-      "kind": "incident",
-      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-      "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-      "areas": [
-        "python-ml-agents"
-      ],
-      "packages": [],
-      "cvss": null,
-      "severity": null,
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-10T10:45:54.000Z",
-      "changedAt": "2026-12-11T20:06:09.314Z",
-      "verdict": "alert",
-      "score": 21,
-      "reasons": [
-        "affects coding-agents",
-        "exploited in the wild",
-        "new attack technique",
-        "credentials or secrets at risk",
-        "network, no authentication"
-      ],
-      "eventType": "attack-technique",
-      "products": [
-        "coding-agents",
-        "other"
-      ],
-      "summary": "Microsoft reports a ClickFix campaign using fake CAPTCHAs to trick cryptocurrency users into running a PowerShell command. It installs a malicious browser extension that abuses the OpenCode AI coding ",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-11T20:10:11.256Z"
-    },
     {
       "id": "news:88551c5c1e39f629",
       "kind": "incident",
@@ -85,10 +296,10 @@
       "judgedAt": "2026-12-11T20:10:01.752Z"
     },
     {
-      "id": "news:9b6cbb60d4c68c92",
+      "id": "news:00e4419ee019ad41",
       "kind": "incident",
-      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "title": "ClickFix campaign targets crypto users with AI coding agent",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
       "areas": [
         "python-ml-agents"
       ],
@@ -97,8 +308,8 @@
       "severity": null,
       "kev": false,
       "malware": false,
-      "published": "2026-12-08T16:41:03.000Z",
-      "changedAt": "2026-12-11T20:06:09.314Z",
+      "published": "2026-12-08T19:31:32.000Z",
+      "changedAt": "2026-12-12T06:52:21.974Z",
       "verdict": "alert",
       "score": 18,
       "reasons": [
@@ -109,12 +320,11 @@
       ],
       "eventType": "attack-technique",
       "products": [
-        "coding-agents",
-        "other"
+        "coding-agents"
       ],
-      "summary": "Indirect prompt injection campaign across 531 domains tries to trick AI coding agents into pushing their Git repositories to a suspicious server disguised as a backup service. Text is truncated.",
+      "summary": "Microsoft Threat Intelligence reports a ClickFix campaign targeting crypto users. It deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The agent is not named",
       "injectionSuspected": false,
-      "judgedAt": "2026-12-11T20:10:04.648Z"
+      "judgedAt": "2026-12-12T06:55:18.563Z"
     },
     {
       "id": "news:7ffa3c49c5206eaf",
@@ -244,37 +454,6 @@
       "summary": "Two compromised HashiCorp bot accounts pushed secret-stealing CI workflows to 12 repositories on December 5. The report covers how the attacker adapted after runs were held and how to detect it.",
       "injectionSuspected": false,
       "judgedAt": "2026-12-11T20:10:10.816Z"
-    },
-    {
-      "id": "news:a185849fc5aa464d",
-      "kind": "incident",
-      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-      "areas": [
-        "k8s-edge-iac"
-      ],
-      "packages": [],
-      "cvss": null,
-      "severity": null,
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-08T08:48:17.000Z",
-      "changedAt": "2026-12-11T20:06:09.314Z",
-      "verdict": "alert",
-      "score": 10,
-      "reasons": [
-        "affects terraform, vault",
-        "supply-chain compromise",
-        "credentials or secrets at risk"
-      ],
-      "eventType": "supply-chain-compromise",
-      "products": [
-        "terraform",
-        "vault"
-      ],
-      "summary": "HashiCorp restricted new releases and advised users to pause automated Terraform, Vault and other upgrades after its CI automation accounts were used to run credential-stealing code in its repositorie",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-11T20:10:06.831Z"
     },
     {
       "id": "news:81c6445a59a1224d",
@@ -463,6 +642,36 @@
     }
   ],
   "watch": [
+    {
+      "id": "news:921072ecd5b97d6c",
+      "kind": "incident",
+      "title": "Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware",
+      "url": "https://socket.dev/blog/zotero-mcp-compromise?utm_medium=feed",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-11T22:14:47.608Z",
+      "changedAt": "2026-12-12T06:52:21.974Z",
+      "verdict": "watch",
+      "score": 7,
+      "reasons": [
+        "affects mcp, pypi",
+        "supply-chain compromise"
+      ],
+      "eventType": "supply-chain-compromise",
+      "products": [
+        "mcp",
+        "pypi"
+      ],
+      "summary": "A compromised Zotero MCP server release on PyPI delivered Windows and macOS malware. Dynamic analysis indicates both payloads failed to execute as intended.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-12T06:55:18.100Z"
+    },
     {
       "id": "CVE-2026-133570",
       "kind": "vulnerability",
@@ -896,35 +1105,6 @@
       "judgedAt": "2026-12-11T20:21:11.655Z"
     },
     {
-      "id": "news:cfd93093155d39a0",
-      "kind": "incident",
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "areas": [
-        "python-ml-agents"
-      ],
-      "packages": [],
-      "cvss": null,
-      "severity": null,
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-11T12:00:03.000Z",
-      "changedAt": "2026-12-11T20:06:09.314Z",
-      "verdict": "watch",
-      "score": 6,
-      "reasons": [
-        "affects github",
-        "vendor breach"
-      ],
-      "eventType": "vendor-breach",
-      "products": [
-        "github"
-      ],
-      "summary": "GitHub reports a May supply chain attack exposed enterprise customer data from about 4,300 internal repositories, up from roughly 3,800. Affected customers were notified after review completed.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-11T20:10:08.847Z"
-    },
-    {
       "id": "news:8b50eb5be8b5b60a",
       "kind": "incident",
       "title": "CVE-2026-85259: Gemini CLI Triage Flaw Lets Issue Authors Run Code in GitHub Actions",
@@ -1352,6 +1532,125 @@
   ],
   "ignore": [
     {
+      "id": "news:a89c987fefc2ddfe",
+      "kind": "incident",
+      "title": "Age of Entitlement: Securing Entra's access packages",
+      "url": "https://securitylabs.datadoghq.com/articles/entra-access-packages-part-3-security/",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-07T00:00:00.000Z",
+      "changedAt": "2026-12-12T06:52:21.974Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "event type: other"
+      ],
+      "eventType": "other",
+      "products": [
+        "entra-id"
+      ],
+      "summary": "Datadog Security Labs post concluding a series on Microsoft Entra ID Governance access packages, outlining tenant hardening steps to reduce privilege escalation risk. No specific vulnerability named.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-12T06:55:19.315Z"
+    },
+    {
+      "id": "CVE-2026-102831",
+      "kind": "vulnerability",
+      "title": "JupyterLab: Cross-site scripting (XSS) in JupyterLab via notebook cells pasted from the system clipboard",
+      "url": "https://github.com/advisories/GHSA-6966-vjj6-99xv",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [
+        "pip:jupyterlab",
+        "pip:jupyterlite",
+        "pip:jupyterlite-core",
+        "pip:notebook"
+      ],
+      "cvss": 8.1,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-10-01T15:20:41Z",
+      "changedAt": "2026-12-12T06:52:21.974Z",
+      "verdict": "ignore",
+      "score": 1.3,
+      "reasons": [
+        "affects jupyter",
+        "CVSS 8.1"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "jupyter"
+      ],
+      "summary": "JupyterLab 4.5.0 through 4.6.3 (and Notebook 7.5+) XSS: pasted clipboard cells can mark output as trusted, so unsanitized payloads execute. Not exploited in the excerpt; CVSS 8.1.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-12T06:55:18.452Z"
+    },
+    {
+      "id": "news:6984242d39266673",
+      "kind": "incident",
+      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-12T03:20:24.000Z",
+      "changedAt": "2026-12-12T06:52:21.974Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "attack-technique",
+      "products": [
+        "other"
+      ],
+      "summary": "Microsoft blog post says attackers abuse ARTEX, an open-source agentic offensive (AI pentesting) framework used by nation-state and criminal actors. No listed product or vulnerability is named.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-12T06:55:18.149Z"
+    },
+    {
+      "id": "CVE-2026-150441",
+      "kind": "vulnerability",
+      "title": "CVE-2026-150441: MLflow from 3.7.0 before 3.18.0 contains an authorization bypass vulnerability that allows authenticated users to read trace data from unauthorized experiments by overwriting the mlf…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150441",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [],
+      "cvss": 7.1,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-11T21:20:41.780Z",
+      "changedAt": "2026-12-12T06:52:21.974Z",
+      "verdict": "ignore",
+      "score": 2.7,
+      "reasons": [
+        "affects mlflow",
+        "CVSS 7.1"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mlflow"
+      ],
+      "summary": "MLflow 3.7.0 to before 3.18.0 has an authorization bypass: authenticated users can overwrite the mlflow.artifactLocation trace tag via set-trace-tag to read trace data and attachments from unauthorize",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-12T06:55:16.311Z"
+    },
+    {
       "id": "CVE-2026-138810",
       "kind": "vulnerability",
       "title": "CVE-2026-138810: An issue was discovered in Elastic Cloud on Kubernetes where a user with namespace-scoped permissions can bypass source-integrity validation for policy configurations. By submitting…",
@@ -1582,35 +1881,6 @@
       "judgedAt": "2026-12-11T20:21:15.501Z"
     },
     {
-      "id": "news:f36626ed6b4e0ff3",
-      "kind": "incident",
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "areas": [
-        "python-ml-agents"
-      ],
-      "packages": [],
-      "cvss": null,
-      "severity": null,
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-11T08:13:21.000Z",
-      "changedAt": "2026-12-11T20:06:09.314Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "event type: product-news"
-      ],
-      "eventType": "product-news",
-      "products": [
-        "coding-agents",
-        "other"
-      ],
-      "summary": "GitLab reportedly ships hidden instructions for AI coding agents in work item pages since its 19.2 release. One instruction points agents to a gitlab.com file the company can change at any time.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-11T20:10:13.882Z"
-    },
-    {
       "id": "news:e25c37e3147572c7",
       "kind": "incident",
       "title": "Introducing On-Device Firewall: Block Public Registries and Malicious Domains on Developer Machines",
@@ -1639,63 +1909,6 @@
       "summary": "StepSecurity announces an On-Device Firewall that blocks public package registries and malicious domains on developer machines, routing npm and pip installs through its Secure Registry.",
       "injectionSuspected": false,
       "judgedAt": "2026-12-11T20:10:11.067Z"
-    },
-    {
-      "id": "news:c1b34337cf98962f",
-      "kind": "incident",
-      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-      "areas": [
-        "python-ml-agents"
-      ],
-      "packages": [],
-      "cvss": null,
-      "severity": null,
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T11:07:42.000Z",
-      "changedAt": "2026-12-11T20:06:09.314Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "not about the watched stack"
-      ],
-      "eventType": "supply-chain-compromise",
-      "products": [
-        "other"
-      ],
-      "summary": "Supply chain attack poisoning remote notification feeds for eight ExtendThemes WordPress plugins, delivering malicious JavaScript and creating rogue administrator accounts. Plugin source code unchange",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-11T20:10:10.706Z"
-    },
-    {
-      "id": "news:9da951af81619951",
-      "kind": "incident",
-      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-      "areas": [
-        "python-ml-agents"
-      ],
-      "packages": [],
-      "cvss": null,
-      "severity": null,
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-07T16:12:42.000Z",
-      "changedAt": "2026-12-11T20:06:09.314Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "event type: other"
-      ],
-      "eventType": "other",
-      "products": [
-        "mcp",
-        "other"
-      ],
-      "summary": "Weekly security news recap from The Hacker News. Headline lists an Exchange 0-day, iPhone exploit kits, AI-powered attacks and fake MCP servers. Text is truncated, with no technical details.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-11T20:10:08.523Z"
     },
     {
       "id": "news:bd3013490254cc2f",
@@ -1753,32 +1966,6 @@
       "summary": "StepSecurity announces Secure Registry now supports the Terraform Registry, with cooldown and block list controls to guard against compromised Terraform providers and modules. No specific vulnerabilit",
       "injectionSuspected": false,
       "judgedAt": "2026-12-11T20:10:07.554Z"
-    },
-    {
-      "id": "news:9f1706c68766a17d",
-      "kind": "incident",
-      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-      "areas": [
-        "python-ml-agents"
-      ],
-      "packages": [],
-      "cvss": null,
-      "severity": null,
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-08T11:39:46.000Z",
-      "changedAt": "2026-12-11T20:06:09.314Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "not about the watched stack"
-      ],
-      "eventType": "other",
-      "products": [],
-      "summary": "Promotional roundup of 2026 AI-driven attacks, where AI agents scanned apps, exploited weaknesses and helped steal data, reusing open-source pentest tools. No specific product or CVE named.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-11T20:10:05.658Z"
     },
     {
       "id": "news:9ee78765ea097811",
@@ -1839,34 +2026,6 @@
       "judgedAt": "2026-12-11T20:10:02.610Z"
     },
     {
-      "id": "news:8336ebea5a967f94",
-      "kind": "incident",
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-      "areas": [
-        "python-ml-agents"
-      ],
-      "packages": [],
-      "cvss": null,
-      "severity": null,
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-11T12:40:00.000Z",
-      "changedAt": "2026-12-11T20:06:09.314Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "not about the watched stack"
-      ],
-      "eventType": "product-news",
-      "products": [
-        "other"
-      ],
-      "summary": "Article describes an AI agent from Pentera Apps finding a price-manipulation flaw in a retail site's checkout, where a 1-cent order was accepted, during a 202-minute assessment. No watchlist product i",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-11T20:10:00.580Z"
-    },
-    {
       "id": "news:7d37ab63cbd6929a",
       "kind": "incident",
       "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -1894,34 +2053,6 @@
       "summary": "GitHub Blog post announcing Copilot Fusion, an agentic coding feature that selects models, workflow, and reasoning effort per turn. Reports a first-place ranking on the Artificial Analysis Coding Agen",
       "injectionSuspected": false,
       "judgedAt": "2026-12-11T20:09:57.906Z"
-    },
-    {
-      "id": "news:74b3ddc260f1205c",
-      "kind": "incident",
-      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-      "areas": [
-        "python-ml-agents"
-      ],
-      "packages": [],
-      "cvss": null,
-      "severity": null,
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T04:52:38.000Z",
-      "changedAt": "2026-12-11T20:06:09.314Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "event type: product-news"
-      ],
-      "eventType": "product-news",
-      "products": [
-        "anthropic"
-      ],
-      "summary": "Anthropic updated its Usage Policy to prohibit using Claude to develop novel methods for breaking widely used cryptography or solving the math problems underlying its security, and announced new safeg",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-11T20:09:56.923Z"
     },
     {
       "id": "news:34d27e47cf42a60a",
@@ -2535,8 +2666,8 @@
   ],
   "pending": [],
   "judge": {
-    "queued": 16,
-    "judged": 16,
+    "queued": 6,
+    "judged": 6,
     "failed": 0,
     "model": "claude-haiku-5-5"
   }

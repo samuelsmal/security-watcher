@@ -28,6 +28,40 @@
       "new"
     ]
   },
+  "CVE-2026-102831": {
+    "id": "CVE-2026-102831",
+    "kind": "vulnerability",
+    "title": "JupyterLab: Cross-site scripting (XSS) in JupyterLab via notebook cells pasted from the system clipboard",
+    "summary": "## Description JupyterLab 4.5.0 enabled copying and pasing cells through the system clipboard. The paste path parses clipboard text as cell JSON and inserts the cells without clearing `metadata.trusted`, so a payload can declare its own output as trusted. JupyterLab does not sanitize a trusted output and evaluates the ` \" } } ] } ] ``` Users are affected if all of the following are true: - they run JupyterLab 4.5.0 through 4.6.3, or an application that bundles it such as Notebook 7.5+; - if running 4.5.2 or newer, `useSystemClipboardForCells` is enabled - it is off by default in 4.5.2+, and a…",
+    "url": "https://github.com/advisories/GHSA-6966-vjj6-99xv",
+    "published": "2026-10-01T15:20:41Z",
+    "sources": [
+      "ghsa"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [],
+    "packages": [
+      "pip:jupyterlab",
+      "pip:jupyterlite",
+      "pip:jupyterlite-core",
+      "pip:notebook"
+    ],
+    "aliases": [
+      "GHSA-6966-vjj6-99xv"
+    ],
+    "cvss": 8.1,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-12T06:52:21.974Z",
+    "changedAt": "2026-12-12T06:52:21.974Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-104193": {
     "id": "CVE-2026-104193",
     "kind": "vulnerability",
@@ -1237,6 +1271,35 @@
       "new"
     ]
   },
+  "CVE-2026-150441": {
+    "id": "CVE-2026-150441",
+    "kind": "vulnerability",
+    "title": "CVE-2026-150441: MLflow from 3.7.0 before 3.18.0 contains an authorization bypass vulnerability that allows authenticated users to read trace data from unauthorized experiments by overwriting the mlf…",
+    "summary": "MLflow from 3.7.0 before 3.18.0 contains an authorization bypass vulnerability that allows authenticated users to read trace data from unauthorized experiments by overwriting the mlflow.artifactLocation trace tag. Attackers can use set-trace-tag endpoints to point their own trace's tag at another trace's artifact location, causing get-trace-artifact to return that trace's data and attachments.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150441",
+    "published": "2026-12-11T21:20:41.780Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "azure-databricks"
+    ],
+    "terms": [
+      "MLflow"
+    ],
+    "packages": [],
+    "aliases": [],
+    "cvss": 7.1,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-12T06:52:21.974Z",
+    "changedAt": "2026-12-12T06:52:21.974Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-20961": {
     "id": "CVE-2026-20961",
     "kind": "vulnerability",
@@ -1682,6 +1745,35 @@
       "new"
     ]
   },
+  "news:00e4419ee019ad41": {
+    "id": "news:00e4419ee019ad41",
+    "kind": "incident",
+    "title": "ClickFix campaign targets crypto users with AI coding agent",
+    "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog .",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+    "published": "2026-12-08T19:31:32.000Z",
+    "sources": [
+      "feed:microsoft-threat-intelligence"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "coding agent"
+    ],
+    "packages": [],
+    "aliases": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-12T06:52:21.974Z",
+    "changedAt": "2026-12-12T06:52:21.974Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:0b054bc52432000b": {
     "id": "news:0b054bc52432000b",
     "kind": "incident",
@@ -1804,21 +1896,21 @@
       "new"
     ]
   },
-  "news:74b3ddc260f1205c": {
-    "id": "news:74b3ddc260f1205c",
+  "news:6984242d39266673": {
+    "id": "news:6984242d39266673",
     "kind": "incident",
-    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-    "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security",
-    "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-    "published": "2026-12-09T04:52:38.000Z",
+    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+    "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention. The post Beyond patching: Protecting your business against AI-enabled attacks like ARTEX appeared first on Microsoft Security Blog .",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+    "published": "2026-12-12T03:20:24.000Z",
     "sources": [
-      "feed:thehackernews"
+      "feed:microsoft-threat-intelligence"
     ],
     "areas": [
       "python-ml-agents"
     ],
     "terms": [
-      "Anthropic"
+      "AI agent"
     ],
     "packages": [],
     "aliases": [],
@@ -1827,8 +1919,8 @@
     "kev": false,
     "malware": false,
     "incident": false,
-    "firstSeen": "2026-12-11T20:06:09.314Z",
-    "changedAt": "2026-12-11T20:06:09.314Z",
+    "firstSeen": "2026-12-12T06:52:21.974Z",
+    "changedAt": "2026-12-12T06:52:21.974Z",
     "changes": [
       "new"
     ]
@@ -1921,35 +2013,6 @@
       "new"
     ]
   },
-  "news:8336ebea5a967f94": {
-    "id": "news:8336ebea5a967f94",
-    "kind": "incident",
-    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-    "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera",
-    "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-    "published": "2026-12-11T12:40:00.000Z",
-    "sources": [
-      "feed:thehackernews"
-    ],
-    "areas": [
-      "python-ml-agents"
-    ],
-    "terms": [
-      "AI agent"
-    ],
-    "packages": [],
-    "aliases": [],
-    "cvss": null,
-    "severity": null,
-    "kev": false,
-    "malware": false,
-    "incident": false,
-    "firstSeen": "2026-12-11T20:06:09.314Z",
-    "changedAt": "2026-12-11T20:06:09.314Z",
-    "changes": [
-      "new"
-    ]
-  },
   "news:88551c5c1e39f629": {
     "id": "news:88551c5c1e39f629",
     "kind": "incident",
@@ -2006,6 +2069,36 @@
     "incident": false,
     "firstSeen": "2026-12-11T20:06:09.314Z",
     "changedAt": "2026-12-11T20:06:09.314Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:921072ecd5b97d6c": {
+    "id": "news:921072ecd5b97d6c",
+    "kind": "incident",
+    "title": "Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware",
+    "summary": "A compromised Zotero MCP server release on PyPI delivers Windows and macOS malware. Dynamic analysis reveals why both payloads failed to execute as intended.",
+    "url": "https://socket.dev/blog/zotero-mcp-compromise?utm_medium=feed",
+    "published": "2026-12-11T22:14:47.608Z",
+    "sources": [
+      "feed:socket"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "MCP",
+      "PyPI"
+    ],
+    "packages": [],
+    "aliases": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-12T06:52:21.974Z",
+    "changedAt": "2026-12-12T06:52:21.974Z",
     "changes": [
       "new"
     ]
@@ -2071,65 +2164,6 @@
       "new"
     ]
   },
-  "news:9b6cbb60d4c68c92": {
-    "id": "news:9b6cbb60d4c68c92",
-    "kind": "incident",
-    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-    "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
-    "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-    "published": "2026-12-08T16:41:03.000Z",
-    "sources": [
-      "feed:thehackernews"
-    ],
-    "areas": [
-      "python-ml-agents"
-    ],
-    "terms": [
-      "coding agent",
-      "prompt injection"
-    ],
-    "packages": [],
-    "aliases": [],
-    "cvss": null,
-    "severity": null,
-    "kev": false,
-    "malware": false,
-    "incident": false,
-    "firstSeen": "2026-12-11T20:06:09.314Z",
-    "changedAt": "2026-12-11T20:06:09.314Z",
-    "changes": [
-      "new"
-    ]
-  },
-  "news:9da951af81619951": {
-    "id": "news:9da951af81619951",
-    "kind": "incident",
-    "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-    "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
-    "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-    "published": "2026-12-07T16:12:42.000Z",
-    "sources": [
-      "feed:thehackernews"
-    ],
-    "areas": [
-      "python-ml-agents"
-    ],
-    "terms": [
-      "MCP"
-    ],
-    "packages": [],
-    "aliases": [],
-    "cvss": null,
-    "severity": null,
-    "kev": false,
-    "malware": false,
-    "incident": false,
-    "firstSeen": "2026-12-11T20:06:09.314Z",
-    "changedAt": "2026-12-11T20:06:09.314Z",
-    "changes": [
-      "new"
-    ]
-  },
   "news:9ee78765ea097811": {
     "id": "news:9ee78765ea097811",
     "kind": "incident",
@@ -2159,21 +2193,21 @@
       "new"
     ]
   },
-  "news:9f1706c68766a17d": {
-    "id": "news:9f1706c68766a17d",
+  "news:a89c987fefc2ddfe": {
+    "id": "news:a89c987fefc2ddfe",
     "kind": "incident",
-    "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-    "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:",
-    "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-    "published": "2026-12-08T11:39:46.000Z",
+    "title": "Age of Entitlement: Securing Entra's access packages",
+    "summary": "This post concludes our series on Entra's ID Governance access packages by outlining the steps a team can take in their Entra tenant to reduce the likelihood of privilege escalation through access packages.",
+    "url": "https://securitylabs.datadoghq.com/articles/entra-access-packages-part-3-security/",
+    "published": "2026-12-07T00:00:00.000Z",
     "sources": [
-      "feed:thehackernews"
+      "feed:datadog-security-labs"
     ],
     "areas": [
-      "python-ml-agents"
+      "azure-databricks"
     ],
     "terms": [
-      "AI agent"
+      "Entra"
     ],
     "packages": [],
     "aliases": [],
@@ -2182,39 +2216,8 @@
     "kev": false,
     "malware": false,
     "incident": false,
-    "firstSeen": "2026-12-11T20:06:09.314Z",
-    "changedAt": "2026-12-11T20:06:09.314Z",
-    "changes": [
-      "new"
-    ]
-  },
-  "news:a185849fc5aa464d": {
-    "id": "news:a185849fc5aa464d",
-    "kind": "incident",
-    "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-    "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found. So far, \"we have not identified evidence that",
-    "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-    "published": "2026-12-08T08:48:17.000Z",
-    "sources": [
-      "feed:thehackernews"
-    ],
-    "areas": [
-      "k8s-edge-iac"
-    ],
-    "terms": [
-      "HashiCorp",
-      "Terraform",
-      "Vault"
-    ],
-    "packages": [],
-    "aliases": [],
-    "cvss": null,
-    "severity": null,
-    "kev": false,
-    "malware": false,
-    "incident": false,
-    "firstSeen": "2026-12-11T20:06:09.314Z",
-    "changedAt": "2026-12-11T20:06:09.314Z",
+    "firstSeen": "2026-12-12T06:52:21.974Z",
+    "changedAt": "2026-12-12T06:52:21.974Z",
     "changes": [
       "new"
     ]
@@ -2234,35 +2237,6 @@
     ],
     "terms": [
       "Terraform"
-    ],
-    "packages": [],
-    "aliases": [],
-    "cvss": null,
-    "severity": null,
-    "kev": false,
-    "malware": false,
-    "incident": true,
-    "firstSeen": "2026-12-11T20:06:09.314Z",
-    "changedAt": "2026-12-11T20:06:09.314Z",
-    "changes": [
-      "new"
-    ]
-  },
-  "news:abec7b3fb265a042": {
-    "id": "news:abec7b3fb265a042",
-    "kind": "incident",
-    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-    "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said. \"The command downloads an installer that adds a malicious PDF",
-    "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-    "published": "2026-12-10T10:45:54.000Z",
-    "sources": [
-      "feed:thehackernews"
-    ],
-    "areas": [
-      "python-ml-agents"
-    ],
-    "terms": [
-      "coding agent"
     ],
     "packages": [],
     "aliases": [],
@@ -2300,64 +2274,6 @@
     "kev": false,
     "malware": false,
     "incident": false,
-    "firstSeen": "2026-12-11T20:06:09.314Z",
-    "changedAt": "2026-12-11T20:06:09.314Z",
-    "changes": [
-      "new"
-    ]
-  },
-  "news:c1b34337cf98962f": {
-    "id": "news:c1b34337cf98962f",
-    "kind": "incident",
-    "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-    "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
-    "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-    "published": "2026-12-09T11:07:42.000Z",
-    "sources": [
-      "feed:thehackernews"
-    ],
-    "areas": [
-      "python-ml-agents"
-    ],
-    "terms": [
-      "supply chain"
-    ],
-    "packages": [],
-    "aliases": [],
-    "cvss": null,
-    "severity": null,
-    "kev": false,
-    "malware": false,
-    "incident": true,
-    "firstSeen": "2026-12-11T20:06:09.314Z",
-    "changedAt": "2026-12-11T20:06:09.314Z",
-    "changes": [
-      "new"
-    ]
-  },
-  "news:cfd93093155d39a0": {
-    "id": "news:cfd93093155d39a0",
-    "kind": "incident",
-    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-    "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
-    "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-    "published": "2026-12-11T12:00:03.000Z",
-    "sources": [
-      "feed:thehackernews"
-    ],
-    "areas": [
-      "python-ml-agents"
-    ],
-    "terms": [
-      "supply chain"
-    ],
-    "packages": [],
-    "aliases": [],
-    "cvss": null,
-    "severity": null,
-    "kev": false,
-    "malware": false,
-    "incident": true,
     "firstSeen": "2026-12-11T20:06:09.314Z",
     "changedAt": "2026-12-11T20:06:09.314Z",
     "changes": [
@@ -2408,36 +2324,6 @@
     ],
     "terms": [
       "npm"
-    ],
-    "packages": [],
-    "aliases": [],
-    "cvss": null,
-    "severity": null,
-    "kev": false,
-    "malware": false,
-    "incident": false,
-    "firstSeen": "2026-12-11T20:06:09.314Z",
-    "changedAt": "2026-12-11T20:06:09.314Z",
-    "changes": [
-      "new"
-    ]
-  },
-  "news:f36626ed6b4e0ff3": {
-    "id": "news:f36626ed6b4e0ff3",
-    "kind": "incident",
-    "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-    "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
-    "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-    "published": "2026-12-11T08:13:21.000Z",
-    "sources": [
-      "feed:thehackernews"
-    ],
-    "areas": [
-      "python-ml-agents"
-    ],
-    "terms": [
-      "AI agent",
-      "coding agent"
     ],
     "packages": [],
     "aliases": [],
