@@ -1,53 +1,77 @@
 {
-  "$comment": "RSS/Atom feeds for incident news. Items are kept only if they mention a watchlist term. A failing feed is logged in data/status.json and never fails the run.",
+  "$comment": "RSS/Atom feeds for incident news. Set enabled:false to switch a feed off. Items are kept only if they mention a watchlist term. A failing feed is logged in data/status.json and never fails the run.",
   "feeds": [
     {
       "name": "thehackernews",
-      "url": "https://feeds.feedburner.com/TheHackersNews"
+      "url": "https://feeds.feedburner.com/TheHackersNews",
+      "kind": "news site, aggregates and republishes others’ research, much sponsored content",
+      "enabled": false
     },
     {
       "name": "bleepingcomputer",
-      "url": "https://www.bleepingcomputer.com/feed/"
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "kind": "news site, original reporting",
+      "enabled": true
     },
     {
       "name": "krebs",
-      "url": "https://krebsonsecurity.com/feed/"
+      "url": "https://krebsonsecurity.com/feed/",
+      "kind": "independent journalist, original reporting",
+      "enabled": true
     },
     {
       "name": "securityweek",
-      "url": "https://www.securityweek.com/feed/"
+      "url": "https://www.securityweek.com/feed/",
+      "kind": "news site, original reporting and press releases",
+      "enabled": true
     },
     {
       "name": "therecord",
-      "url": "https://therecord.media/feed"
+      "url": "https://therecord.media/feed",
+      "kind": "news site (Recorded Future News), original reporting",
+      "enabled": true
     },
     {
       "name": "stepsecurity",
-      "url": "https://www.stepsecurity.io/blog/rss.xml"
+      "url": "https://www.stepsecurity.io/blog/rss.xml",
+      "kind": "vendor research blog (supply-chain security)",
+      "enabled": true
     },
     {
       "name": "socket",
-      "url": "https://socket.dev/api/blog/feed.atom"
+      "url": "https://socket.dev/api/blog/feed.atom",
+      "kind": "vendor research blog (package security)",
+      "enabled": true
     },
     {
       "name": "wiz",
-      "url": "https://www.wiz.io/feed/rss.xml"
+      "url": "https://www.wiz.io/feed/rss.xml",
+      "kind": "vendor research blog (cloud security)",
+      "enabled": true
     },
     {
       "name": "github-blog-security",
-      "url": "https://github.blog/security/feed/"
+      "url": "https://github.blog/security/feed/",
+      "kind": "official vendor blog",
+      "enabled": true
     },
     {
       "name": "pypi-blog",
-      "url": "https://blog.pypi.org/feed_rss_created.xml"
+      "url": "https://blog.pypi.org/feed_rss_created.xml",
+      "kind": "official registry blog",
+      "enabled": true
     },
     {
       "name": "hashicorp-security",
-      "url": "https://discuss.hashicorp.com/c/security/52.rss"
+      "url": "https://discuss.hashicorp.com/c/security/52.rss",
+      "kind": "official vendor security bulletins",
+      "enabled": true
     },
     {
       "name": "kubernetes-blog",
-      "url": "https://kubernetes.io/feed.xml"
+      "url": "https://kubernetes.io/feed.xml",
+      "kind": "official project blog",
+      "enabled": true
     }
   ]
 }

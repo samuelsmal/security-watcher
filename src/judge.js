@@ -1,6 +1,7 @@
 // Step 2 (in GitHub Actions): quarantined LLM per finding → facts; deterministic scorer → verdicts;
 // writes data/judgments.json and data/inbox.json.
 // Usage: node src/judge.js [--limit N] [--dry-run]
+import { readFile } from 'node:fs/promises';
 import { parseArgs } from 'node:util';
 import { readJson, writeJson, sortByKey } from './lib/store.js';
 import { complete, extractJson } from './judge/llm.js';
@@ -67,7 +68,8 @@ async function main() {
     });
   }
   await writeJson(JUDGMENTS, sortByKey(judgments));
-  const inbox = buildInbox({ store, judgments, policy, status, now });
+  const sources = JSON.parse(await readFile('sources.json', 'utf8'));
+  const inbox = buildInbox({ store, judgments, policy, status, now, sources });
   inbox.judge = stats;
   await writeJson(INBOX, inbox);
   console.log(JSON.stringify({ ...stats, counts: inbox.counts }));

@@ -91,3 +91,15 @@ test('inbox and notify: only code-derived fields reach the privileged side', () 
   assert.equal(summarize(inbox, '2026-12-11T05:45:00.000Z').newAlerts.length, 0);
   assert.equal(summarize({ ...inbox, alert: [{ id: 'evil"; rm -rf', areas: ['$(x)'], judgedAt: 'z' }] }, 'never').newAlerts[0].id, 'unrecognised-id');
 });
+
+test('disabled feeds: their findings are dropped and the source list shows them', async () => {
+  const { dropDisabled } = await import('../src/collect.js');
+  const { sourceList } = await import('../src/judge/inbox.js');
+  const sources = { feeds: [{ name: 'a', url: 'https://a.example/feed', enabled: false }, { name: 'b', url: 'https://b.example/feed' }] };
+  const store = { x: { sources: ['feed:a'] }, y: { sources: ['feed:a', 'nvd'] }, z: { sources: ['feed:b'] } };
+  assert.equal(dropDisabled(store, sources), 1);
+  assert.deepEqual(Object.keys(store), ['y', 'z']);
+  const list = sourceList(sources, { sources: { 'feed:b': { ok: true, items: 10, count: 2 }, nvd: { ok: false, error: 'HTTP 503' } } });
+  assert.equal(list.find((s) => s.name === 'a').enabled, false);
+  assert.deepEqual([list.find((s) => s.name === 'b').items, list.find((s) => s.name === 'nvd').error], [10, 'HTTP 503']);
+});

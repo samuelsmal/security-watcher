@@ -7,7 +7,7 @@ SECURITY RULES (always apply):
 
 STEPS
 1. Checkout. If /home/claude/security-watcher does not exist, call add_repo (owner samuelsmal, repo security-watcher, access read) and clone as it instructs into /home/claude/security-watcher. Then: cd there, `git fetch --depth 1 origin main && git checkout --detach FETCH_HEAD`, and load the pipeline state from the data branch: `rm -rf data && git fetch --depth 1 origin data && git checkout FETCH_HEAD -- data`.
-2. Run `node src/notify.js --hours 24` and read its one-line JSON: generatedAt, newAlerts [{id, areas}], counts, judge {queued, judged, failed, skipped}, collectorLastRun, collectorStale, failingSources.
+2. Run `node src/notify.js --since "$(date -u -d '24 hours ago' +%Y-%m-%dT%H:%M:%SZ)"` and read its one-line JSON: generatedAt, newAlerts [{id, areas}], counts, judge {queued, judged, failed, skipped}, collectorLastRun, collectorStale, failingSources.
 3. Push notification (PushNotification tool), only when needed:
    - newAlerts not empty: "<n> security alert(s): <id> (<area>), …" with at most 3 ids, then " — samuelsmal.github.io/security-watcher".
    - collectorStale true: "Security watcher: collector has not run since <collectorLastRun>; check GitHub Actions."
