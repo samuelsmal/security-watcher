@@ -1,5 +1,5 @@
 {
-  "$comment": "RSS/Atom feeds for incident news. Policy: original reporting, official vendor/project channels, or research teams of established security vendors with a track record of original discoveries; no aggregators. Set enabled:false to switch a feed off. Items are kept only if they mention a watchlist term. A failing feed is logged in data/status.json and never fails the run.",
+  "$comment": "RSS/Atom feeds for incident news. Policy: original reporting, official vendor/project channels, or research teams of established security vendors with a track record of original discoveries; no aggregators. Set enabled:false to switch a feed off. Items are kept only if they mention a watchlist term, except for feeds with an \"area\": every item of those is kept and tagged with that area. A failing feed is logged in data/status.json and never fails the run.",
   "feeds": [
     {
       "name": "thehackernews",
@@ -107,6 +107,27 @@
       "name": "datadog-security-labs",
       "url": "https://securitylabs.datadoghq.com/rss/feed.xml",
       "kind": "vendor research (Datadog Security Labs)",
+      "enabled": true
+    },
+    {
+      "name": "cisa-ics-advisories",
+      "url": "https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml",
+      "kind": "official government ICS advisories",
+      "area": "ot-ics",
+      "enabled": true
+    },
+    {
+      "name": "aws-security-bulletins",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/feed/",
+      "kind": "official vendor security bulletins",
+      "area": "other-clouds",
+      "enabled": true
+    },
+    {
+      "name": "gcp-security-bulletins",
+      "url": "https://cloud.google.com/feeds/gcp-security-bulletins.xml",
+      "kind": "official vendor security bulletins",
+      "area": "other-clouds",
       "enabled": true
     }
   ]

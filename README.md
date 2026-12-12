@@ -1,7 +1,9 @@
 # security-watcher
 
 Daily watch for vulnerabilities and incidents that touch my stack (streaming, Azure + Databricks,
-Kubernetes/edge/IaC, Python/ML/agents), judged with a dual-LLM design so that untrusted
+Kubernetes/edge/IaC, Python/ML/agents, the Java, JavaScript/Node.js/Bun, Rust and Python runtimes and
+ecosystems, AWS/GCP/Snowflake, SAP, OT/ICS, delivery tooling, perimeter appliances, Linux on edge
+nodes, databases and observability), judged with a dual-LLM design so that untrusted
 third-party text never reaches a model that holds the profile, tools or the ability to notify.
 
 | Step | Runs where | Sees | Does |
@@ -52,8 +54,12 @@ Findings whose relevance is unclear are capped at Watch. The page shows the same
 - **CISA KEV**: watchlist vendors/products added in the last 30 days. Every stored finding whose
   CVE (or a CVE named in a news item) shows up in KEV is escalated and re-judged.
 - **Kubernetes official CVE feed**.
+- **Dedicated official feeds** (`sources.json` entries with an `area`, every item kept): CISA ICS
+  advisories (OT/ICS), AWS security bulletins, Google Cloud security bulletins.
 - **NVD CVE API 2.0**: new CVEs per `nvdKeywords`, kept only if the description matches a watchlist
-  term. An optional `NVD_API_KEY` secret raises the rate limit (5 → 50 requests per 30 s).
+  term. About 70 keywords take roughly 8 minutes without a key; an optional `NVD_API_KEY` secret
+  raises the rate limit (5 → 50 requests per 30 s) and cuts that to under a minute. Linux kernel and
+  perimeter appliances have no NVD keywords on purpose (volume); they arrive via KEV and news.
 - **RSS/Atom feeds** (`sources.json`, each with `kind` and `enabled`). Policy: original reporting,
   official vendor/project channels, or research teams of established security vendors; no
   aggregators. Reporting: BleepingComputer, Krebs, SecurityWeek, The Record. Official: GitHub security
