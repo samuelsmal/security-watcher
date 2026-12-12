@@ -44,3 +44,9 @@ nav small{font-weight:600;margin-left:4px}
 .tools select,.tools input[type=search]{font:inherit;font-size:16px;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink)}
 .tools input[type=checkbox]{width:20px;height:20px}
 .shown{color:var(--mute);font-size:13px;padding:8px 0 0}
+
+.how{margin:0 0 12px;font-size:14px;border:1px solid var(--line);border-radius:4px;padding:0 14px}
+.how summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.how table{border-collapse:collapse;width:100%;margin:8px 0}
+.how th,.how td{text-align:left;vertical-align:top;padding:6px 8px;border-top:1px solid var(--line)}
+.how ul{padding-left:20px}

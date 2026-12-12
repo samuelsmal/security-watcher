@@ -28,6 +28,23 @@
   <button role="tab" id="t-sources" aria-selected="false" data-tab="sources">Sources<small id="c-sources"></small></button>
 </nav>
 <p id="explain" class="explain"></p>
+<details class="how">
+  <summary>How findings end up in Alerts, Watch or Ignored</summary>
+  <p>Every finding gets a score: <b>signal points × weight of the affected product ÷ 3</b>.</p>
+  <ul>
+    <li><b>Signal points</b> come from what the finding says: known exploited, exploited in the wild, malicious release, supply-chain compromise, vendor breach, critical or high CVSS, remote code execution, reachable over the network without login, credentials at risk, no fix yet.</li>
+    <li><b>Product weight</b> (0 to 3) is how central the product is to the stack described in <code>profile.md</code>: 3 core, 2 used, 1 adjacent, 0 not relevant.</li>
+  </ul>
+  <table>
+    <thead><tr><th>Tab</th><th>Score</th><th>What to do</th><th>Typical examples</th></tr></thead>
+    <tbody>
+      <tr><td><b>Alerts</b></td><td><span data-th="alert">9</span> or more</td><td>Act today</td><td>Exploited in the wild, a compromised package or GitHub Action, a vendor breach exposing tokens, a critical flaw reachable without login in a core product</td></tr>
+      <tr><td><b>Watch</b></td><td><span data-th="watch">4</span> to <span data-th="alert">9</span></td><td>Read when you have time</td><td>High severity without known exploitation, needs an unusual setup, useful incident write-ups</td></tr>
+      <tr><td><b>Ignored</b></td><td>below <span data-th="watch">4</span></td><td>Nothing, kept 14 days to check the judge</td><td>Products outside the stack, keyword false positives, marketing</td></tr>
+    </tbody>
+  </table>
+  <p>If it is unclear whether a finding concerns the stack at all, it goes to Watch at most, never to Alerts. The facts behind the score are extracted by a model that sees one finding at a time and nothing else; the score itself is computed by code from those facts and the policy.</p>
+</details>
 <div id="tools" class="tools">
   <label>Sort <select id="sort">
     <option value="score">Score, highest first</option>

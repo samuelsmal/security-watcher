@@ -43,6 +43,7 @@ function fillSelect(id, values, current) {
 
 function explain(t) {
   const th = inbox?.policy?.thresholds || {};
+  for (const el of document.querySelectorAll('[data-th]')) if (th[el.dataset.th] != null) el.textContent = th[el.dataset.th];
   const text = {
     alert: `Act today. Score ${th.alert ?? '?'} or more: typically exploited in the wild, a malicious or compromised release, a vendor breach exposing credentials, or a critical flaw reachable without authentication, in a product your stack relies on.`,
     watch: `Read when you have time. Score ${th.watch ?? '?'} to ${th.alert ?? '?'}: relevant to your stack but not urgent, such as high severity without known exploitation, issues that need an unusual setup, or useful incident write-ups. Unclear relevance is capped here.`,
