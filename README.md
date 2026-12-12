@@ -104,3 +104,8 @@ with the same cooldown.
 - `watchlist.json` (terms, packages, KEV vendors, NVD keywords) and `sources.json`.
 - `node --test` runs the tests; `node src/judge.js --dry-run` rebuilds the inbox without LLM calls.
 - Backfill: run the collect workflow manually with a larger `days` input.
+
+## License
+
+Code: [Apache License 2.0](LICENSE). Third-party data (advisories, CVE records, feed titles and
+excerpts) is not covered by it and keeps its own terms; attributions are in [NOTICE](NOTICE).
