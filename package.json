@@ -2,7 +2,7 @@
   "name": "security-watch",
   "version": "0.1.0",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "Apache-2.0",
   "description": "Daily security watch: collectors write a JSON file database, a Claude scheduled task judges new findings",
   "type": "module",
   "engines": {

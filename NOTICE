@@ -1,0 +1,28 @@
+security-watcher
+Copyright 2026 Samuel von Baußnern
+
+The code in this repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+That licence covers the code only. It does not cover the third-party data the pipeline collects,
+stores on the `data` branch and publishes on the GitHub Pages inbox, which keeps its own terms:
+
+- GitHub Advisory Database (https://github.com/advisories): licensed under the Creative Commons
+  Attribution 4.0 International licence (CC BY 4.0). Advisory titles, descriptions and identifiers
+  are used with attribution; each finding links to its advisory.
+- NIST National Vulnerability Database (https://nvd.nist.gov/): this product uses the NVD API but is
+  not endorsed or certified by the NVD.
+- CISA Known Exploited Vulnerabilities catalogue (https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
+  and CISA ICS advisories: published by the U.S. Cybersecurity and Infrastructure Security Agency
+  under the terms shown on cisa.gov.
+- Kubernetes official CVE feed (https://kubernetes.io/): Kubernetes documentation content is licensed
+  under CC BY 4.0, © The Kubernetes Authors.
+- News, vendor research and vendor bulletin feeds listed in sources.json: titles and excerpts remain
+  the property of their publishers. The `data` branch stores the feed title and an excerpt of at most
+  600 characters per item; the inbox shows the title, a model-written summary of at most 200
+  characters and a link to the original. Read the full text at the source.
+
+Tools used only in CI (not distributed with this repository), each under its own licence:
+gitleaks (MIT), Trivy (Apache-2.0), zizmor (MIT), actionlint (MIT), Semgrep Community Edition
+(LGPL-2.1; registry rules under the Semgrep Rules License), CodeQL (GitHub CodeQL terms, free for
+public repositories), OpenSSF Scorecard (Apache-2.0), Harden-Runner (Apache-2.0), GitHub Actions by
+GitHub (MIT). The page loads the Manrope font from Google Fonts (SIL Open Font License 1.1).
+Language-model calls use the Anthropic API under Anthropic's commercial terms.
