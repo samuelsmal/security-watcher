@@ -29,6 +29,22 @@ shows as pending. Models: `claude-haiku-5-5` (quarantined) and `claude-sonnet-5-
 overridable with the repository variables `QUARANTINED_MODEL` and `PRIVILEGED_MODEL`. At most 200
 quarantined calls per run, 4 in parallel.
 
+## Verdicts: Alerts, Watch, Ignored
+
+Every judged finding gets a score: **signal points × product weight ÷ 3**. Signal points come from the
+facts (known exploited, exploited in the wild, malicious release, supply-chain compromise, vendor
+breach, CVSS, remote code execution, network without authentication, credentials at risk, no fix).
+Product weight (0–3) is how central the product is to `profile.md`. The thresholds live in
+`data/policy.json` (currently alert 9, watch 4).
+
+| Tab | Score | Meaning |
+| --- | --- | --- |
+| Alerts | ≥ alert threshold | Act today: exploited, compromised release, vendor breach exposing credentials, critical unauthenticated flaw in a core product |
+| Watch | ≥ watch threshold | Read when you have time: relevant but not urgent |
+| Ignored | below | Off-stack, false positives, marketing; kept 14 days |
+
+Findings whose relevance is unclear are capped at Watch. The page shows the same explanation.
+
 ## Sources
 
 - **GitHub Advisory Database** (REST, `GITHUB_TOKEN`): reviewed and malware advisories for the
