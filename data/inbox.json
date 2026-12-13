@@ -1,10 +1,8 @@
 {
-  "generatedAt": "2026-12-12T19:30:18.399Z",
+  "generatedAt": "2026-12-13T08:39:01.627Z",
   "collector": {
-    "lastRun": "2026-12-12T19:29:15.237Z",
-    "failingSources": [
-      "feed:gcp-security-bulletins"
-    ]
+    "lastRun": "2026-12-13T08:38:00.071Z",
+    "failingSources": []
   },
   "policy": {
     "profileHash": "544777c5f84ddad2",
@@ -55,7 +53,7 @@
       "enabled": true,
       "ok": true,
       "items": null,
-      "kept": 391,
+      "kept": 388,
       "error": null
     },
     {
@@ -282,16 +280,16 @@
       "name": "gcp-security-bulletins",
       "label": "gcp-security-bulletins",
       "kind": "official vendor security bulletins",
-      "url": "https://cloud.google.com/feeds/gcp-security-bulletins.xml",
+      "url": "https://docs.cloud.google.com/feeds/google-cloud-security-bulletins.xml",
       "enabled": true,
-      "ok": false,
-      "items": null,
-      "kept": null,
-      "error": "HTTP 404 for https://cloud.google.com/feeds/gcp-security-bulletins.xml:  <!doctype html> <html lang=\"pl\" dir=\"ltr\"> <head> <meta name=\"google-signin-client-id\" "
+      "ok": true,
+      "items": 30,
+      "kept": 30,
+      "error": null
     }
   ],
   "counts": {
-    "alert": 22,
+    "alert": 23,
     "watch": 107,
     "ignore": 301,
     "pending": 0
@@ -583,6 +581,40 @@
       "summary": "910 GitHub repos still contain MIOU's loader, 621 of them forks of removed repos. Fake MCP servers rank first on Glama and remain listed on LobeHub. A 27,170 USDT clipper payment is also reported.",
       "injectionSuspected": false,
       "judgedAt": "2026-12-11T20:09:59.561Z"
+    },
+    {
+      "id": "news:83f5fdfa399b0afb",
+      "kind": "incident",
+      "title": "GCP-2026-097",
+      "url": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-097",
+      "areas": [
+        "azure-databricks",
+        "k8s-edge-iac",
+        "languages-runtimes",
+        "linux-edge",
+        "other-clouds"
+      ],
+      "packages": [],
+      "cvss": null,
+      "severity": null,
+      "kev": true,
+      "malware": false,
+      "published": "2026-12-11T18:16:13.524Z",
+      "changedAt": "2026-12-13T08:38:00.071Z",
+      "verdict": "alert",
+      "score": 10,
+      "reasons": [
+        "affects gcp, kubernetes",
+        "known exploited (CISA KEV)"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "gcp",
+        "kubernetes"
+      ],
+      "summary": "GCP bulletin GCP-2026-097: privilege escalation in Google Kubernetes Engine lets a low-privilege principal obtain permissions of a more privileged IAM service account in the same project. Severity Hig",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-13T08:39:02.754Z"
     },
     {
       "id": "CVE-2026-150649",
@@ -12919,8 +12951,8 @@
   ],
   "pending": [],
   "judge": {
-    "queued": 4,
-    "judged": 4,
+    "queued": 1,
+    "judged": 1,
     "failed": 0,
     "model": "claude-haiku-5-5"
   }

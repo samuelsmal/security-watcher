@@ -8207,6 +8207,27 @@
       "summary": "CVE-2026-146623: unverified ownership of the CDK bootstrap S3 bucket in Aspire.Hosting.AWS 13.3.0 to before 13.7.4. A remote unauthenticated actor may read CDK assets and replace Lambda code and neste"
     }
   },
+  "news:83f5fdfa399b0afb": {
+    "for": "2026-12-13T08:38:00.071Z",
+    "at": "2026-12-13T08:39:02.754Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "gcp",
+        "kubernetes"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "low",
+      "impact": "privilege-escalation",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "GCP bulletin GCP-2026-097: privilege escalation in Google Kubernetes Engine lets a low-privilege principal obtain permissions of a more privileged IAM service account in the same project. Severity Hig"
+    }
+  },
   "news:88551c5c1e39f629": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:10:01.752Z",

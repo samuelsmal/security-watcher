@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-12T19:29:15.237Z",
+  "lastRun": "2026-12-13T08:38:00.071Z",
   "counts": {
-    "new": 4,
-    "changed": 0,
-    "escalatedKev": 0,
+    "new": 1,
+    "changed": 3,
+    "escalatedKev": 1,
     "pruned": 0,
-    "total": 430
+    "total": 431
   },
   "sources": {
     "feed:aws-security-bulletins": {
@@ -34,8 +34,9 @@
       "count": 1
     },
     "feed:gcp-security-bulletins": {
-      "ok": false,
-      "error": "HTTP 404 for https://cloud.google.com/feeds/gcp-security-bulletins.xml:  <!doctype html> <html lang=\"pl\" dir=\"ltr\"> <head> <meta name=\"google-signin-client-id\" content=\"721724668570-nbkv1cfusk7kk4eni4"
+      "ok": true,
+      "items": 30,
+      "count": 30
     },
     "feed:github-blog-security": {
       "ok": true,
@@ -114,33 +115,33 @@
     },
     "feeds": {
       "ok": true,
-      "count": 47,
+      "count": 77,
       "new": 1,
-      "ms": 1202
+      "ms": 818
     },
     "ghsa": {
       "ok": true,
       "count": 6,
       "new": 0,
-      "ms": 3569
+      "ms": 3745
     },
     "k8s": {
       "ok": true,
       "count": 2,
       "new": 0,
-      "ms": 180
+      "ms": 156
     },
     "kev": {
       "ok": true,
       "count": 8,
       "new": 0,
-      "ms": 353
+      "ms": 197
     },
     "nvd": {
       "ok": true,
-      "count": 391,
-      "new": 3,
-      "ms": 57701
+      "count": 388,
+      "new": 0,
+      "ms": 56510
     }
   }
 }
