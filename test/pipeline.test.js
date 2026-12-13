@@ -88,7 +88,7 @@ const GHSA_ADV = [
     severity: 'critical',
     published_at: '2026-12-09T00:00:00Z',
     withdrawn_at: null,
-    vulnerabilities: [{ package: { ecosystem: 'pip', name: 'torch' } }],
+    vulnerabilities: [{ package: { ecosystem: 'pip', name: 'torch' }, vulnerable_version_range: '< 2.6.0', first_patched_version: '2.6.0' }],
     cvss_severities: { cvss_v3: { score: 9.8 }, cvss_v4: { score: null } },
   },
   {
@@ -112,6 +112,7 @@ test('ghsa: query plan and advisory mapping', () => {
   assert.deepEqual(f.aliases, ['GHSA-aaaa-bbbb-cccc']);
   assert.equal(f.cvss, 9.8);
   assert.deepEqual(f.packages, ['pip:torch']);
+  assert.deepEqual(f.affected, [{ ecosystem: 'pip', name: 'torch', vulnerable: '< 2.6.0', patched: '2.6.0' }]);
 });
 
 test('kev: watched products only, recent only; returns full CVE set', () => {

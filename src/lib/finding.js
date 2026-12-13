@@ -27,6 +27,20 @@ export function severityOf(cvss) {
   return 'low';
 }
 
+/** Affected packages with version info (GHSA): short plain strings, at most 20. */
+export function cleanAffected(list) {
+  const seen = new Set();
+  const out = [];
+  for (const a of Array.isArray(list) ? list : []) {
+    const e = { ecosystem: clean(a?.ecosystem, 20), name: clean(a?.name, 120), vulnerable: clean(a?.vulnerable, 80) || null, patched: clean(a?.patched, 40) || null };
+    const k = `${e.ecosystem}:${e.name}:${e.vulnerable}`;
+    if (!e.name || seen.has(k)) continue;
+    seen.add(k);
+    out.push(e);
+  }
+  return out.slice(0, 20);
+}
+
 export function makeFinding(f) {
   const cvss = typeof f.cvss === 'number' && f.cvss >= 0 && f.cvss <= 10 ? Math.round(f.cvss * 10) / 10 : null;
   return {
@@ -41,6 +55,7 @@ export function makeFinding(f) {
     terms: uniq(f.terms ?? []),
     packages: uniq(f.packages ?? []).slice(0, 20),
     aliases: uniq(f.aliases ?? []).filter((a) => a !== f.id),
+    affected: cleanAffected(f.affected),
     cvss,
     severity: f.severity ?? severityOf(cvss),
     kev: Boolean(f.kev),
@@ -79,6 +94,7 @@ export function upsert(store, incoming, now) {
   const next = { ...cur };
   for (const k of ['sources', 'areas', 'terms', 'packages', 'aliases']) next[k] = uniq([...(cur[k] ?? []), ...(incoming[k] ?? [])]);
   next.packages = next.packages.slice(0, 20);
+  next.affected = cleanAffected([...(cur.affected ?? []), ...(incoming.affected ?? [])]);
   if (incoming.kev && !cur.kev) changes.push('kev');
   if (incoming.malware && !cur.malware) changes.push('malware');
   next.kev = cur.kev || incoming.kev;

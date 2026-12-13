@@ -14,7 +14,9 @@ try { Object.assign(state, JSON.parse(localStorage.getItem('sw-filters') || '{}'
 const save = () => { try { localStorage.setItem('sw-filters', JSON.stringify(state)); } catch { /* storage unavailable */ } };
 
 // Products come from the judge; pending items only have collector areas.
-const techOf = (f) => (f.products && f.products.length ? f.products : f.areas || []);
+const techOf = (f) => (f.products && f.products.filter((p) => p !== 'other').length ? f.products.filter((p) => p !== 'other') : (f.areas || []).map((a) => 'area:' + a));
+const techLabel = (t) => (t.startsWith('area:') ? window.SW_LABELS.area(t.slice(5)) + ' (area)' : window.SW_LABELS.product(t));
+const techGroup = (t) => (t.startsWith('area:') ? window.SW_LABELS.area(t.slice(5)) : window.SW_LABELS.productGroup(t));
 const SORTS = {
   score: (a, b) => (b.score ?? -1) - (a.score ?? -1) || (b.published ?? '').localeCompare(a.published ?? ''),
   published: (a, b) => (b.published ?? '').localeCompare(a.published ?? ''),
@@ -32,12 +34,23 @@ function applyFilters(items) {
     .sort(SORTS[state.sort] || SORTS.score);
 }
 
+function fillTech(values, current) {
+  const counts = new Map();
+  for (const v of values) counts.set(v, (counts.get(v) || 0) + 1);
+  if (current && !counts.has(current)) counts.set(current, 0);
+  const byGroup = new Map();
+  for (const [v, n] of counts) { const g = techGroup(v); byGroup.set(g, [...(byGroup.get(g) || []), [v, n]]); }
+  const groups = [...byGroup].sort((a, b) => b[1].reduce((s, x) => s + x[1], 0) - a[1].reduce((s, x) => s + x[1], 0));
+  $('tech').innerHTML = '<option value="">All</option>' + groups.map(([g, items]) => `<optgroup label="${esc(g)}">${items.sort((a, b) => b[1] - a[1]).map(([v, n]) => `<option value="${esc(v)}">${esc(techLabel(v))} (${n})</option>`).join('')}</optgroup>`).join('');
+  $('tech').value = current;
+}
+
 function fillSelect(id, values, current) {
   const counts = new Map();
   for (const v of values) counts.set(v, (counts.get(v) || 0) + 1);
   const opts = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
   if (current && !counts.has(current)) opts.push([current, 0]);
-  $(id).innerHTML = '<option value="">All</option>' + opts.map(([v, n]) => `<option value="${esc(v)}">${esc(v)} (${n})</option>`).join('');
+  $(id).innerHTML = '<option value="">All</option>' + opts.map(([v, n]) => `<option value="${esc(v)}">${esc(human(v))} (${n})</option>`).join('');
   $(id).value = current;
 }
 
@@ -54,21 +67,41 @@ function explain(t) {
   $('explain').textContent = (text[t] || '') + (t === 'sources' ? '' : ' Score = sum of signal points (exploitation, severity, impact) × the product\'s weight in your profile ÷ 3.');
 }
 
+const L = window.SW_LABELS;
+const human = (s) => { const t = String(s || '').replace(/-/g, ' '); return t.charAt(0).toUpperCase() + t.slice(1); };
+
+// "Affects" row: products the judge identified, grouped by area; pending items fall back to collector areas.
+function affectsHtml(f) {
+  const groups = new Map();
+  const prods = (f.products || []).filter((p) => p !== 'other');
+  if (prods.length) for (const p of prods) { const g = L.productGroup(p); groups.set(g, [...(groups.get(g) || []), L.product(p)]); }
+  else for (const a of f.areas || []) groups.set(L.area(a), []);
+  const parts = [...groups].map(([g, names]) => `<span class="aff"><span class="grp">${esc(g)}</span>${names.map((n) => `<span class="tech">${esc(n)}</span>`).join('')}</span>`);
+  const pk = (f.affected || []).slice(0, 4).map((a) => {
+    const range = a.vulnerable ? ` ${esc(a.vulnerable)}` : '';
+    const fix = a.patched ? ` → fixed in ${esc(a.patched)}` : ' → no fix yet';
+    return `<li><span class="eco">${esc(L.ecosystem(a.ecosystem))}</span> <code>${esc(a.name)}</code>${range}${fix}</li>`;
+  });
+  const more = (f.affected || []).length > 4 ? `<li>and ${(f.affected.length - 4)} more packages</li>` : '';
+  if (!parts.length && !pk.length) return '';
+  return `<div class="affects"><b>Affects</b>${parts.join('')}${pk.length ? `<ul class="pkgs">${pk.join('')}${more}</ul>` : ''}</div>`;
+}
+
 function card(f) {
   const url = https(f.url);
   const chips = [
     f.kev ? '<span class="chip hot">Known exploited</span>' : '',
     f.malware ? '<span class="chip hot">Malicious package</span>' : '',
     f.cvss != null ? `<span class="chip sev">CVSS ${esc(f.cvss)}</span>` : f.severity ? `<span class="chip sev">${esc(f.severity)}</span>` : '',
-    f.eventType ? `<span class="chip">${esc(f.eventType)}</span>` : `<span class="chip">${esc(f.kind)}</span>`,
+    `<span class="chip">${esc(human(f.eventType || f.kind))}</span>`,
     f.score != null ? `<span class="chip">score ${esc(f.score)}</span>` : '',
     f.injectionSuspected ? '<span class="chip hot">Suspected injection</span>' : '',
     `<span>${esc(f.id)}</span>`,
     f.published ? `<span>published ${esc(day(f.published))}</span>` : '',
   ].join('');
-  const reasons = (f.reasons || []).join(' · ');
+  const reasons = (f.reasons || []).filter((r) => !r.startsWith('affects ')).join(' · ');
   return `<article class="f">
-    <div><h2>${esc(f.title)}</h2>${reasons ? `<p>${esc(reasons)}</p>` : ''}${f.summary ? `<p style="color:var(--mute);font-size:14px">Source says: ${esc(f.summary)}</p>` : ''}<div class="meta">${chips}</div></div>
+    <div><h2>${esc(f.title)}</h2>${affectsHtml(f)}${reasons ? `<p>${esc(reasons)}</p>` : ''}${f.summary ? `<p style="color:var(--mute);font-size:14px">Source says: ${esc(f.summary)}</p>` : ''}<div class="meta">${chips}</div></div>
     <div class="act">${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Source</a>` : ''}</div>
   </article>`;
 }
@@ -94,7 +127,7 @@ function render() {
   $('tools').hidden = tab === 'sources';
   if (tab === 'sources') { $('list').innerHTML = sourcesHtml(inbox.sources || []); return; }
   const all = lists[tab];
-  fillSelect('tech', all.flatMap(techOf), state.tech);
+  fillTech(all.flatMap(techOf), state.tech);
   fillSelect('etype', all.map((f) => f.eventType || f.kind).filter(Boolean), state.etype);
   $('sort').value = state.sort; $('q').value = state.q; $('kevOnly').checked = state.kevOnly;
   const shown = applyFilters(all);

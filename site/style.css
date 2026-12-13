@@ -50,3 +50,14 @@ nav small{font-weight:600;margin-left:4px}
 .how table{border-collapse:collapse;width:100%;margin:8px 0}
 .how th,.how td{text-align:left;vertical-align:top;padding:6px 8px;border-top:1px solid var(--line)}
 .how ul{padding-left:20px}
+
+.affects{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;margin:6px 0 4px;font-size:14px}
+.affects>b{font-weight:700}
+.aff{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:4px}
+.aff .grp{color:var(--mute);font-weight:600}
+.aff .grp::after{content:":"}
+.aff .grp:last-child::after{content:""}
+.tech{background:light-dark(#eef1f4,#222a31);border-radius:3px;padding:1px 7px;font-weight:600}
+.pkgs{flex-basis:100%;margin:2px 0 0;padding-left:18px;color:var(--ink)}
+.pkgs .eco{color:var(--mute);font-size:13px}
+.pkgs code{font-size:13px}
