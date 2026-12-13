@@ -125,7 +125,7 @@
     },
     {
       "name": "gcp-security-bulletins",
-      "url": "https://cloud.google.com/feeds/gcp-security-bulletins.xml",
+      "url": "https://docs.cloud.google.com/feeds/google-cloud-security-bulletins.xml",
       "kind": "official vendor security bulletins",
       "area": "other-clouds",
       "enabled": true
