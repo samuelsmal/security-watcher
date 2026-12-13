@@ -47,6 +47,16 @@ Product weight (0–3) is how central the product is to `profile.md`. The thresh
 
 Findings whose relevance is unclear are capped at Watch. The page shows the same explanation.
 
+## Triage in the browser
+
+The page remembers, per browser (`localStorage`, nothing leaves the device), which findings you have
+seen and dismissed. On the first visit everything listed counts as seen. After that, findings that
+enter Alerts or Watch get a NEW marker until you dismiss them or click "Mark all as seen". Dismissed
+findings fade and sink to the bottom ("Hide dismissed" removes them, "Undo" restores them). State is
+kept per finding version (id + last change), so a dismissed finding that escalates (newly known
+exploited, malicious release, higher severity, new area) comes back marked "Escalated since
+dismissed". Entries for findings that left the inbox are pruned automatically.
+
 ## Sources
 
 - **GitHub Advisory Database** (REST, `GITHUB_TOKEN`): reviewed and malware advisories for the
