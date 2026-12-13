@@ -44,6 +44,9 @@ export function toFinding(adv, watchlist) {
     sources: [name],
     areas,
     packages: pkgs.map((p) => `${p.ecosystem}:${p.name}`),
+    affected: (adv.vulnerabilities ?? [])
+      .filter((v) => v.package && areasForPackage(watchlist, v.package.ecosystem, v.package.name).length)
+      .map((v) => ({ ecosystem: v.package.ecosystem, name: v.package.name, vulnerable: v.vulnerable_version_range, patched: typeof v.first_patched_version === 'string' ? v.first_patched_version : v.first_patched_version?.identifier })),
     cvss: cvss || null,
     severity: ['critical', 'high', 'medium', 'low'].includes(adv.severity) ? adv.severity : null,
     malware: isMalware,

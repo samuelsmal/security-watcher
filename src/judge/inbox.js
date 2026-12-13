@@ -33,6 +33,7 @@ export function buildInbox({ store, judgments, policy, status, now, sources }) {
       url: f.url,
       areas: f.areas,
       packages: f.packages,
+      affected: f.affected ?? [],
       cvss: f.cvss,
       severity: f.severity,
       kev: f.kev,
