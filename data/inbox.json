@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T08:40:57.853Z",
+  "generatedAt": "2026-12-13T18:59:38.511Z",
   "collector": {
-    "lastRun": "2026-12-13T08:39:47.628Z",
+    "lastRun": "2026-12-13T18:58:27.211Z",
     "failingSources": []
   },
   "policy": {
@@ -75,7 +75,7 @@
       "enabled": true,
       "ok": true,
       "items": 15,
-      "kept": 2,
+      "kept": 1,
       "error": null
     },
     {
