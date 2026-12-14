@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T05:55:17.278Z",
+  "generatedAt": "2026-12-14T20:42:16.649Z",
   "collector": {
-    "lastRun": "2026-12-14T05:54:17.078Z",
+    "lastRun": "2026-12-14T20:41:17.572Z",
     "failingSources": []
   },
   "policy": {
@@ -53,7 +53,7 @@
       "enabled": true,
       "ok": true,
       "items": null,
-      "kept": 124,
+      "kept": 383,
       "error": null
     },
     {
@@ -75,7 +75,7 @@
       "enabled": true,
       "ok": true,
       "items": 15,
-      "kept": 1,
+      "kept": 3,
       "error": null
     },
     {
@@ -97,7 +97,7 @@
       "enabled": true,
       "ok": true,
       "items": 10,
-      "kept": 1,
+      "kept": 0,
       "error": null
     },
     {
@@ -119,7 +119,7 @@
       "enabled": true,
       "ok": true,
       "items": 100,
-      "kept": 9,
+      "kept": 6,
       "error": null
     },
     {
@@ -130,7 +130,7 @@
       "enabled": true,
       "ok": true,
       "items": 10,
-      "kept": 4,
+      "kept": 3,
       "error": null
     },
     {
@@ -140,8 +140,8 @@
       "url": "https://www.wiz.io/feed/rss.xml",
       "enabled": true,
       "ok": true,
-      "items": 749,
-      "kept": 3,
+      "items": 750,
+      "kept": 2,
       "error": null
     },
     {
@@ -152,7 +152,7 @@
       "enabled": true,
       "ok": true,
       "items": 10,
-      "kept": 1,
+      "kept": 0,
       "error": null
     },
     {
@@ -174,7 +174,7 @@
       "enabled": true,
       "ok": true,
       "items": 25,
-      "kept": 1,
+      "kept": 0,
       "error": null
     },
     {
@@ -229,7 +229,7 @@
       "enabled": true,
       "ok": true,
       "items": 10,
-      "kept": 2,
+      "kept": 3,
       "error": null
     },
     {
@@ -272,8 +272,8 @@
       "url": "https://aws.amazon.com/security/security-bulletins/rss/feed/",
       "enabled": true,
       "ok": true,
-      "items": 30,
-      "kept": 5,
+      "items": 31,
+      "kept": 6,
       "error": null
     },
     {
@@ -290,8 +290,8 @@
   ],
   "counts": {
     "alert": 23,
-    "watch": 108,
-    "ignore": 301,
+    "watch": 118,
+    "ignore": 325,
     "pending": 0
   },
   "alert": [
@@ -1095,6 +1095,103 @@
       "judgedAt": "2026-12-12T12:33:33.336Z"
     },
     {
+      "id": "CVE-2026-151513",
+      "kind": "vulnerability",
+      "title": "CVE-2026-151513: Axios 0.25.0 before 0.35.0 and 1.0.0 before 1.21.0 forwards caller-supplied Authorization and Cookie headers when its Node.js HTTP adapter follows a redirect to a strict subdomain, b…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151513",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.2,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T15:18:09.427Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "watch",
+      "score": 8,
+      "reasons": [
+        "affects npm, nodejs",
+        "CVSS 8.2",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "summary": "Axios 0.25.0 to <0.35.0 and 1.0.0 to <1.21.0 forwards Authorization and Cookie headers on Node.js redirects to strict subdomains via follow-redirects, exposing bearer tokens and cookies to a subdomain",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:25.100Z"
+    },
+    {
+      "id": "CVE-2026-135912",
+      "kind": "vulnerability",
+      "title": "CVE-2026-135912: Apache CXF’s JMS transport refuses inbound ObjectMessages unless allowObjectMessages is enabled, but it always read inbound StreamMessages with StreamMessage.readObject(). With JMS p…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135912",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 9.8,
+      "severity": "critical",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T12:17:43.910Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "watch",
+      "score": 8,
+      "reasons": [
+        "affects java-jvm",
+        "CVSS 9.8",
+        "remote code execution"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "java-jvm",
+        "other"
+      ],
+      "summary": "Apache CXF JMS transport calls StreamMessage.readObject() regardless of allowObjectMessages; with RabbitMQ JMS defaults, message publishers can trigger Java deserialization, possibly RCE.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:20.867Z"
+    },
+    {
+      "id": "CVE-2026-115487",
+      "kind": "vulnerability",
+      "title": "CVE-2026-115487: Missing authentication for critical function in Google MCP Toolbox (genai-toolbox) versions 0.26.0 through 1.14.0 allows unauthenticated remote attackers to execute privileged tools…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115487",
+      "areas": [
+        "other-clouds",
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 9.5,
+      "severity": "critical",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T18:19:39.930Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "watch",
+      "score": 8,
+      "reasons": [
+        "affects mcp, gcp",
+        "CVSS 9.5",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mcp",
+        "gcp"
+      ],
+      "summary": "Missing authentication in Google MCP Toolbox (genai-toolbox) 0.26.0 through 1.14.0 lets unauthenticated remote attackers run privileged tools and modify Google Cloud resources when UseClientOAuth is d",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:18.836Z"
+    },
+    {
       "id": "CVE-2026-87049",
       "kind": "vulnerability",
       "title": "CVE-2026-87049: A flaw was found in operator-foundry. Untrusted external actors can exploit over-permissive GitHub access tokens and Google Cloud Platform (GCP) Workload Identity Federation credentia…",
@@ -1478,6 +1575,165 @@
       "summary": "CVE-2026-125570 (CVSS 9.8, critical): stack-based buffer overflow in OpenSSH for Windows allowing an unauthorized remote attacker to execute code over the network. No exploitation or fix details given",
       "injectionSuspected": false,
       "judgedAt": "2026-12-12T12:33:41.954Z"
+    },
+    {
+      "id": "CVE-2026-150225",
+      "kind": "vulnerability",
+      "title": "CVE-2026-150225: image-size prior to 2.1.0 contains a denial of service vulnerability in the JPG parser, where JPG.calculate() advances through the input by calling slice() on the remaining buffer fo…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150225",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.2,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T19:18:10.683Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "watch",
+      "score": 7,
+      "reasons": [
+        "affects npm, nodejs",
+        "CVSS 8.2",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "summary": "image-size before 2.1.0 has a quadratic-time DoS in its JPG parser (repeated slice() calls on Uint8Array input). A small crafted JPG can block the Node.js event loop. Fixed in 2.1.0.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:23.999Z"
+    },
+    {
+      "id": "CVE-2026-151517",
+      "kind": "vulnerability",
+      "title": "CVE-2026-151517: Axios from 1.0.0 before 1.21.0 contains an event-loop starvation vulnerability in the Node.js HTTP adapter that allows malicious servers to cause denial of service when maxRate is be…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151517",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T15:18:10.277Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "watch",
+      "score": 7,
+      "reasons": [
+        "affects npm, nodejs",
+        "CVSS 8.7",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "summary": "Axios 1.0.0 to before 1.21.0 has an event-loop starvation flaw in its Node.js HTTP adapter. A malicious server can cause denial of service via repeated process.nextTick rescheduling when maxRate is lo",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:23.685Z"
+    },
+    {
+      "id": "CVE-2026-151499",
+      "kind": "vulnerability",
+      "title": "CVE-2026-151499: Parse Server before 9.12.0-alpha.7 contains a denial of service vulnerability that allows unauthenticated attackers to block the Node.js event loop by sending object writes with many…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151499",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T15:18:06.723Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "watch",
+      "score": 7,
+      "reasons": [
+        "affects nodejs",
+        "CVSS 8.7",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "nodejs"
+      ],
+      "summary": "Parse Server before 9.12.0-alpha.7 lets unauthenticated attackers block the Node.js event loop with object writes containing many dot-notation keys, stalling the server for seconds to minutes. CVSS 8.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:21.639Z"
+    },
+    {
+      "id": "CVE-2026-151508",
+      "kind": "vulnerability",
+      "title": "CVE-2026-151508: vLLM 0.17.1 before 0.34.0 contains a denial of service vulnerability in Model Runner V1 (MRV1) because the scheduler pads grammar-rejected speculative draft-token slots with -1 inste…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151508",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T15:18:08.360Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "watch",
+      "score": 7,
+      "reasons": [
+        "affects vllm, pytorch",
+        "CVSS 8.7",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "vllm",
+        "pytorch"
+      ],
+      "summary": "vLLM 0.17.1 before 0.34.0: in Model Runner V1 the scheduler pads grammar-rejected speculative draft slots with -1, letting remote structured-output requests crash the GPU engine worker (DoS). CVSS 8.7",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:20.424Z"
+    },
+    {
+      "id": "CVE-2026-150226",
+      "kind": "vulnerability",
+      "title": "CVE-2026-150226: image-size prior to 2.1.0 contains a denial of service vulnerability in the PNM parser, where the header handlers decode the entire input as a string, split it into lines, and consum…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150226",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T19:18:10.890Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "watch",
+      "score": 7,
+      "reasons": [
+        "affects npm, nodejs",
+        "CVSS 8.7",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "summary": "image-size before 2.1.0 (npm, Node.js) has a quadratic-time DoS in its PNM parser. A crafted file with many short comment lines blocks the event loop. Fixed in 2.1.0.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:19.562Z"
     },
     {
       "id": "CVE-2026-126835",
@@ -3586,6 +3842,68 @@
       "judgedAt": "2026-12-12T12:33:54.579Z"
     },
     {
+      "id": "CVE-2026-151788",
+      "kind": "vulnerability",
+      "title": "CVE-2026-151788: In JetBrains Hub before 2026.3.2121 cross-organization account takeover was possible in multi-tenant Microsoft Entra ID configurations.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151788",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.1,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T19:18:36.637Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "watch",
+      "score": 4,
+      "reasons": [
+        "affects entra-id",
+        "CVSS 8.1"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "entra-id",
+        "other"
+      ],
+      "summary": "CVE-2026-151788: JetBrains Hub before 2026.3.2121 allowed cross-organization account takeover in multi-tenant Microsoft Entra ID configurations. CVSS 8.1 (high). Fixed in 2026.3.2121.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:25.739Z"
+    },
+    {
+      "id": "CVE-2026-151516",
+      "kind": "vulnerability",
+      "title": "CVE-2026-151516: Axios 0.27.0 before 0.35.0 and 1.0.0 before 1.21.0 contains an uncontrolled resource consumption vulnerability in the default toFormData visitor and utils.toArray, which trust an unb…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151516",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T15:18:10.073Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "watch",
+      "score": 4,
+      "reasons": [
+        "affects npm, nodejs",
+        "CVSS 8.7"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "summary": "Axios 0.27.0 before 0.35.0 and 1.0.0 before 1.21.0 has uncontrolled resource consumption in toFormData and utils.toArray. A small object with a huge length value can exhaust heap memory, crashing Node",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:22.396Z"
+    },
+    {
       "id": "CVE-2026-151147",
       "kind": "vulnerability",
       "title": "CVE-2026-151147: Pangolin 1.25.0-rc.0 before 1.28.0 contains an inefficient regular expression complexity vulnerability in matchesPath() that compiles redirect regex matchPath values without backtrac…",
@@ -4509,6 +4827,709 @@
     }
   ],
   "ignore": [
+    {
+      "id": "news:fd896d4868bce4f1",
+      "kind": "incident",
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T18:45:07.000Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "no watched product identified"
+      ],
+      "eventType": "supply-chain-compromise",
+      "products": [
+        "other"
+      ],
+      "summary": "Microsoft blog reports a supply-chain attack via a trusted diagnostic software updater delivering the 'Stealer' credential stealer, with signs of AI-agent-driven operation. Affects hundreds.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:39.003Z"
+    },
+    {
+      "id": "news:dbe773d557a2297d",
+      "kind": "incident",
+      "title": "CVE-2026-150272 - Missing authentication for the Chef local mode server in the AWS-ApplyChefRecipes document in AWS Systems Manager",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/",
+      "areas": [
+        "other-clouds"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T17:54:16.000Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "affects aws"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "aws",
+        "other"
+      ],
+      "summary": "CVE-2026-150272: AWS Systems Manager AWS-ApplyChefRecipes runs Chef local mode server without authentication during document runs (Chef Client 11/12). A local user on Linux or Windows managed instance",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:37.357Z"
+    },
+    {
+      "id": "news:07e61eedff2749e5",
+      "kind": "incident",
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "areas": [
+        "azure-databricks"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T14:04:56.000Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Attackers sent over 10 million phishing emails impersonating 100+ brands that passed Microsoft 365 email authentication checks via a flaw dubbed SoftSeal. Fix status not stated.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:37.314Z"
+    },
+    {
+      "id": "CVE-2026-146495",
+      "kind": "vulnerability",
+      "title": "CVE-2026-146495: Apache CXF's wsdl2java tool (and the cxf-codegen-plugin Maven plugin) did not escape several values taken from the input WSDL before writing them into Java string literals and annota…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146495",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T13:17:51.747Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 2,
+      "reasons": [
+        "affects maven",
+        "remote code execution"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "maven",
+        "other"
+      ],
+      "summary": "Apache CXF wsdl2java and the cxf-codegen-plugin Maven plugin do not escape WSDL-supplied values in generated Java code, letting a malicious WSDL inject arbitrary Java that runs with build privileges.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:36.684Z"
+    },
+    {
+      "id": "news:94869a535a8bed08",
+      "kind": "incident",
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T10:40:07.000Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vendor-breach",
+      "products": [],
+      "summary": "Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. No listed product or technology is named.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:36.666Z"
+    },
+    {
+      "id": "CVE-2026-144929",
+      "kind": "vulnerability",
+      "title": "CVE-2026-144929: Missing Authorization in the web analytics configuration services in Apache OFBiz 24.09 before 24.09.08 on all platforms allows a remote authenticated back-office user with only view…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144929",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T13:17:49.803Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Apache OFBiz 24.09 before 24.09.08 has missing authorization in web analytics configuration services. An authenticated view-only back-office user can store JavaScript that runs for all back-office use",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:35.363Z"
+    },
+    {
+      "id": "CVE-2026-105940",
+      "kind": "vulnerability",
+      "title": "CVE-2026-105940: Deserialization of untrusted data vulnerability in Apache StreamPipes. With OAuth login enabled, unauthenticated attackers can trigger Java deserialization of a crafted cookie, leadi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105940",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T13:17:45.460Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Apache StreamPipes 0.97.0 before 0.99.0: with OAuth login enabled, unauthenticated attackers can trigger Java deserialization via a crafted cookie, causing DoS and SSRF. Upgrade to 0.99.0.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:34.854Z"
+    },
+    {
+      "id": "CVE-2026-146455",
+      "kind": "vulnerability",
+      "title": "CVE-2026-146455: In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, several values are written into generated JavaScript between single quotes…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146455",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 2.1,
+      "severity": "low",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T18:19:54.307Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Eclipse Mojarra (JSF) 2.3.3.102–4.0.31, 4.1.0–4.1.22, 5.0.0-M1–M14: unescaped values in generated JavaScript allow script injection (XSS) via h:commandLink, h:button, f:websocket. CVSS 2.1.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:34.133Z"
+    },
+    {
+      "id": "CVE-2026-150775",
+      "kind": "vulnerability",
+      "title": "CVE-2026-150775: A vulnerability has been found in rancher-sandbox rancher-desktop up to 1.24.0. Affected by this vulnerability is the function sudoersFile of the file pkg/rancher-desktop/backend/lim…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150775",
+      "areas": [
+        "linux-edge"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 0.9,
+      "severity": "low",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T01:17:43.263Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "no watched product identified"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Local privilege escalation in rancher-desktop up to 1.24.0 via the sudoersFile function in the Lima backend (pkg/rancher-desktop/backend/lima.ts). Exploit is public. Fixed in 1.25.0.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:33.573Z"
+    },
+    {
+      "id": "CVE-2026-118950",
+      "kind": "vulnerability",
+      "title": "CVE-2026-118950: The JSONP support in Apache CXF's JAX-RS providers (JsonpInInterceptor, JsonpPreStreamInterceptor and JsonpJaxrsWriterInterceptor) does not validate the callback name taken from the…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118950",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T13:17:46.010Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "no watched product identified"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Apache CXF JAX-RS JSONP interceptors (JsonpInInterceptor, JsonpPreStreamInterceptor, JsonpJaxrsWriterInterceptor) do not validate the _jsonp callback name, enabling script injection (reflected XSS-sty",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:33.346Z"
+    },
+    {
+      "id": "CVE-2026-151150",
+      "kind": "vulnerability",
+      "title": "CVE-2026-151150: Twenty 1.19.0 through 2.71.2 contains a cross-site scripting vulnerability in validateRedirectUri() that allows unauthenticated attackers to run JavaScript by bypassing HTTPS checks…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151150",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 5.1,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T02:17:44.913Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "CVE-2026-151150: Twenty 1.19.0 through 2.71.2 has XSS in validateRedirectUri(). Unauthenticated attackers can register an OAuth client with a javascript://localhost redirect URI and run script in a vi",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:32.361Z"
+    },
+    {
+      "id": "CVE-2026-141129",
+      "kind": "vulnerability",
+      "title": "CVE-2026-141129: In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, the text of a `script` or `style` element of a page explicitly served as `a…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141129",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 2.1,
+      "severity": "low",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T18:19:49.767Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "no watched product identified"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Eclipse Mojarra (JSF implementation) versions 2.3.3.102-4.0.31, 4.1.0-4.1.22, 5.0.0-M1-M14: script/style text in XHTML pages not neutralizing CDATA end sequence ]]> enables script injection. CVSS 2.1.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:31.196Z"
+    },
+    {
+      "id": "CVE-2026-151419",
+      "kind": "vulnerability",
+      "title": "CVE-2026-151419: WWBN AVideo before 29.14.0 contains a reflected cross-site scripting vulnerability in view/include/navbar.php that allows unauthenticated attackers to inject markup via PATH_INFO. At…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151419",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 5.3,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T13:17:54.280Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "WWBN AVideo before 29.14.0 has a reflected XSS in view/include/navbar.php. Unauthenticated attackers can use crafted PATH_INFO links with the noNavbar parameter to run JavaScript in victims' sessions.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:31.073Z"
+    },
+    {
+      "id": "CVE-2026-150219",
+      "kind": "vulnerability",
+      "title": "CVE-2026-150219: Nagios XI before 2026R2.1 contains a reflected cross-site scripting vulnerability in the legacy RSS dashlet where rss_dashlet.inc.php writes the title element of each fetched RSS fee…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150219",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 5.1,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T14:17:13.020Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Nagios XI before 2026R2.1 has a reflected XSS in the legacy RSS dashlet. An unauthenticated attacker can host a feed with a malicious item title and lure users to a crafted link. Fixed in 2026R2.1.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:31.011Z"
+    },
+    {
+      "id": "CVE-2026-145352",
+      "kind": "vulnerability",
+      "title": "CVE-2026-145352: A symbolic link following vulnerability was found in the post-installation scriptlet of the Red Hat Grafana package. The scriptlet runs with root privileges on every installation, up…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145352",
+      "areas": [
+        "observability"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 6.1,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T18:19:52.667Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "affects grafana"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "grafana"
+      ],
+      "summary": "Symlink-following flaw in the Red Hat Grafana package post-install scriptlet, which runs as root. A local attacker controlling the grafana service account can redirect ownership and permission changes",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:30.128Z"
+    },
+    {
+      "id": "CVE-2026-151245",
+      "kind": "vulnerability",
+      "title": "CVE-2026-151245: A vulnerability was identified in vllm-project vLLM up to 0.35.0. This affects the function fused_moe_int8_impl of the file csrc/cpu/cpu_fused_moe_int8.cpp of the component CPU int8…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151245",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 5.5,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T20:18:46.547Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 1.7,
+      "reasons": [
+        "affects vllm",
+        "public proof of concept",
+        "no fix available yet"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "vllm"
+      ],
+      "summary": "CVE-2026-151245: integer overflow in fused_moe_int8_impl (CPU int8 MoE kernel) in vLLM up to 0.35.0. Remote exploitation possible, public exploit exists. Fix PR pending acceptance.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:29.549Z"
+    },
+    {
+      "id": "CVE-2026-144932",
+      "kind": "vulnerability",
+      "title": "CVE-2026-144932: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') in the order search screen of the Order Manager in Apache OFBiz 24.09 before 24.09.08 on all plat…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144932",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 6.1,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T13:17:49.933Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Reflected XSS in the order search screen of Apache OFBiz 24.09 before 24.09.08 via the hideFields parameter. A remote attacker can run JavaScript in a back-office user's browser. Fixed in 24.09.08.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:28.896Z"
+    },
+    {
+      "id": "CVE-2026-151519",
+      "kind": "vulnerability",
+      "title": "CVE-2026-151519: Axios from 1.16.1 before 1.21.0 contains a proxy-policy bypass in the Node.js HTTP adapter that reuses a stale CONNECT-tunneling agent in options.agents.https after HTTPS redirects.…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151519",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 6.9,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T15:18:10.667Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 3,
+      "reasons": [
+        "affects nodejs",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "nodejs"
+      ],
+      "summary": "Axios 1.16.1 to before 1.21.0 has a proxy-policy bypass in its Node.js HTTP adapter. After HTTPS redirects, it reuses a stale CONNECT agent, so a proxy can see hostnames of NO_PROXY-excluded hosts. CV",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:28.650Z"
+    },
+    {
+      "id": "CVE-2026-151512",
+      "kind": "vulnerability",
+      "title": "CVE-2026-151512: Axios 0.30.2 before 0.35.0 and 1.12.0 before 1.21.0 contains a resource allocation vulnerability in the Node.js HTTP adapter because the data: URL size estimator matches ;base64 case…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151512",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 6.9,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T15:18:09.220Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "affects nodejs"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "nodejs",
+        "other"
+      ],
+      "summary": "Axios (0.30.2 before 0.35.0; 1.12.0 before 1.21.0) Node.js HTTP adapter: case-insensitive ;base64 matching in data: URL size check lets crafted URLs bypass maxContentLength, causing oversized allocati",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:28.625Z"
+    },
+    {
+      "id": "CVE-2026-151510",
+      "kind": "vulnerability",
+      "title": "CVE-2026-151510: Axios 0.20.0 before 0.35.0 and 1.0.0 before 1.21.0 undercount request body size on the default redirect-capable Node.js HTTP/1 transport, because follow-redirects enforces maxBodyLen…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151510",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 6.9,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T15:18:08.797Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "affects npm, nodejs"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "summary": "Axios 0.20.0 to <0.35.0 and 1.0.0 to <1.21.0 undercount request body size on the default Node.js HTTP/1 redirect transport (UTF-16 vs UTF-8 length), letting multibyte payloads exceed limits by about 3",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:28.156Z"
+    },
+    {
+      "id": "CVE-2026-103318",
+      "kind": "vulnerability",
+      "title": "CVE-2026-103318: Stored cross-site scripting in NagVis hover menus, labels and context menus in Checkmk versions 2.5.0 before 2.5.0p21, 2.4.0 before 2.4.0p42 and 2.3.0 (EOL) allows a user who can inf…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103318",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 7.3,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T12:17:42.813Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Stored XSS in Checkmk's NagVis hover menus, labels and context menus. A user who can influence service check output can run JavaScript in viewers' browsers. Fixed in 2.5.0p21, 2.4.0p42.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:26.510Z"
+    },
+    {
+      "id": "CVE-2026-151506",
+      "kind": "vulnerability",
+      "title": "CVE-2026-151506: vLLM from 0.26.0 before 0.34.0 contains a regular expression denial of service vulnerability in the sanitize_message() path-redaction regex used by the validation-error handler. Remo…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151506",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 6.9,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T15:18:08.150Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 1,
+      "reasons": [
+        "affects vllm",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "vllm"
+      ],
+      "summary": "vLLM 0.26.0 before 0.34.0 has a ReDoS in the sanitize_message() path-redaction regex used by the validation-error handler; crafted invalid input stalls the API worker. CVSS 6.9.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:25.273Z"
+    },
+    {
+      "id": "CVE-2026-151424",
+      "kind": "vulnerability",
+      "title": "CVE-2026-151424: ProcessWire before 3.0.260 contains a stored cross-site scripting vulnerability in ProcessPageAdd::executeNavJSON() that builds Add New bookmark labels from unencoded page titles. Au…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151424",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.3,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T13:17:55.280Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "ProcessWire before 3.0.260 has stored XSS in ProcessPageAdd::executeNavJSON(). Authenticated users who can edit a bookmarked page title can run JavaScript in an admin's session via the Add New menu.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:23.338Z"
+    },
+    {
+      "id": "CVE-2026-107173",
+      "kind": "vulnerability",
+      "title": "CVE-2026-107173: Cross-site scripting in the mobile GUI in Checkmk versions 2.5.0 before 2.5.0p21, 2.4.0 before 2.4.0p42 and 2.3.0 (EOL) allows an attacker to execute arbitrary JavaScript in the brow…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107173",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T12:17:42.970Z",
+      "changedAt": "2026-12-14T20:41:17.572Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Reflected/DOM XSS in the Checkmk mobile GUI (2.5.0 before p21, 2.4.0 before p42, 2.3.0 EOL). A crafted link runs JavaScript in a logged-in user's session. Fixed in patched releases.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T20:42:19.454Z"
+    },
     {
       "id": "CVE-2026-150689",
       "kind": "vulnerability",
@@ -13473,8 +14494,8 @@
   ],
   "pending": [],
   "judge": {
-    "queued": 1,
-    "judged": 1,
+    "queued": 34,
+    "judged": 34,
     "failed": 0,
     "model": "claude-haiku-5-5"
   }

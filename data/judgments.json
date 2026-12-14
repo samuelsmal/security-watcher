@@ -322,6 +322,26 @@
       "summary": "JupyterLab 4.5.0 through 4.6.3 (and Notebook 7.5+) XSS: pasted clipboard cells can mark output as trusted, so unsanitized payloads execute. Not exploited in the excerpt; CVSS 8.1."
     }
   },
+  "CVE-2026-103318": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:26.510Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Stored XSS in Checkmk's NagVis hover menus, labels and context menus. A user who can influence service check output can run JavaScript in viewers' browsers. Fixed in 2.5.0p21, 2.4.0p42."
+    }
+  },
   "CVE-2026-103689": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:45:35.569Z",
@@ -440,6 +460,46 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "CVE-2026-105685 affects Penpot, a design platform, before 2.18.0. A crafted Tokens Studio or DTCG file can run attacker JavaScript in the Penpot origin when a victim imports it. Not a listed product."
+    }
+  },
+  "CVE-2026-105940": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:34.854Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Apache StreamPipes 0.97.0 before 0.99.0: with OAuth login enabled, unauthenticated attackers can trigger Java deserialization via a crafted cookie, causing DoS and SSRF. Upgrade to 0.99.0."
+    }
+  },
+  "CVE-2026-107173": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:19.454Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Reflected/DOM XSS in the Checkmk mobile GUI (2.5.0 before p21, 2.4.0 before p42, 2.3.0 EOL). A crafted link runs JavaScript in a logged-in user's session. Fixed in patched releases."
     }
   },
   "CVE-2026-107339": {
@@ -643,6 +703,27 @@
       "summary": "Saulx Utils before 6.7.3: deepMerge and deepMergeArrays pass unfiltered JSON.parse objects with own __proto__ keys, enabling prototype pollution of Object.prototype in consuming Node.js apps. CVSS 7.3"
     }
   },
+  "CVE-2026-115487": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:18.836Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mcp",
+        "gcp"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Missing authentication in Google MCP Toolbox (genai-toolbox) 0.26.0 through 1.14.0 lets unauthenticated remote attackers run privileged tools and modify Google Cloud resources when UseClientOAuth is d"
+    }
+  },
   "CVE-2026-115583": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:45:21.379Z",
@@ -723,6 +804,26 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "Stored XSS in the Flying Scripts WordPress plugin before 1.2.7: an unescaped setting is printed in inline scripts. Admins can inject JavaScript only on multisite or where unfiltered_html is disabled. "
+    }
+  },
+  "CVE-2026-118950": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:33.346Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Apache CXF JAX-RS JSONP interceptors (JsonpInInterceptor, JsonpPreStreamInterceptor, JsonpJaxrsWriterInterceptor) do not validate the _jsonp callback name, enabling script injection (reflected XSS-sty"
     }
   },
   "CVE-2026-119179": {
@@ -2003,6 +2104,27 @@
       "summary": "SAP NetWeaver ABAP CCMS Monitoring lacks sufficient authorization checks in certain functions. A low-privileged user can send crafted requests to invoke restricted functionality (CVSS 7.4, high)."
     }
   },
+  "CVE-2026-135912": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:20.867Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "java-jvm",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Apache CXF JMS transport calls StreamMessage.readObject() regardless of allowObjectMessages; with RabbitMQ JMS defaults, message publishers can trigger Java deserialization, possibly RCE."
+    }
+  },
   "CVE-2026-136492": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:35:21.143Z",
@@ -2550,6 +2672,26 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "Apache Airflow Hugging Face provider: StreamDatasetOperator can be abused via a media column referencing local files or URLs, so anyone who can commit to the source dataset can leak worker secrets. Up"
+    }
+  },
+  "CVE-2026-141129": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:31.196Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Eclipse Mojarra (JSF implementation) versions 2.3.3.102-4.0.31, 4.1.0-4.1.22, 5.0.0-M1-M14: script/style text in XHTML pages not neutralizing CDATA end sequence ]]> enables script injection. CVSS 2.1."
     }
   },
   "CVE-2026-141181": {
@@ -3778,6 +3920,46 @@
       "summary": "CVE-2026-144755 in SAP NetWeaver (Internet Graphics Service) can expose residual data from a previous client's request to an unauthenticated user via ordinary HTTP requests. CVSS 5.3, low confidential"
     }
   },
+  "CVE-2026-144929": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:35.363Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Apache OFBiz 24.09 before 24.09.08 has missing authorization in web analytics configuration services. An authenticated view-only back-office user can store JavaScript that runs for all back-office use"
+    }
+  },
+  "CVE-2026-144932": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:28.896Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Reflected XSS in the order search screen of Apache OFBiz 24.09 before 24.09.08 via the hideFields parameter. A remote attacker can run JavaScript in a back-office user's browser. Fixed in 24.09.08."
+    }
+  },
   "CVE-2026-144986": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:45:38.768Z",
@@ -3877,6 +4059,26 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "pldebugger before 1.11 has missing authorization (CWE-862). Any authenticated PostgreSQL role can attach to another role's PL/pgSQL or SPL debug session and run arbitrary SQL in that backend. Fixed in"
+    }
+  },
+  "CVE-2026-145352": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:30.128Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "grafana"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "local",
+      "authRequired": "low",
+      "impact": "privilege-escalation",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Symlink-following flaw in the Red Hat Grafana package post-install scriptlet, which runs as root. A local attacker controlling the grafana service account can redirect ownership and permission changes"
     }
   },
   "CVE-2026-145369": {
@@ -4186,6 +4388,47 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "Linux kernel rust_binder: when building a reply fails in Thread::reply_inner(), BR_FAILED_REPLY is delivered before BR_TRANSACTION_COMPLETE, so an outer BR_REPLY can arrive out of order. Fixed upstrea"
+    }
+  },
+  "CVE-2026-146455": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:34.133Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Eclipse Mojarra (JSF) 2.3.3.102–4.0.31, 4.1.0–4.1.22, 5.0.0-M1–M14: unescaped values in generated JavaScript allow script injection (XSS) via h:commandLink, h:button, f:websocket. CVSS 2.1."
+    }
+  },
+  "CVE-2026-146495": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:36.684Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "maven",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Apache CXF wsdl2java and the cxf-codegen-plugin Maven plugin do not escape WSDL-supplied values in generated Java code, letting a malicious WSDL inject arbitrary Java that runs with build privileges."
     }
   },
   "CVE-2026-146568": {
@@ -6125,6 +6368,68 @@
       "summary": "DokuWiki before 2026-07-14d has a reflected XSS in the 'at' parameter of doku.php, exploitable by unauthenticated attackers via crafted links. CVSS 5.3. Not a listed watchlist product."
     }
   },
+  "CVE-2026-150219": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:31.011Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Nagios XI before 2026R2.1 has a reflected XSS in the legacy RSS dashlet. An unauthenticated attacker can host a feed with a malicious item title and lure users to a crafted link. Fixed in 2026R2.1."
+    }
+  },
+  "CVE-2026-150225": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:23.999Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "image-size before 2.1.0 has a quadratic-time DoS in its JPG parser (repeated slice() calls on Uint8Array input). A small crafted JPG can block the Node.js event loop. Fixed in 2.1.0."
+    }
+  },
+  "CVE-2026-150226": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:19.562Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "image-size before 2.1.0 (npm, Node.js) has a quadratic-time DoS in its PNM parser. A crafted file with many short comment lines blocks the event loop. Fixed in 2.1.0."
+    }
+  },
   "CVE-2026-150257": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:35:13.063Z",
@@ -6516,6 +6821,26 @@
       "summary": "DOM-based XSS in yet-another-react-lightbox 3.4.0 to before 3.33.2: the Download plugin's saveAs() sets unvalidated slide URLs as anchor hrefs, enabling javascript: execution in Firefox on click. Fixe"
     }
   },
+  "CVE-2026-150775": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:33.573Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "public-poc",
+      "attackVector": "local",
+      "authRequired": "low",
+      "impact": "privilege-escalation",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Local privilege escalation in rancher-desktop up to 1.24.0 via the sudoersFile function in the Lima backend (pkg/rancher-desktop/backend/lima.ts). Exploit is public. Fixed in 1.25.0."
+    }
+  },
   "CVE-2026-151147": {
     "for": "2026-12-14T05:54:17.078Z",
     "at": "2026-12-14T05:55:21.368Z",
@@ -6535,6 +6860,293 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "Pangolin 1.25.0-rc.0 through 1.28.0 (exclusive) compiles redirect regex matchPath values without backtracking guards, enabling ReDoS that blocks the Node.js event loop. Fixed in 1.28.0."
+    }
+  },
+  "CVE-2026-151150": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:32.361Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-151150: Twenty 1.19.0 through 2.71.2 has XSS in validateRedirectUri(). Unauthenticated attackers can register an OAuth client with a javascript://localhost redirect URI and run script in a vi"
+    }
+  },
+  "CVE-2026-151245": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:29.549Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "vllm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "public-poc",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "no",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-151245: integer overflow in fused_moe_int8_impl (CPU int8 MoE kernel) in vLLM up to 0.35.0. Remote exploitation possible, public exploit exists. Fix PR pending acceptance."
+    }
+  },
+  "CVE-2026-151419": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:31.073Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "WWBN AVideo before 29.14.0 has a reflected XSS in view/include/navbar.php. Unauthenticated attackers can use crafted PATH_INFO links with the noNavbar parameter to run JavaScript in victims' sessions."
+    }
+  },
+  "CVE-2026-151424": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:23.338Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "ProcessWire before 3.0.260 has stored XSS in ProcessPageAdd::executeNavJSON(). Authenticated users who can edit a bookmarked page title can run JavaScript in an admin's session via the Add New menu."
+    }
+  },
+  "CVE-2026-151499": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:21.639Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Parse Server before 9.12.0-alpha.7 lets unauthenticated attackers block the Node.js event loop with object writes containing many dot-notation keys, stalling the server for seconds to minutes. CVSS 8."
+    }
+  },
+  "CVE-2026-151506": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:25.273Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "vllm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "vLLM 0.26.0 before 0.34.0 has a ReDoS in the sanitize_message() path-redaction regex used by the validation-error handler; crafted invalid input stalls the API worker. CVSS 6.9."
+    }
+  },
+  "CVE-2026-151508": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:20.424Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "vllm",
+        "pytorch"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "vLLM 0.17.1 before 0.34.0: in Model Runner V1 the scheduler pads grammar-rejected speculative draft slots with -1, letting remote structured-output requests crash the GPU engine worker (DoS). CVSS 8.7"
+    }
+  },
+  "CVE-2026-151510": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:28.156Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Axios 0.20.0 to <0.35.0 and 1.0.0 to <1.21.0 undercount request body size on the default Node.js HTTP/1 redirect transport (UTF-16 vs UTF-8 length), letting multibyte payloads exceed limits by about 3"
+    }
+  },
+  "CVE-2026-151512": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:28.625Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "nodejs",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Axios (0.30.2 before 0.35.0; 1.12.0 before 1.21.0) Node.js HTTP adapter: case-insensitive ;base64 matching in data: URL size check lets crafted URLs bypass maxContentLength, causing oversized allocati"
+    }
+  },
+  "CVE-2026-151513": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:25.100Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Axios 0.25.0 to <0.35.0 and 1.0.0 to <1.21.0 forwards Authorization and Cookie headers on Node.js redirects to strict subdomains via follow-redirects, exposing bearer tokens and cookies to a subdomain"
+    }
+  },
+  "CVE-2026-151516": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:22.396Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Axios 0.27.0 before 0.35.0 and 1.0.0 before 1.21.0 has uncontrolled resource consumption in toFormData and utils.toArray. A small object with a huge length value can exhaust heap memory, crashing Node"
+    }
+  },
+  "CVE-2026-151517": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:23.685Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Axios 1.0.0 to before 1.21.0 has an event-loop starvation flaw in its Node.js HTTP adapter. A malicious server can cause denial of service via repeated process.nextTick rescheduling when maxRate is lo"
+    }
+  },
+  "CVE-2026-151519": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:28.650Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Axios 1.16.1 to before 1.21.0 has a proxy-policy bypass in its Node.js HTTP adapter. After HTTPS redirects, it reuses a stale CONNECT agent, so a proxy can see hostnames of NO_PROXY-excluded hosts. CV"
+    }
+  },
+  "CVE-2026-151788": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:25.739Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "entra-id",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-151788: JetBrains Hub before 2026.3.2121 allowed cross-organization account takeover in multi-tenant Microsoft Entra ID configurations. CVSS 8.1 (high). Fixed in 2026.3.2121."
     }
   },
   "CVE-2026-18407": {
@@ -7793,6 +8405,26 @@
       "summary": "Microsoft Threat Intelligence reports a ClickFix campaign targeting crypto users. It deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The agent is not named"
     }
   },
+  "news:07e61eedff2749e5": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:37.314Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "in-the-wild",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Attackers sent over 10 million phishing emails impersonating 100+ brands that passed Microsoft 365 email authentication checks via a flaw dubbed SoftSeal. Fix status not stated."
+    }
+  },
   "news:0b054bc52432000b": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:09:54.882Z",
@@ -8313,6 +8945,24 @@
       "summary": "A compromised Zotero MCP server release on PyPI delivered Windows and macOS malware. Dynamic analysis indicates both payloads failed to execute as intended."
     }
   },
+  "news:94869a535a8bed08": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:36.666Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [],
+      "eventType": "vendor-breach",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. No listed product or technology is named."
+    }
+  },
   "news:9699633d11493413": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:10:01.606Z",
@@ -8660,6 +9310,27 @@
       "summary": "CISA ICS advisory on Dynon SkyView HDX EFIS (SV-HDX1100 and SV-HDX800, versions <=16.7.2.12073). Four CVEs (CVE-2026-126927 to -126930) could allow unauthorized command execution. CVSS v3 9.3; missing"
     }
   },
+  "news:dbe773d557a2297d": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:37.357Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "aws",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "local",
+      "authRequired": "low",
+      "impact": "privilege-escalation",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-150272: AWS Systems Manager AWS-ApplyChefRecipes runs Chef local mode server without authentication during document runs (Chef Client 11/12). A local user on Linux or Windows managed instance"
+    }
+  },
   "news:e25c37e3147572c7": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:10:11.067Z",
@@ -8805,6 +9476,26 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Malicious zotero-mcp-server 0.18.1 and 0.18.2 on PyPI, published via the project's release workflow with valid provenance. A dropper enables remote AppleScript execution on macOS and an implant on Win"
+    }
+  },
+  "news:fd896d4868bce4f1": {
+    "for": "2026-12-14T20:41:17.572Z",
+    "at": "2026-12-14T20:42:39.003Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "unclear",
+      "products": [
+        "other"
+      ],
+      "eventType": "supply-chain-compromise",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Microsoft blog reports a supply-chain attack via a trusted diagnostic software updater delivering the 'Stealer' credential stealer, with signs of AI-agent-driven operation. Affects hundreds."
     }
   }
 }
