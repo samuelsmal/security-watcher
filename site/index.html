@@ -56,6 +56,9 @@
   <label>Type <select id="etype"><option value="">All</option></select></label>
   <label class="grow">Search <input id="q" type="search" placeholder="Title, CVE or package" autocomplete="off"></label>
   <label class="check"><input id="kevOnly" type="checkbox"> Known exploited only</label>
+  <label class="check triage-only"><input id="onlyNew" type="checkbox"> Only new</label>
+  <label class="check triage-only"><input id="hideDismissed" type="checkbox"> Hide dismissed</label>
+  <button id="markSeen" class="triage-only btn" type="button">Mark all as seen</button>
 </div>
 
 <section id="list" aria-live="polite"><p class="empty">Waiting for data…</p></section>
@@ -64,6 +67,7 @@
 </main>
 
 <script src="labels.js"></script>
+<script src="triage.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

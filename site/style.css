@@ -61,3 +61,14 @@ nav small{font-weight:600;margin-left:4px}
 .pkgs{flex-basis:100%;margin:2px 0 0;padding-left:18px;color:var(--ink)}
 .pkgs .eco{color:var(--mute);font-size:13px}
 .pkgs code{font-size:13px}
+
+.btn{font:inherit;font-size:14px;font-weight:700;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink);cursor:pointer}
+.btn:disabled{opacity:.5;cursor:default}
+.tools.no-triage .triage-only{display:none}
+.f.is-dismissed{opacity:.45}
+.f.is-dismissed:hover,.f.is-dismissed:focus-within{opacity:.8}
+.pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.02em;border-radius:3px;padding:1px 6px;margin-right:8px;vertical-align:3px}
+.pill.new{background:#ffd84a;color:#101418}
+.pill.esc{background:var(--red);color:#fff}
+.note{font-size:13px;color:var(--mute);margin:8px 0 0}
+nav small .newc{color:var(--ink);font-weight:800}
