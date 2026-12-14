@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-13T18:58:27.211Z",
+  "lastRun": "2026-12-14T05:54:17.078Z",
   "counts": {
-    "new": 0,
+    "new": 1,
     "changed": 0,
     "escalatedKev": 0,
     "pruned": 0,
-    "total": 431
+    "total": 432
   },
   "sources": {
     "feed:aws-security-bulletins": {
@@ -31,7 +31,7 @@
     "feed:datadog-security-labs": {
       "ok": true,
       "items": 30,
-      "count": 1
+      "count": 0
     },
     "feed:gcp-security-bulletins": {
       "ok": true,
@@ -86,7 +86,7 @@
     "feed:stepsecurity": {
       "ok": true,
       "items": 100,
-      "count": 10
+      "count": 9
     },
     "feed:thehackernews": {
       "ok": true,
@@ -115,33 +115,33 @@
     },
     "feeds": {
       "ok": true,
-      "count": 76,
+      "count": 74,
       "new": 0,
-      "ms": 790
+      "ms": 900
     },
     "ghsa": {
       "ok": true,
       "count": 6,
       "new": 0,
-      "ms": 4571
+      "ms": 3501
     },
     "k8s": {
       "ok": true,
       "count": 2,
       "new": 0,
-      "ms": 190
+      "ms": 71
     },
     "kev": {
       "ok": true,
-      "count": 8,
+      "count": 7,
       "new": 0,
-      "ms": 202
+      "ms": 299
     },
     "nvd": {
       "ok": true,
-      "count": 388,
-      "new": 0,
-      "ms": 65439
+      "count": 124,
+      "new": 1,
+      "ms": 55254
     }
   }
 }

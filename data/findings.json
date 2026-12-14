@@ -9796,6 +9796,36 @@
     ],
     "affected": []
   },
+  "CVE-2026-151147": {
+    "id": "CVE-2026-151147",
+    "kind": "vulnerability",
+    "title": "CVE-2026-151147: Pangolin 1.25.0-rc.0 before 1.28.0 contains an inefficient regular expression complexity vulnerability in matchesPath() that compiles redirect regex matchPath values without backtrac…",
+    "summary": "Pangolin 1.25.0-rc.0 before 1.28.0 contains an inefficient regular expression complexity vulnerability in matchesPath() that compiles redirect regex matchPath values without backtracking guards. Attackers with createRedirect or updateRedirect privileges can store nested-quantifier patterns and send unauthenticated crafted paths to block the Node.js event loop, stalling request verification for all organizations.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151147",
+    "published": "2026-12-14T02:17:44.077Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.1,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-14T05:54:17.078Z",
+    "changedAt": "2026-12-14T05:54:17.078Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-18407": {
     "id": "CVE-2026-18407",
     "kind": "vulnerability",

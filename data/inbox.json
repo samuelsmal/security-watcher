@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T18:59:38.511Z",
+  "generatedAt": "2026-12-14T05:55:17.278Z",
   "collector": {
-    "lastRun": "2026-12-13T18:58:27.211Z",
+    "lastRun": "2026-12-14T05:54:17.078Z",
     "failingSources": []
   },
   "policy": {
@@ -31,7 +31,7 @@
       "enabled": true,
       "ok": true,
       "items": null,
-      "kept": 8,
+      "kept": 7,
       "error": null
     },
     {
@@ -53,7 +53,7 @@
       "enabled": true,
       "ok": true,
       "items": null,
-      "kept": 388,
+      "kept": 124,
       "error": null
     },
     {
@@ -119,7 +119,7 @@
       "enabled": true,
       "ok": true,
       "items": 100,
-      "kept": 10,
+      "kept": 9,
       "error": null
     },
     {
@@ -251,7 +251,7 @@
       "enabled": true,
       "ok": true,
       "items": 30,
-      "kept": 1,
+      "kept": 0,
       "error": null
     },
     {
@@ -290,7 +290,7 @@
   ],
   "counts": {
     "alert": 23,
-    "watch": 107,
+    "watch": 108,
     "ignore": 301,
     "pending": 0
   },
@@ -3584,6 +3584,38 @@
       "summary": "Jenkins Git client Plugin 6.7.1 and earlier does not validate the remote URL or refspec on push. Attackers who control the remote URL or tag name, e.g. via build parameter, can run OS commands on agen",
       "injectionSuspected": false,
       "judgedAt": "2026-12-12T12:33:54.579Z"
+    },
+    {
+      "id": "CVE-2026-151147",
+      "kind": "vulnerability",
+      "title": "CVE-2026-151147: Pangolin 1.25.0-rc.0 before 1.28.0 contains an inefficient regular expression complexity vulnerability in matchesPath() that compiles redirect regex matchPath values without backtrac…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151147",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 7.1,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-14T02:17:44.077Z",
+      "changedAt": "2026-12-14T05:54:17.078Z",
+      "verdict": "watch",
+      "score": 4,
+      "reasons": [
+        "affects nodejs",
+        "CVSS 7.1",
+        "relevance unclear"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "nodejs",
+        "other"
+      ],
+      "summary": "Pangolin 1.25.0-rc.0 through 1.28.0 (exclusive) compiles redirect regex matchPath values without backtracking guards, enabling ReDoS that blocks the Node.js event loop. Fixed in 1.28.0.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-14T05:55:21.368Z"
     },
     {
       "id": "news:499d753c47d4b216",
@@ -13441,8 +13473,8 @@
   ],
   "pending": [],
   "judge": {
-    "queued": 0,
-    "judged": 0,
+    "queued": 1,
+    "judged": 1,
     "failed": 0,
     "model": "claude-haiku-5-5"
   }

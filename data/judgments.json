@@ -6516,6 +6516,27 @@
       "summary": "DOM-based XSS in yet-another-react-lightbox 3.4.0 to before 3.33.2: the Download plugin's saveAs() sets unvalidated slide URLs as anchor hrefs, enabling javascript: execution in Firefox on click. Fixe"
     }
   },
+  "CVE-2026-151147": {
+    "for": "2026-12-14T05:54:17.078Z",
+    "at": "2026-12-14T05:55:21.368Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "unclear",
+      "products": [
+        "nodejs",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Pangolin 1.25.0-rc.0 through 1.28.0 (exclusive) compiles redirect regex matchPath values without backtracking guards, enabling ReDoS that blocks the Node.js event loop. Fixed in 1.28.0."
+    }
+  },
   "CVE-2026-18407": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:33:48.285Z",
