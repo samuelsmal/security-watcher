@@ -98,6 +98,7 @@ links and caps lengths before anything is stored.
 | | zizmor, actionlint | GitHub Actions hardening: template injection, excessive permissions, unpinned or impostor actions, credential persistence, Dependabot cooldown |
 | | Semgrep CE | JavaScript/Node, command injection, secrets and Actions rules |
 | | CodeQL | `security-extended` queries for JavaScript and Actions |
+| `pr-checks.yml` | own checker (`src/review/checks.js`) | lists the sensitive areas a pull request touches, run from the base commit, no model, no secrets |
 | `scorecard.yml` | OpenSSF Scorecard | repository supply-chain posture, published to the Scorecard API |
 | all workflows | Harden-Runner | logs every outbound connection of each job (audit mode) |
 
@@ -114,6 +115,10 @@ with the same cooldown.
 - `watchlist.json` (terms, packages, KEV vendors, NVD keywords) and `sources.json`.
 - `node --test` runs the tests; `node src/judge.js --dry-run` rebuilds the inbox without LLM calls.
 - Backfill: run the collect workflow manually with a larger `days` input.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

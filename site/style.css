@@ -72,3 +72,6 @@ nav small{font-weight:600;margin-left:4px}
 .pill.esc{background:var(--red);color:#fff}
 .note{font-size:13px;color:var(--mute);margin:8px 0 0}
 nav small .newc{color:var(--ink);font-weight:800}
+
+.repo{margin:8px 0 0;font-size:14px;font-weight:700}
+.repo a{color:var(--ink);text-decoration-thickness:2px;text-underline-offset:3px}
