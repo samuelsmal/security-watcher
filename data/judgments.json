@@ -703,6 +703,26 @@
       "summary": "Saulx Utils before 6.7.3: deepMerge and deepMergeArrays pass unfiltered JSON.parse objects with own __proto__ keys, enabling prototype pollution of Object.prototype in consuming Node.js apps. CVSS 7.3"
     }
   },
+  "CVE-2026-113992": {
+    "for": "2026-12-15T09:15:09.623Z",
+    "at": "2026-12-15T09:16:18.559Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Apple macOS (Golden Gate 27.3, Sequoia 15.8.4, Tahoe 26.7.4) injection flaw: processing a maliciously crafted file may allow arbitrary JavaScript execution. Fixed in listed versions."
+    }
+  },
   "CVE-2026-115487": {
     "for": "2026-12-14T20:41:17.572Z",
     "at": "2026-12-14T20:42:18.836Z",
@@ -2125,6 +2145,26 @@
       "summary": "Apache CXF JMS transport calls StreamMessage.readObject() regardless of allowObjectMessages; with RabbitMQ JMS defaults, message publishers can trigger Java deserialization, possibly RCE."
     }
   },
+  "CVE-2026-136491": {
+    "for": "2026-12-15T09:15:09.623Z",
+    "at": "2026-12-15T09:16:21.354Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-136491 is a stored XSS in the WordPress SyntaxHighlighter Evolved plugin (up to 3.7.6) via the 'comment' parameter. Exploitation needs the non-default Highlighter Version set to 2.x. CVSS 5.4"
+    }
+  },
   "CVE-2026-136492": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:35:21.143Z",
@@ -3436,6 +3476,26 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "Mongoose (MongoDB ODM for Node.js) before 6.13.14, 7.8.14, 8.24.10 and 9.12.2 lets user-controlled projections expose protected fields via object/array expressions, $meta, and $function. Patched versi"
+    }
+  },
+  "CVE-2026-143876": {
+    "for": "2026-12-15T09:15:09.623Z",
+    "at": "2026-12-15T09:16:20.562Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "ash_authentication (Elixir) audit-log batcher discards all queued events when one event fails a bulk insert (e.g. NUL byte on PostgreSQL). An unauthenticated attacker can suppress failed sign-in audit"
     }
   },
   "CVE-2026-143884": {
@@ -7128,6 +7188,26 @@
       "summary": "Axios 1.16.1 to before 1.21.0 has a proxy-policy bypass in its Node.js HTTP adapter. After HTTPS redirects, it reuses a stale CONNECT agent, so a proxy can see hostnames of NO_PROXY-excluded hosts. CV"
     }
   },
+  "CVE-2026-151668": {
+    "for": "2026-12-15T09:15:09.623Z",
+    "at": "2026-12-15T09:16:17.236Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "XWiki Pro Macros (not default in XWiki Standard) has unescaped color parameter in Button macro allowing guest RCE and stored XSS. Patched in 1.31.3. CVSS 9.3."
+    }
+  },
   "CVE-2026-151788": {
     "for": "2026-12-14T20:41:17.572Z",
     "at": "2026-12-14T20:42:25.739Z",
@@ -7147,6 +7227,67 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "CVE-2026-151788: JetBrains Hub before 2026.3.2121 allowed cross-organization account takeover in multi-tenant Microsoft Entra ID configurations. CVSS 8.1 (high). Fixed in 2026.3.2121."
+    }
+  },
+  "CVE-2026-151918": {
+    "for": "2026-12-15T09:15:09.623Z",
+    "at": "2026-12-15T09:16:18.849Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "BaaRai ARTEX before 0.7.1 has a guard bypass via /api/tools/custom/test. Any authenticated user with a valid JWT can run shell commands and Python scripts without approval or audit logging. Not a watc"
+    }
+  },
+  "CVE-2026-151967": {
+    "for": "2026-12-15T09:15:09.623Z",
+    "at": "2026-12-15T09:16:21.706Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "high",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "InvoicePlane through 1.7.2 has stored XSS via an unvalidated system_theme setting. An admin-saved payload runs on the login page and can capture credentials, including the primary admin's. CVSS 4.8."
+    }
+  },
+  "CVE-2026-152067": {
+    "for": "2026-12-15T09:15:09.623Z",
+    "at": "2026-12-15T09:16:18.607Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "opentelemetry",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "AxoSyslog 4.7.1 to before 4.31.0 has an out-of-bounds read in the opentelemetry() destination. Leaked process memory is sent to the OTLP server. A remote sender to a default unauthenticated source can"
     }
   },
   "CVE-2026-18407": {
@@ -8530,6 +8671,26 @@
       "summary": "HashiCorp bulletin HCSEC-2026-64: unauthorized access to the HCP Terraform environment affected a small subset of customers, who were notified directly. HCP Terraform is suspended during ongoing harde"
     }
   },
+  "news:29e0e30993a07abe": {
+    "for": "2026-12-15T09:15:09.623Z",
+    "at": "2026-12-15T09:16:21.610Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "supply-chain-compromise",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Attackers abused the official notification feed of the Popup Maker WordPress plugin to distribute malicious JavaScript, backdooring WordPress websites in a supply-chain attack."
+    }
+  },
   "news:3161003a9c674b84": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:45:51.962Z",
@@ -8568,6 +8729,26 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Changelog podcast episode with Socket CTO Ahmad Nassri on AI-driven development, package registry security, and software supply chain attacks. No specific vulnerability or product named."
+    }
+  },
+  "news:3ba14549ed4a4b30": {
+    "for": "2026-12-15T09:15:09.623Z",
+    "at": "2026-12-15T09:16:22.849Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "aws"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "AWS bulletin 2026-216 covers CVE-2026-150126, -150290 and -150291 in AWS Defect Detection Edge CV Portal. An authenticated remote user could bypass authorization to access S3 objects. Fixed in later c"
     }
   },
   "news:4815e7ac5f722458": {
@@ -8692,6 +8873,26 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "Siemens is assessing Java4Shell (CVE-2026-114938) impact on Industrial Edge Management Pro/Virtual. Exposure requires a vulnerable JVM, specific x86-64 AVX-512 VBMI hardware, and untrusted Base64 deco"
+    }
+  },
+  "news:4e8a3ddc18662173": {
+    "for": "2026-12-15T09:15:09.623Z",
+    "at": "2026-12-15T09:16:24.273Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "supply-chain-compromise",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Official Mailbird email client installer and update packages for Windows were modified in a supply-chain attack to deliver malware giving attackers access to affected Windows systems."
     }
   },
   "news:5e4d92ce214906e9": {

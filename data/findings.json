@@ -1084,6 +1084,36 @@
     ],
     "affected": []
   },
+  "CVE-2026-113992": {
+    "id": "CVE-2026-113992",
+    "kind": "vulnerability",
+    "title": "CVE-2026-113992: An injection issue was addressed with improved validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Processing a maliciously crafted f…",
+    "summary": "An injection issue was addressed with improved validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Processing a maliciously crafted file may lead to arbitrary javascript code execution.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113992",
+    "published": "2026-12-14T22:18:12.537Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.8,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-15T09:15:09.623Z",
+    "changedAt": "2026-12-15T09:15:09.623Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-115487": {
     "id": "CVE-2026-115487",
     "kind": "vulnerability",
@@ -3247,6 +3277,36 @@
       "new"
     ]
   },
+  "CVE-2026-136491": {
+    "id": "CVE-2026-136491",
+    "kind": "vulnerability",
+    "title": "CVE-2026-136491: The SyntaxHighlighter Evolved plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 3.7.6 due to insuffi…",
+    "summary": "The SyntaxHighlighter Evolved plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 3.7.6 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires the site administrator to have configured the plugin's Highlighter Version setting to 2.x (a non-default value), as only the bundled SyntaxHighlighter 2.x shCore.js performs the schem…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136491",
+    "published": "2026-12-15T07:17:52.413Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.4,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-15T09:15:09.623Z",
+    "changedAt": "2026-12-15T09:15:09.623Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-136492": {
     "id": "CVE-2026-136492",
     "kind": "vulnerability",
@@ -5210,6 +5270,36 @@
       "new"
     ],
     "affected": []
+  },
+  "CVE-2026-143876": {
+    "id": "CVE-2026-143876",
+    "kind": "vulnerability",
+    "title": "CVE-2026-143876: Insufficient Logging vulnerability in team-alembic ash_authentication allows an unauthenticated attacker to keep authentication events, including failed sign-ins, out of the audit lo…",
+    "summary": "Insufficient Logging vulnerability in team-alembic ash_authentication allows an unauthenticated attacker to keep authentication events, including failed sign-ins, out of the audit log. With write batching enabled, which is the default, AshAuthentication.AuditLogResource.Batcher wrote all queued audit events with one bulk create and cleared the queue whatever the result. An event the data layer refuses, such as a value containing a NUL byte on PostgreSQL, failed the whole insert, so every other event queued with it was lost. One such request per batch window erases the audit trail for that win…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143876",
+    "published": "2026-12-15T06:20:25.910Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "PostgreSQL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-15T09:15:09.623Z",
+    "changedAt": "2026-12-15T09:15:09.623Z",
+    "changes": [
+      "new"
+    ]
   },
   "CVE-2026-143884": {
     "id": "CVE-2026-143884",
@@ -10699,6 +10789,36 @@
       "new"
     ]
   },
+  "CVE-2026-151668": {
+    "id": "CVE-2026-151668",
+    "kind": "vulnerability",
+    "title": "CVE-2026-151668: XWiki Pro Macros is a set of macros for XWiki. Pro Macros is not bundled with XWiki Standard by default and must be installed manually; only instances where it is installed are affec…",
+    "summary": "XWiki Pro Macros is a set of macros for XWiki. Pro Macros is not bundled with XWiki Standard by default and must be installed manually; only instances where it is installed are affected. Any user, including guests, can execute arbitrary code on the server through the color parameter of the Button macro, which is not escaped. A user with a standard account can also use it to inject JavaScript that runs in the browser of any user who views the page. The vulnerability has been patched in XWiki Pro Macros 1.31.3.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151668",
+    "published": "2026-12-15T06:20:36.293Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.3,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-15T09:15:09.623Z",
+    "changedAt": "2026-12-15T09:15:09.623Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-151788": {
     "id": "CVE-2026-151788",
     "kind": "vulnerability",
@@ -10725,6 +10845,96 @@
     "incident": false,
     "firstSeen": "2026-12-14T20:41:17.572Z",
     "changedAt": "2026-12-14T20:41:17.572Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-151918": {
+    "id": "CVE-2026-151918",
+    "kind": "vulnerability",
+    "title": "CVE-2026-151918: BaaRai ARTEX before 0.7.1 contains a guard bypass vulnerability that allows authenticated attackers to execute shell commands and Python scripts without intercept rules by calling th…",
+    "summary": "BaaRai ARTEX before 0.7.1 contains a guard bypass vulnerability that allows authenticated attackers to execute shell commands and Python scripts without intercept rules by calling the /api/tools/custom/test endpoint. Attackers with any valid JWT can invoke runCommandTool or runScriptTool with a nil ToolContext, skipping human approval and audit logging entirely.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151918",
+    "published": "2026-12-14T22:19:26.390Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "runc"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-15T09:15:09.623Z",
+    "changedAt": "2026-12-15T09:15:09.623Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-151967": {
+    "id": "CVE-2026-151967",
+    "kind": "vulnerability",
+    "title": "CVE-2026-151967: InvoicePlane through 1.7.2 contains a stored cross-site scripting vulnerability that allows administrators to inject JavaScript by saving an unvalidated system_theme setting value. A…",
+    "summary": "InvoicePlane through 1.7.2 contains a stored cross-site scripting vulnerability that allows administrators to inject JavaScript by saving an unvalidated system_theme setting value. Attackers can submit an attribute-breakout payload that bypasses xss_clean() and executes on the login page to capture credentials, including the primary administrator's.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151967",
+    "published": "2026-12-14T23:18:07.247Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.8,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-15T09:15:09.623Z",
+    "changedAt": "2026-12-15T09:15:09.623Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-152067": {
+    "id": "CVE-2026-152067",
+    "kind": "vulnerability",
+    "title": "CVE-2026-152067: Axoflow AxoSyslog 4.7.1 through 4.30.x before 4.31.0 has an out-of-bounds read in the opentelemetry() destination. In modules/grpc/otel/otel-protobuf-formatter.cpp, _get_string() ret…",
+    "summary": "Axoflow AxoSyslog 4.7.1 through 4.30.x before 4.31.0 has an out-of-bounds read in the opentelemetry() destination. In modules/grpc/otel/otel-protobuf-formatter.cpp, _get_string() returns an empty string when a field that must be a string has another type, but leaves the length of the original value in place. Callers pass that length to protobuf, so the bytes that follow the empty string in process memory are sent to the configured OTLP server. A remote sender to a syslog-ng-otlp() source, which requires no authentication by default, can trigger this with one request that sets .otel.log.severi…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152067",
+    "published": "2026-12-15T02:19:49.217Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "observability"
+    ],
+    "terms": [
+      "OpenTelemetry"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.2,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-15T09:15:09.623Z",
+    "changedAt": "2026-12-15T09:15:09.623Z",
     "changes": [
       "new"
     ]
@@ -12809,6 +13019,38 @@
     ],
     "affected": []
   },
+  "news:29e0e30993a07abe": {
+    "id": "news:29e0e30993a07abe",
+    "kind": "incident",
+    "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+    "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+    "published": "2026-12-14T21:56:54.000Z",
+    "sources": [
+      "feed:bleepingcomputer"
+    ],
+    "areas": [
+      "languages-runtimes",
+      "python-ml-agents"
+    ],
+    "terms": [
+      "Java",
+      "supply-chain"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-15T09:15:09.623Z",
+    "changedAt": "2026-12-15T09:15:09.623Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:3161003a9c674b84": {
     "id": "news:3161003a9c674b84",
     "kind": "incident",
@@ -12872,6 +13114,41 @@
       "new"
     ],
     "affected": []
+  },
+  "news:3ba14549ed4a4b30": {
+    "id": "news:3ba14549ed4a4b30",
+    "kind": "incident",
+    "title": "Issue with AWS Defect Detection Application - Edge CV Portal authorization issues (CVE-2026-150126, CVE-2026-150290, CVE-2026-150291) Scope: AWS",
+    "summary": "Bulletin ID: 2026-216-AWS Publication Date: 12/14/2026 12:00 PM PST Description: We are aware of CVE-2026-150126, an issue in the Edge CV Portal in AWS Defect Detection Application before commit d02a182b. Authorization bypass through a user-controlled bucket name might allow an authenticated remote user to read and write objects in Amazon S3 buckets outside their use case, via a crafted S3 location. We are aware of CVE-2026-150290, an issue in the model compilation handler of the Edge CV Portal in AWS Defect Detection Application before commit 69b8cb32. Reliance on an untrusted request value…",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-216-aws/",
+    "published": "2026-12-14T22:00:47.000Z",
+    "sources": [
+      "feed:aws-security-bulletins"
+    ],
+    "areas": [
+      "other-clouds"
+    ],
+    "terms": [
+      "AWS",
+      "Amazon S3"
+    ],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-150126",
+      "CVE-2026-150290",
+      "CVE-2026-150291"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-15T09:15:09.623Z",
+    "changedAt": "2026-12-15T09:15:09.623Z",
+    "changes": [
+      "new"
+    ]
   },
   "news:4815e7ac5f722458": {
     "id": "news:4815e7ac5f722458",
@@ -13077,6 +13354,36 @@
       "new"
     ],
     "affected": []
+  },
+  "news:4e8a3ddc18662173": {
+    "id": "news:4e8a3ddc18662173",
+    "kind": "incident",
+    "title": "Official Windows Mailbird installer compromised to push malware",
+    "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+    "published": "2026-12-14T20:59:49.000Z",
+    "sources": [
+      "feed:bleepingcomputer"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "supply-chain"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-15T09:15:09.623Z",
+    "changedAt": "2026-12-15T09:15:09.623Z",
+    "changes": [
+      "new"
+    ]
   },
   "news:5e4d92ce214906e9": {
     "id": "news:5e4d92ce214906e9",
