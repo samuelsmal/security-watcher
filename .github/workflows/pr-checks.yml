@@ -33,4 +33,11 @@ jobs:
           PR: ${{ github.event.pull_request.number }}
         run: gh pr diff "$PR" --repo "$GITHUB_REPOSITORY" > "$RUNNER_TEMP/pr.diff"
       - name: Check
-        run: node src/review/checks.js "$RUNNER_TEMP/pr.diff"
+        run: |
+          # The checker always comes from the base commit, never from the pull request. While the
+          # base does not have it yet (the pull request that introduces it), there is nothing to run.
+          if [ ! -f src/review/checks.js ]; then
+            echo "::notice title=pr-checks skipped::The base branch has no checker yet; it runs on pull requests after this one is merged."
+            exit 0
+          fi
+          node src/review/checks.js "$RUNNER_TEMP/pr.diff"
