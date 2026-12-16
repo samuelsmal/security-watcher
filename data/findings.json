@@ -1,4 +1,34 @@
 {
+  "CVE-2024-58411": {
+    "id": "CVE-2024-58411",
+    "kind": "vulnerability",
+    "title": "CVE-2024-58411: Afterlogic WebMail Lite before 9.7.7.build12 contains a stored cross-site scripting vulnerability in MailSo HtmlUtils::ClearHtml() because its event-handler denylist omits ontoggle. U…",
+    "summary": "Afterlogic WebMail Lite before 9.7.7.build12 contains a stored cross-site scripting vulnerability in MailSo HtmlUtils::ClearHtml() because its event-handler denylist omits ontoggle. Unauthenticated attackers can send an HTML e-mail with a details open ontoggle payload that executes JavaScript when opened, stealing authentication tokens and acting as the victim.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-58411",
+    "published": "2026-12-16T00:18:59.267Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2025-42884": {
     "id": "CVE-2025-42884",
     "kind": "vulnerability",
@@ -1798,6 +1828,36 @@
     ],
     "affected": []
   },
+  "CVE-2026-121467": {
+    "id": "CVE-2026-121467",
+    "kind": "vulnerability",
+    "title": "CVE-2026-121467: The Datadog data source plugin kept the secure SOCKS proxy (Private Data Source Connect) settings of the most recently loaded proxy-enabled data source in a process-wide variable and…",
+    "summary": "The Datadog data source plugin kept the secure SOCKS proxy (Private Data Source Connect) settings of the most recently loaded proxy-enabled data source in a process-wide variable and applied them to data sources created afterwards. Data sources without the proxy configured could therefore send their requests through another data source's proxy connection and credentials. This could cause queries to fail, or let a user who can configure a data source send requests through a proxy connection that belongs to another data source. Affected versions are 3.14.0 and later. Grafana Cloud has been patc…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121467",
+    "published": "2026-12-16T08:19:15.087Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "observability"
+    ],
+    "terms": [
+      "Grafana"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.2,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-122256": {
     "id": "CVE-2026-122256",
     "kind": "vulnerability",
@@ -2853,6 +2913,67 @@
     ],
     "affected": []
   },
+  "CVE-2026-132090": {
+    "id": "CVE-2026-132090",
+    "kind": "vulnerability",
+    "title": "CVE-2026-132090: In Grafana Enterprise Logs, a user whose token is restricted by a label-based access control (LBAC) policy could read log patterns, label names and values, structured metadata fields…",
+    "summary": "In Grafana Enterprise Logs, a user whose token is restricted by a label-based access control (LBAC) policy could read log patterns, label names and values, structured metadata fields and log volumes for streams outside their policy (incorrect authorization).",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132090",
+    "published": "2026-12-16T14:19:59.787Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "observability"
+    ],
+    "terms": [
+      "Grafana"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-132135": {
+    "id": "CVE-2026-132135",
+    "kind": "vulnerability",
+    "title": "CVE-2026-132135: Stored cross-site scripting (XSS) in the Maven AGI chatbot integrated into the Clio dashboard. An attacker with an authenticated Clio account could attach PDF files containing embedd…",
+    "summary": "Stored cross-site scripting (XSS) in the Maven AGI chatbot integrated into the Clio dashboard. An attacker with an authenticated Clio account could attach PDF files containing embedded JavaScript code to the chat. The service does not properly sanitize active content in these files and serves them through blob URLs on the chat.onmaven.app domain, so the embedded code could be executed in the browser of a victim who views the PDF.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132135",
+    "published": "2026-12-16T10:17:48.560Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java",
+      "Maven"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-132614": {
     "id": "CVE-2026-132614",
     "kind": "vulnerability",
@@ -2972,6 +3093,36 @@
       "new"
     ],
     "affected": []
+  },
+  "CVE-2026-133358": {
+    "id": "CVE-2026-133358",
+    "kind": "vulnerability",
+    "title": "CVE-2026-133358: The FunnelKit – Funnel Builder Plugin for WooCommerce Checkout plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 3.19.0.4. This is due…",
+    "summary": "The FunnelKit – Funnel Builder Plugin for WooCommerce Checkout plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 3.19.0.4. This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for unauthenticated attackers to view the victim's optin contact record — including first name, last name, email address, phone number, and internal contact ID — rendered into the wffnOptinData JavaScript object on any front-end page loaded with the attacker's pre-chosen session key. Exploitation requires th…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133358",
+    "published": "2026-12-16T03:17:49.523Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
   },
   "CVE-2026-13349": {
     "id": "CVE-2026-13349",
@@ -4090,6 +4241,36 @@
     ],
     "affected": []
   },
+  "CVE-2026-136824": {
+    "id": "CVE-2026-136824",
+    "kind": "vulnerability",
+    "title": "CVE-2026-136824: (Incomplete Internal State Distinction) vulnerability in Apache Tomcat when processing WebSocket messages using permessage-deflate and a message is received for which the application…",
+    "summary": "(Incomplete Internal State Distinction) vulnerability in Apache Tomcat when processing WebSocket messages using permessage-deflate and a message is received for which the application has not configured a handler. This issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through 9.0.124. The following versions were EOL at the time the CVE was created but are known to be affected: from 8.5.0 through 8.5.100, from 7.0.56 through 7.0.109. Older unsupported versions may also be affected. Users are recommended to upgrade to version 11.0.30, 10.1…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136824",
+    "published": "2026-12-16T14:20:00.453Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Tomcat"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-136989": {
     "id": "CVE-2026-136989",
     "kind": "vulnerability",
@@ -4750,6 +4931,36 @@
       "new"
     ],
     "affected": []
+  },
+  "CVE-2026-139965": {
+    "id": "CVE-2026-139965",
+    "kind": "vulnerability",
+    "title": "CVE-2026-139965: Improper Validation of Specified Quantity in Input vulnerability in elixir-ecto postgrex allows an attacker to exhaust CPU time via a Decimal query parameter with a large exponent. P…",
+    "summary": "Improper Validation of Specified Quantity in Input vulnerability in elixir-ecto postgrex allows an attacker to exhaust CPU time via a Decimal query parameter with a large exponent. Postgrex.Extensions.Numeric.encode_numeric/1 in lib/postgrex/extensions/numeric.ex computes the power of ten for the exponent and the full digit list of the value before it checks that the value fits a PostgreSQL numeric. The work grows quadratically with the exponent, and an out-of-range value raises DBConnection.EncodeError only after the work is done. An application is affected when it passes a Decimal struct wi…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139965",
+    "published": "2026-12-16T04:17:46.520Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "PostgreSQL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.1,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
   },
   "CVE-2026-140028": {
     "id": "CVE-2026-140028",
@@ -5990,6 +6201,36 @@
     ],
     "affected": []
   },
+  "CVE-2026-142484": {
+    "id": "CVE-2026-142484",
+    "kind": "vulnerability",
+    "title": "CVE-2026-142484: The GPTranslate – Multilingual AI Translation Agent for WordPress: Translate Your Site with AI plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'translations…",
+    "summary": "The GPTranslate – Multilingual AI Translation Agent for WordPress: Translate Your Site with AI plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'translations' parameter in all versions up to, and including, 2.35 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The REST endpoint's permission callback relies solely on an API secret and wp_rest nonce that the plugin prints in inline JavaScript on every front…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142484",
+    "published": "2026-12-16T03:17:50.100Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.2,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-142554": {
     "id": "CVE-2026-142554",
     "kind": "vulnerability",
@@ -6078,6 +6319,36 @@
     "incident": false,
     "firstSeen": "2026-12-15T09:15:09.623Z",
     "changedAt": "2026-12-15T09:15:09.623Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-143880": {
+    "id": "CVE-2026-143880",
+    "kind": "vulnerability",
+    "title": "CVE-2026-143880: Improper neutralization of special elements used in XML in Apache Wicket. org.apache.wicket.protocol.ws.api.WebSocketResponse, the response Wicket uses while it processes a native We…",
+    "summary": "Improper neutralization of special elements used in XML in Apache Wicket. org.apache.wicket.protocol.ws.api.WebSocketResponse, the response Wicket uses while it processes a native WebSocket message or push, implements sendRedirect(String) by sending an ajax-response envelope that carries the redirect URL in a CDATA section, and it writes the URL as it is. A URL containing the sequence ]]> ends the CDATA section early, and what follows is read as further elements of the envelope. The Wicket JavaScript client processes every ajax-response it receives over a WebSocket and executes header contrib…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143880",
+    "published": "2026-12-16T11:17:48.617Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.3,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
     "changes": [
       "new"
     ]
@@ -7482,6 +7753,36 @@
       "new"
     ],
     "affected": []
+  },
+  "CVE-2026-145855": {
+    "id": "CVE-2026-145855",
+    "kind": "vulnerability",
+    "title": "CVE-2026-145855: Deserialization of untrusted data in Apache Wicket. org.apache.wicket.pageStore.DiskPageStore, the persistent store in the default page manager, records the sessions it holds in a fi…",
+    "summary": "Deserialization of untrusted data in Apache Wicket. org.apache.wicket.pageStore.DiskPageStore, the persistent store in the default page manager, records the sessions it holds in a file named DiskPageStoreIndex, in the folder it keeps under StoreSettings#getFileStoreFolder(). The index is written when the application is destroyed and read back when the store is created again, on the first request after the application starts. DiskPageStore reads it with a plain java.io.ObjectInputStream and no restriction on the classes it may contain, so any Serializable class on the application's classpath t…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145855",
+    "published": "2026-12-16T11:17:49.763Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.3,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
   },
   "CVE-2026-145916": {
     "id": "CVE-2026-145916",
@@ -10337,6 +10638,187 @@
     ],
     "affected": []
   },
+  "CVE-2026-149601": {
+    "id": "CVE-2026-149601",
+    "kind": "vulnerability",
+    "title": "CVE-2026-149601: RedisSessionHandler, MemcachedSessionHandler and MongoDbSessionHandler don't lock the session while a request runs, and neither does PdoSessionHandler with the LOCK_NONE lock mode. T…",
+    "summary": "RedisSessionHandler, MemcachedSessionHandler and MongoDbSessionHandler don't lock the session while a request runs, and neither does PdoSessionHandler with the LOCK_NONE lock mode. Their writes create the session when it's missing. When a request reads the session before a logout and saves it after, the save recreates the session under the same ID. Whoever has that ID is then logged in again. An attacker who stole a session ID, for example from a cookie, can then keep using the session after the victim logs out. Any request with that ID that is in flight during the logout works, and the attac…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149601",
+    "published": "2026-12-16T09:17:46.800Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "MongoDB",
+      "Redis"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-149626": {
+    "id": "CVE-2026-149626",
+    "kind": "vulnerability",
+    "title": "CVE-2026-149626: NoPrivateNetworkHttpClient resolves the host of each request and checks the IP before connecting. HttpClientTrait::parseUrl() kept a host that idn_to_ascii() refuses, like %6cocalhos…",
+    "summary": "NoPrivateNetworkHttpClient resolves the host of each request and checks the IP before connecting. HttpClientTrait::parseUrl() kept a host that idn_to_ascii() refuses, like %6cocalhost. The decorator resolved and checked this name as is. But curl 8 and amphp decode it, and connect to localhost. The same happened with an IPv6 literal that has a zone identifier, like [::1%25x.example.com]. The decorator resolved this literal as a name, and curl 8 connected to ::1. A host that starts with -, like -x.example or -5, had a similar effect with CurlHttpClient. The decorator gave curl the IP it checked…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149626",
+    "published": "2026-12-16T09:17:50.860Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "glibc"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.3,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-149635": {
+    "id": "CVE-2026-149635",
+    "kind": "vulnerability",
+    "title": "CVE-2026-149635: With a rediss: or valkeys: DSN and Redis Sentinel, Symfony connected to the sentinel over TLS. But it connected to the master returned by the sentinel over plain TCP. The password an…",
+    "summary": "With a rediss: or valkeys: DSN and Redis Sentinel, Symfony connected to the sentinel over TLS. But it connected to the master returned by the sentinel over plain TCP. The password and all the data then went in clear to anyone on the network path to the master. This affects the cache pools, RedisSessionHandler, and the Lock and Semaphore stores. They create their connection from a DSN through the Cache component. With phpredis, ssl[...] options in the DSN hide the issue, because phpredis uses TLS as soon as it gets a stream context. With Predis and Relay, these options don't help. The connecti…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149635",
+    "published": "2026-12-16T09:17:52.220Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "Redis"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.2,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-149637": {
+    "id": "CVE-2026-149637",
+    "kind": "vulnerability",
+    "title": "CVE-2026-149637: With a rediss: or valkeys: DSN and Redis Cluster, Symfony connected to the seed nodes over TLS. But with phpredis RedisCluster, it then connected to every node of the cluster over pl…",
+    "summary": "With a rediss: or valkeys: DSN and Redis Cluster, Symfony connected to the seed nodes over TLS. But with phpredis RedisCluster, it then connected to every node of the cluster over plain TCP. phpredis uses the seeds only to discover the nodes. It uses TLS for the nodes only when it gets a stream context. Symfony gave no stream context when the DSN had no ssl[...] options. phpredis older than 5.3.2 can't use TLS for the nodes of a cluster, with or without these options. The password and all the data then went in clear to anyone on the network path to the nodes. With Predis < 2.4, the connection…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149637",
+    "published": "2026-12-16T09:17:52.523Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "Redis"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.2,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-149653": {
+    "id": "CVE-2026-149653",
+    "kind": "vulnerability",
+    "title": "CVE-2026-149653: With a rediss: or valkeys: DSN and Redis Sentinel, the Redis transport of Messenger connected to the sentinel over TLS. But it connected to the master returned by the sentinel over p…",
+    "summary": "With a rediss: or valkeys: DSN and Redis Sentinel, the Redis transport of Messenger connected to the sentinel over TLS. But it connected to the master returned by the sentinel over plain TCP. The password and all the messages then went in clear to anyone on the network path to the master. The same happened when the sentinel is reached through a Unix socket. With phpredis, ssl[...] options in the DSN hide the issue, because phpredis uses TLS as soon as it gets a stream context. With Relay, these options don't help. The connection to the master returned by Redis Sentinel now uses TLS too. This…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149653",
+    "published": "2026-12-16T09:17:53.760Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "Redis"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.2,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-149654": {
+    "id": "CVE-2026-149654",
+    "kind": "vulnerability",
+    "title": "CVE-2026-149654: With a rediss: or valkeys: DSN and Redis Cluster, the Redis transport of Messenger connected to the seed nodes over TLS. But with phpredis, it then connected to every node of the clu…",
+    "summary": "With a rediss: or valkeys: DSN and Redis Cluster, the Redis transport of Messenger connected to the seed nodes over TLS. But with phpredis, it then connected to every node of the cluster over plain TCP. phpredis uses the seeds only to discover the nodes. It uses TLS for the nodes only when it gets a stream context. Symfony gave no stream context when the DSN had no ssl[...] options. The password and all the messages then went in clear to anyone on the network path to the nodes. The connections to the nodes of a Redis Cluster now use TLS too. A cluster that returns plaintext ports now fails, i…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149654",
+    "published": "2026-12-16T09:17:53.883Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "Redis"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.2,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-149665": {
     "id": "CVE-2026-149665",
     "kind": "vulnerability",
@@ -10786,6 +11268,37 @@
       "new"
     ],
     "affected": []
+  },
+  "CVE-2026-150267": {
+    "id": "CVE-2026-150267",
+    "kind": "vulnerability",
+    "title": "CVE-2026-150267: Apps can encrypt their sessions by decorating the session.marshaller service with SodiumMarshaller. When they used a native session handler, the session data was stored in plaintext…",
+    "summary": "Apps can encrypt their sessions by decorating the session.marshaller service with SodiumMarshaller. When they used a native session handler, the session data was stored in plaintext each time PHP only updated the timestamp of the session. MarshallingSessionHandler::updateTimestamp() passed the data to the inner handler without marshalling it. StrictSessionHandler::updateTimestamp() then called write() with this data. FrameworkBundle's session.handler.native and session.handler.native_file services use StrictSessionHandler, and so do file:// DSNs. PHP calls updateTimestamp() instead of write()…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150267",
+    "published": "2026-12-16T09:17:54.347Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "MongoDB",
+      "Redis"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
   },
   "CVE-2026-150269": {
     "id": "CVE-2026-150269",
@@ -11639,6 +12152,36 @@
       "new"
     ]
   },
+  "CVE-2026-151446": {
+    "id": "CVE-2026-151446",
+    "kind": "vulnerability",
+    "title": "CVE-2026-151446: Missing Critical Step in Authentication vulnerability in elixir-ecto postgrex allows an attacker in the network path to impersonate a PostgreSQL server to a client that sets channel_…",
+    "summary": "Missing Critical Step in Authentication vulnerability in elixir-ecto postgrex allows an attacker in the network path to impersonate a PostgreSQL server to a client that sets channel_binding: :require. When the server sends AuthenticationOk, Postgrex.Protocol.auth_recv/3 in lib/postgrex/protocol.ex checks only that the client selected SCRAM-SHA-256-PLUS. It does not check that the server sent AuthenticationSASLFinal and that Postgrex.SCRAM.verify_server/3 accepted the server signature. A server that answers the client final message with AuthenticationOk completes the handshake without proof th…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151446",
+    "published": "2026-12-16T04:17:49.360Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "PostgreSQL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.3,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-151499": {
     "id": "CVE-2026-151499",
     "kind": "vulnerability",
@@ -11969,6 +12512,36 @@
       "new"
     ]
   },
+  "CVE-2026-151726": {
+    "id": "CVE-2026-151726",
+    "kind": "vulnerability",
+    "title": "CVE-2026-151726: PdoSessionHandler accepts a database URL, like the DATABASE_URL that Doctrine DBAL uses, and turns it into a PDO DSN. For PostgreSQL, it ignored the query string of the URL. The sslm…",
+    "summary": "PdoSessionHandler accepts a database URL, like the DATABASE_URL that Doctrine DBAL uses, and turns it into a PDO DSN. For PostgreSQL, it ignored the query string of the URL. The sslmode, sslrootcert, sslcert, sslkey, sslcrl and gssencmode options were then dropped silently. For example, pgsql://app:secret@db.example/app?sslmode=verify-full&sslrootcert=/etc/ca.pem became pgsql:host=db.example;dbname=app;. libpq then used its default mode, prefer. In this mode, libpq doesn't verify the certificate of the server, and connects without TLS when the server refuses TLS. An attacker on the network pa…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151726",
+    "published": "2026-12-16T09:17:58.790Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "PostgreSQL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.2,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-151788": {
     "id": "CVE-2026-151788",
     "kind": "vulnerability",
@@ -12235,6 +12808,219 @@
     "incident": false,
     "firstSeen": "2026-12-16T00:12:31.320Z",
     "changedAt": "2026-12-16T00:12:31.320Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-152713": {
+    "id": "CVE-2026-152713",
+    "kind": "vulnerability",
+    "title": "CVE-2026-152713: Malformed UTF-8 in the text of an event can make the pages that render its .ics link end with a fatal error. 74 consecutive UTF-8 continuation bytes (0x80 to 0xBF) in the title, desc…",
+    "summary": "Malformed UTF-8 in the text of an event can make the pages that render its .ics link end with a fatal error. 74 consecutive UTF-8 continuation bytes (0x80 to 0xBF) in the title, description, location, URL or reminder description are enough. Each render then uses the whole memory_limit and about 3 seconds of CPU. When the text is stored, the page stays broken for every visitor until the event is fixed. IcsBuilder::fold() cuts the long lines of an ICS file with mb_strcut(). In a run of 74 or more continuation bytes, mb_strcut() returns an empty chunk. The loop then never advanced, and appended…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152713",
+    "published": "2026-12-16T11:17:56.353Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases",
+      "ot-ics"
+    ],
+    "terms": [
+      "ICS",
+      "MySQL",
+      "PostgreSQL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-152720": {
+    "id": "CVE-2026-152720",
+    "kind": "vulnerability",
+    "title": "CVE-2026-152720: The JavaScript URL generator of symfony/ux-router puts the values of host parameters into the generated URL without checking them. The requirement of a host parameter, [^.]+ by defau…",
+    "summary": "The JavaScript URL generator of symfony/ux-router puts the values of host parameters into the generated URL without checking them. The requirement of a host parameter, [^.]+ by default, accepts characters like /, #, ? and @. With the host {tenant}.example.com, the value evil．example# gives //evil．example#.example.com/, which browsers send to evil.example. Unicode full stops like ． and 。 work too, since IDNA maps them to .. Applications are exposed when untrusted values reach the host parameters of path() or url(), for example when they pass the query string of the page. A link or a redirect t…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152720",
+    "published": "2026-12-16T11:17:57.407Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-152721": {
+    "id": "CVE-2026-152721",
+    "kind": "vulnerability",
+    "title": "CVE-2026-152721: The JavaScript URL generator of symfony/ux-router can return a path that starts with //, which browsers read as a URL to another host. This happens on a route that starts with a para…",
+    "summary": "The JavaScript URL generator of symfony/ux-router can return a path that starts with //, which browsers read as a URL to another host. This happens on a route that starts with a parameter whose requirement accepts /, like /{path} with .+: path('app_page', {path: '/evil.example'}) => //evil.example Applications are exposed when untrusted values reach these parameters, for example when they pass the query string of the page to path() or url(). A link or a redirect then goes to a host that the attacker chooses. A fetch() of the generated path also sends the request to that host. The generator no…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152721",
+    "published": "2026-12-16T11:17:57.567Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-152729": {
+    "id": "CVE-2026-152729",
+    "kind": "vulnerability",
+    "title": "CVE-2026-152729: The fix for CVE-2026-55877 (GHSA-6v8j-33hc-mv84) sanitizes the SVG of icons before they are rendered inline. An icon file can declare entities in its DOCTYPE. The sanitizer checked a…",
+    "summary": "The fix for CVE-2026-55877 (GHSA-6v8j-33hc-mv84) sanitizes the SVG of icons before they are rendered inline. An icon file can declare entities in its DOCTYPE. The sanitizer checked attribute values with these entities replaced, but wrote their references out as they were. Browsers then read the references with the entities of HTML. This bypasses the href check of the sanitizer added for CVE-2026-55877. For example, the sanitizer checked the link of this file as the relative URL javascriptalert(1), while browsers read it as javascript:alert(1): ]> The script runs when a visitor clicks the icon…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152729",
+    "published": "2026-12-16T11:17:58.727Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-152730": {
+    "id": "CVE-2026-152730",
+    "kind": "vulnerability",
+    "title": "CVE-2026-152730: The fix for CVE-2026-55877 (GHSA-6v8j-33hc-mv84) sanitizes the SVG of icons before they are rendered inline. The sanitizer removed a list of dangerous elements, like or , and kept an…",
+    "summary": "The fix for CVE-2026-55877 (GHSA-6v8j-33hc-mv84) sanitizes the SVG of icons before they are rendered inline. The sanitizer removed a list of dangerous elements, like or , and kept any other element. Elements like , or do nothing inside SVG, but some pages turn them into HTML elements. This bypasses the sanitizer added for CVE-2026-55877 in three ways: - When Idiomorph morphs a page, it recreates some elements with document.createElement(), which gives HTML elements. This happens to an element that contains an id that is also in the old content. LiveComponent morphs components this way on re-r…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152730",
+    "published": "2026-12-16T11:17:58.940Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.3,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-152733": {
+    "id": "CVE-2026-152733",
+    "kind": "vulnerability",
+    "title": "CVE-2026-152733: When a LiveAction or a LiveListener returns a redirect, the JavaScript controller of symfony/ux-live-component navigates to its Location header. It didn't check the scheme of that UR…",
+    "summary": "When a LiveAction or a LiveListener returns a redirect, the JavaScript controller of symfony/ux-live-component navigates to its Location header. It didn't check the scheme of that URL, so a javascript: URL ran in the page. A browser refuses such a URL in the Location header of a real redirect. Here, the controller does the navigation in JavaScript, so the script runs. Applications are affected when a live action redirects to a URL that a user can influence, for example return $this->redirect($this->returnUrl) with a writable or URL-bound LiveProp. In a classic controller, this is an open redi…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152733",
+    "published": "2026-12-16T11:17:59.400Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.3,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-152734": {
+    "id": "CVE-2026-152734",
+    "kind": "vulnerability",
+    "title": "CVE-2026-152734: When the response to a live request isn't a component, LiveComponent shows its body in an error modal. This modal is enabled by default, also in production. The modal wrote the body…",
+    "summary": "When the response to a live request isn't a component, LiveComponent shows its body in an error modal. This modal is enabled by default, also in production. The modal wrote the body in an iframe that has the origin of the page. It parsed the body as HTML whatever the Content-Type of the response was. A browser displays a text/plain or JSON response, or an attachment, as text. The modal parsed them as HTML instead, and their scripts could reach the page through parent. An attacker can then run JavaScript in the session of another user. The application must answer a live request with such a res…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152734",
+    "published": "2026-12-16T11:17:59.577Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.3,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
     "changes": [
       "new"
     ]
@@ -12647,6 +13433,36 @@
     "incident": false,
     "firstSeen": "2026-12-16T00:12:31.320Z",
     "changedAt": "2026-12-16T00:12:31.320Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-154170": {
+    "id": "CVE-2026-154170",
+    "kind": "vulnerability",
+    "title": "CVE-2026-154170: MDXEditor before 4.6.3 contains a stored cross-site scripting vulnerability in GenericHTMLNode.createDOM() and the image plugin, which copy markdown HTML attributes onto live DOM ele…",
+    "summary": "MDXEditor before 4.6.3 contains a stored cross-site scripting vulnerability in GenericHTMLNode.createDOM() and the image plugin, which copy markdown HTML attributes onto live DOM elements unfiltered. Attackers can author markdown with event handlers like ontoggle or javascript: iframe URLs to execute JavaScript in any viewer's browser session, even in readOnly mode.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154170",
+    "published": "2026-12-16T14:20:12.927Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
     "changes": [
       "new"
     ]
@@ -14898,6 +15714,36 @@
       "new"
     ]
   },
+  "news:17e453f485668eb0": {
+    "id": "news:17e453f485668eb0",
+    "kind": "incident",
+    "title": "Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts",
+    "summary": "27 workflows pushed to nine Redis repos on Dec 14, 26 of them secret-dumping. Two added a job in an unprotected environment that signs packages.redis.io.",
+    "url": "https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline",
+    "published": "2026-12-16T12:17:24.000Z",
+    "sources": [
+      "feed:stepsecurity"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "Redis"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:18f3fa938b122eb4": {
     "id": "news:18f3fa938b122eb4",
     "kind": "incident",
@@ -14991,6 +15837,36 @@
       "new"
     ],
     "affected": []
+  },
+  "news:1a3987d3170d0e79": {
+    "id": "news:1a3987d3170d0e79",
+    "kind": "incident",
+    "title": "Break the Identity Chain: Stop AI-Powered Attacks That Move Across People, Workloads, and AI Agents",
+    "summary": "Attackers use each credential they steal to get the next one, moving between people, service accounts, and AI agents, and AI is making that faster. Wiz shows teams where those identity paths lead so they can close them before an attacker does, and catch the ones already in use.",
+    "url": "https://www.wiz.io/blog/break-the-identity-chain",
+    "published": "2026-12-16T13:00:00.000Z",
+    "sources": [
+      "feed:wiz"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "AI agent"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
   },
   "news:25e42b71c0b7199f": {
     "id": "news:25e42b71c0b7199f",
@@ -15850,6 +16726,36 @@
       "new"
     ]
   },
+  "news:689f4169155276fc": {
+    "id": "news:689f4169155276fc",
+    "kind": "incident",
+    "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+    "summary": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .",
+    "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+    "published": "2026-12-16T13:00:23.000Z",
+    "sources": [
+      "feed:securityweek"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "AI agent"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:6984242d39266673": {
     "id": "news:6984242d39266673",
     "kind": "incident",
@@ -16493,6 +17399,38 @@
       "new"
     ]
   },
+  "news:9e70547535820d41": {
+    "id": "news:9e70547535820d41",
+    "kind": "incident",
+    "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+    "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
+    "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+    "published": "2026-12-16T14:22:28.000Z",
+    "sources": [
+      "feed:securityweek"
+    ],
+    "areas": [
+      "perimeter"
+    ],
+    "terms": [
+      "FortiWeb"
+    ],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-142383"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:9ee78765ea097811": {
     "id": "news:9ee78765ea097811",
     "kind": "incident",
@@ -16579,6 +17517,38 @@
     "incident": false,
     "firstSeen": "2026-12-16T00:12:31.320Z",
     "changedAt": "2026-12-16T00:12:31.320Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:a6104bf17dad1e9d": {
+    "id": "news:a6104bf17dad1e9d",
+    "kind": "incident",
+    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+    "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+    "published": "2026-12-15T16:18:25.000Z",
+    "sources": [
+      "feed:bleepingcomputer"
+    ],
+    "areas": [
+      "azure-databricks",
+      "dev-tooling"
+    ],
+    "terms": [
+      "Harbor",
+      "Microsoft 365"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
     "changes": [
       "new"
     ]
@@ -17401,6 +18371,38 @@
     ],
     "affected": []
   },
+  "news:fa091177deb3fc21": {
+    "id": "news:fa091177deb3fc21",
+    "kind": "incident",
+    "title": "What’s new with Workflows: Governed AI Remediation, Deeper Context, and Full Run Visibility",
+    "summary": "How new remediation templates, Atlassian MCP context, Action Templates, and end-to-end Run History help security teams match the pace of AI-driven threats and rapid development",
+    "url": "https://www.wiz.io/blog/wiz-workflows-security-automation",
+    "published": "2026-12-16T13:00:00.000Z",
+    "sources": [
+      "feed:wiz"
+    ],
+    "areas": [
+      "dev-tooling",
+      "python-ml-agents"
+    ],
+    "terms": [
+      "Atlassian",
+      "MCP"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:faeeae3eac7ab1de": {
     "id": "news:faeeae3eac7ab1de",
     "kind": "incident",
@@ -17460,6 +18462,38 @@
     "incident": false,
     "firstSeen": "2026-12-14T20:41:17.572Z",
     "changedAt": "2026-12-14T20:41:17.572Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:ff658713e8267029": {
+    "id": "news:ff658713e8267029",
+    "kind": "incident",
+    "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+    "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+    "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+    "published": "2026-12-16T11:18:31.000Z",
+    "sources": [
+      "feed:securityweek"
+    ],
+    "areas": [
+      "sap"
+    ],
+    "terms": [
+      "SAP NetWeaver"
+    ],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-120017"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-16T15:17:31.362Z",
     "changes": [
       "new"
     ]
