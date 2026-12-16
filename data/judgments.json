@@ -682,6 +682,68 @@
       "summary": "Grafana OSS and Enterprise expose full download URLs of startup-installed plugins (preinstall, GF_INSTALL_PLUGINS) in frontend settings to unauthenticated users, leaking embedded credentials such as b"
     }
   },
+  "CVE-2026-113467": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:26.869Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Incorrect authorization in Apache Grails GORM DISCRIMINATOR multi-tenancy (7.0.0-7.0.17, 7.1.0-RC1-7.1.7, 7.2.0-7.2.4, 8.0.0-M1-8.0.0) lets a remote attacker read other tenants' data and create or mov"
+    }
+  },
+  "CVE-2026-113635": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:26.837Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "unclear",
+      "products": [
+        "java-jvm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-113635: Apache Grails GORM DISCRIMINATOR multi-tenancy allows unauthenticated tenant isolation bypass, enabling record creation in any tenant, and cross-tenant reads in some datastores."
+    }
+  },
+  "CVE-2026-113636": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:27.565Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mongodb",
+        "java-jvm",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Apache Grails 7.0.x through 8.0.0 GORM DISCRIMINATOR multi-tenancy id lookups allow a tenant user to read, and in some cases change or delete, other tenants' instances (MongoDB and in-memory datastore"
+    }
+  },
   "CVE-2026-113777": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:34:51.099Z",
@@ -721,6 +783,27 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "Apple macOS (Golden Gate 27.3, Sequoia 15.8.4, Tahoe 26.7.4) injection flaw: processing a maliciously crafted file may allow arbitrary JavaScript execution. Fixed in listed versions."
+    }
+  },
+  "CVE-2026-115045": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:02.724Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "tomcat",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "local",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-115045 affects the Apache Tomcat plug-in of Oracle Enterprise Manager for Miscellaneous Plug-ins 24.1.1.0.0. A low-privileged user with logon to the host can take over the plug-in. CVSS 3.1 s"
     }
   },
   "CVE-2026-115487": {
@@ -824,6 +907,26 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "Stored XSS in the Flying Scripts WordPress plugin before 1.2.7: an unescaped setting is printed in inline scripts. Admins can inject JavaScript only on multisite or where unfiltered_html is disabled. "
+    }
+  },
+  "CVE-2026-118580": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:24.667Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "tomcat"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Apache Tomcat improper whitespace neutralization lets LockoutRealm be bypassed (brute-force lockout evasion). Affects 11.0.0-M1–11.0.29, 10.1.0-M1–10.1.62, 9.0.0.M1–9.0.124; fixed in 11.0.30, 10.1.63,"
     }
   },
   "CVE-2026-118950": {
@@ -1108,6 +1211,26 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "Coolify before 4.4.0 omits SSRF protections on outbound GitHub/GitLab requests. A low-privileged user can point a Git source at a public address that redirects to private or loopback targets. CVSS 6.8"
+    }
+  },
+  "CVE-2026-122268": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:15.000Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "postgresql"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "PgCat (PostgreSQL connection pooler) through 1.2.0: a client can leave a backend connection with open transaction/session state, which the next client in the same pool inherits. Fixed in 1.2.1."
     }
   },
   "CVE-2026-123039": {
@@ -1414,6 +1537,27 @@
       "summary": "MongoDB Node.js driver mongodb+srv:// SRV record validation flaw lets a crafted SRV target redirect traffic to an attacker host; TLS verifies against attacker host. Fix: upgrade to v7.8.0."
     }
   },
+  "CVE-2026-127241": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:02.451Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-127241 (CVSS 7.7, high): SolarWinds Observability Kubernetes collector information disclosure. A specific pod configuration can cause the collector's API token to be received by the pod."
+    }
+  },
   "CVE-2026-127317": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:09:42.223Z",
@@ -1433,6 +1577,27 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "CVE-2026-127317 (medium, CVSS 6.4): improper input validation in the Portworx Spec Generator at install.portworx.com lets a crafted install URL add unintended Kubernetes resources to generated manifes"
+    }
+  },
+  "CVE-2026-127471": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:13:59.789Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "tomcat",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVSS 8.8 flaw in the Apache Tomcat plug-in of Oracle Enterprise Manager for Miscellaneous Plug-ins (24.1.1.0.0). A low-privileged remote attacker over HTTP can take over the product."
     }
   },
   "CVE-2026-128114": {
@@ -1698,6 +1863,26 @@
       "summary": "Shortcodes Ultimate WordPress plugin before 7.9.3 fails to enforce its Unsafe Features setting, enabling stored XSS via a shortcode event attribute. Contributor+ users can attack admins via XML-RPC."
     }
   },
+  "CVE-2026-132614": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:26.458Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "tomcat"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Apache Tomcat missing resource release after effective lifetime enables DoS via connection exhaustion when HTTP/2 sendfile is used. Affects 11.0.0-M1 to 11.0.29, 10.1.0-M1 to 10.1.62, 9.0.19 to 9.0.12"
+    }
+  },
   "CVE-2026-133110": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:33:53.472Z",
@@ -1819,6 +2004,26 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "CVE-2026-133570 (CVSS 8.7) in NGINX Gateway Fabric: an authenticated user who can create HTTPRoutes in a shared Gateway's namespace can inject arbitrary NGINX directives via an unvalidated mirror back"
+    }
+  },
+  "CVE-2026-133868": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:28.164Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "tomcat"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Apache Tomcat missing release of memory after effective lifetime (memory leak). Affects 11.0.0-M26 to 11.0.29, 10.1.30 to 10.1.62, 9.0.95 to 9.0.124. Fixed in 11.0.30, 10.1.63, 9.0.125."
     }
   },
   "CVE-2026-133996": {
@@ -2023,6 +2228,26 @@
       "summary": "GitLab EE 19.5 before 19.5.10 and 19.6 before 19.6.3 had improper input validation letting authenticated users use AI models in GitLab Duo Agent Platform sessions not granted to them. Fixed."
     }
   },
+  "CVE-2026-135103": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:03.601Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "tomcat"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Apache Tomcat uncontrolled resource consumption in h2c connection preface parsing enables DoS. Affects 11.0.0-M1 to 11.0.29, 10.1.0-M1 to 10.1.62, 9.0.20 to 9.0.124. Fixed in 11.0.30, 10.1.63, 9.0.125"
+    }
+  },
   "CVE-2026-135218": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:34:35.750Z",
@@ -2061,6 +2286,67 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "AJAX Auth WordPress plugin before 4.6 does not validate the post-login redirect target, allowing open redirects and arbitrary JavaScript execution in freshly authenticated sessions, including administ"
+    }
+  },
+  "CVE-2026-135281": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:27.771Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "tomcat"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Buffer under-read in Apache Tomcat: large non-blocking writes can split response body across requests, causing second-request failure and possible data leakage. Affects 8.5 through 11.0.29 ranges."
+    }
+  },
+  "CVE-2026-135329": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:27.941Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "java-jvm",
+        "tomcat"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "HTTP request smuggling in Apache Tomcat's AJP connector affects 11.0.0-M1 to 11.2.29, 10.1.0-M1 to 10.1.62, 9.0.0.M1 to 9.0.124, and older EOL lines. Fixed in 11.0.30, 10.1.63, 9.0.125."
+    }
+  },
+  "CVE-2026-135413": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:16.169Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mcp"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Okta MCP Server (okta-mcp-server) passes untrusted Okta System Log text (e.g., User-Agent) to an LLM without content boundaries, enabling instruction injection and state-changing actions. Fixed in 1.1"
     }
   },
   "CVE-2026-135499": {
@@ -2124,6 +2410,26 @@
       "summary": "SAP NetWeaver ABAP CCMS Monitoring lacks sufficient authorization checks in certain functions. A low-privileged user can send crafted requests to invoke restricted functionality (CVSS 7.4, high)."
     }
   },
+  "CVE-2026-135902": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:28.559Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "tomcat"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Apache Tomcat authentication bypass when invalidAuthenticationWhenDeny is set on a request filter valve. Affects 11.0.0-M1 to 11.0.29, 10.1.0-M5 to 10.1.62, 9.0.0.M1 to 9.0.124. Fixed in 11.0.30, 10.1"
+    }
+  },
   "CVE-2026-135912": {
     "for": "2026-12-14T20:41:17.572Z",
     "at": "2026-12-14T20:42:20.867Z",
@@ -2143,6 +2449,26 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Apache CXF JMS transport calls StreamMessage.readObject() regardless of allowObjectMessages; with RabbitMQ JMS defaults, message publishers can trigger Java deserialization, possibly RCE."
+    }
+  },
+  "CVE-2026-136450": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:03.749Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "tomcat"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Apache Tomcat WebDAV COPY/MOVE missing checks expose sensitive information in externally accessible files. Affects 11.0.0-M1 to 11.0.29, 10.1.0-M1 to 10.1.62, 9.0.0.M1 to 9.0.124. Fixed in 11.0.30, 10"
     }
   },
   "CVE-2026-136491": {
@@ -2306,6 +2632,26 @@
       "summary": "CVE-2026-136558 (CVSS 9.9, critical): incorrect authorization in Microsoft Azure Kubernetes Service lets an authorized attacker over the network elevate privileges. No exploitation or fix details stat"
     }
   },
+  "CVE-2026-136767": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:30.221Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "tomcat"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-136767: HTTP request smuggling in Apache Tomcat caused by inconsistent handling of bare LF. Affects 11.0.0-M20 to 11.0.29, 10.1.24 to 10.1.62, 9.0.89 to 9.0.124. Fixed in 11.0.30, 10.1.63, 9."
+    }
+  },
   "CVE-2026-136773": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:34:28.216Z",
@@ -2346,6 +2692,26 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "CVSS 9.3 flaw in DANZ Monitoring Fabric (DMF) Analytics Node. An unauthenticated network attacker can abuse the ElasticSearch alert feature to trigger pre-configured Kibana webhooks toward internal or"
+    }
+  },
+  "CVE-2026-136989": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:30.557Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "tomcat"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Apache Tomcat object recycling flaw: closing an HTTP/2 stream during async processing can cause request/response mix-up. Affects 11.0.0-M23 to 11.0.29, 10.1.27 to 10.1.62, 9.0.92 to 9.0.124. Fixed in "
     }
   },
   "CVE-2026-137052": {
@@ -2428,6 +2794,26 @@
       "summary": "CVE-2026-137113 (CVSS 7.4): stored XSS in LimeSurvey 7.10.0–7.14.0 via the LSA survey-archive import and quota views. An authenticated user with Surveys: Create can inject HTML into Question.title."
     }
   },
+  "CVE-2026-137115": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:29.208Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "tomcat"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Apache Tomcat memory-release flaw in async dispatch URL processing affects 11.0.0-M1 to 11.0.29, 10.1.0-M1 to 10.1.62, 9.0.0.M22 to 9.0.124; fixed in 11.0.30, 10.1.63, 9.0.125."
+    }
+  },
   "CVE-2026-137125": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:45:28.132Z",
@@ -2490,6 +2876,26 @@
       "summary": "protobufjs 8.2.0 through 8.7.2: loose UTF-8 decoding via the generic Uint8Array reader can pull 1-3 bytes from the following wire field into a malformed string, causing misdecoding and limited info di"
     }
   },
+  "CVE-2026-137201": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:13.825Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-semver before 5.7.3, 6.3.2 and 7.8.6 has quadratic-time range parsing on long runs of 'v' or '=' characters, causing CPU exhaustion and event-loop blocking (DoS). Patched versions exist."
+    }
+  },
   "CVE-2026-137219": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:44:38.923Z",
@@ -2529,6 +2935,26 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "NGINX Gateway Fabric flaw: an authenticated user who can create AuthenticationFilter resources and Kubernetes Secrets in a namespace can copy those credentials into every Gateway's data-plane pod clus"
+    }
+  },
+  "CVE-2026-137599": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:30.857Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "tomcat"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-137599: inefficient algorithmic complexity when normalizing the context path after AsyncContext.dispatch() in Apache Tomcat can cause DoS. Fixed in 11.0.30, 10.1.63, 9.0.125."
     }
   },
   "CVE-2026-137740": {
@@ -2590,6 +3016,47 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "GitLab CE/EE versions 11.0 through fixed releases (19.4.12, 19.5.10, 19.6.3) had improper input validation letting an authenticated user hide merge request discussions. CVSS 4.3."
+    }
+  },
+  "CVE-2026-137918": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:30.340Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "tomcat",
+        "java-jvm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Apache Tomcat memory-release flaw (missing release of memory after effective lifetime) affecting 11.0.0-M1 to 11.0.29, 10.1.x to 10.1.62, 9.0.x to 9.0.124, 8.5.9 to 8.5.100. Fixed in 11.0.30, 10.1.63,"
+    }
+  },
+  "CVE-2026-138046": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:31.240Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "tomcat"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Apache Tomcat auth bypass: trailing slash on WebDAV PUT/DELETE/PROPPATCH requests evades exact-path and extension constraints. Affects 11.0.1-11.0.29, 10.1.32-10.1.62, 9.0.97-9.0.124. Fixed in 11.0.30"
     }
   },
   "CVE-2026-138267": {
@@ -2671,6 +3138,47 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "CVE-2026-139934: incorrect authorization in Microsoft Azure API Management (APIM Classic) lets unauthenticated remote attackers perform unauthorized admin operations, including secrets management. Lis"
+    }
+  },
+  "CVE-2026-140028": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:31.367Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "tomcat",
+        "java-jvm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "adjacent",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Apache Tomcat cluster communication flaw let unencrypted cluster messages be processed when TLS and multicast membership were configured. Affects 11.0.28-11.0.29, 10.1.62, 9.0.124; fixed in 11.0.30, 1"
+    }
+  },
+  "CVE-2026-140286": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:09.365Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Optional client authentication on an exposed Logstash Beats input (port 5044) lets unauthenticated attackers submit arbitrary events or send malformed or high-volume traffic. Kubernetes appears only a"
     }
   },
   "CVE-2026-140331": {
@@ -3454,6 +3962,27 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "CVSS 5.4 improper access control in Fortinet FortiOS (7.2, 7.4, 7.6.0-7.6.7, 8.0.0) via Global Scope Override in SSL VPN portal JavaScript. Requires victim to visit an attacker-owned server."
+    }
+  },
+  "CVE-2026-142554": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:04.626Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "azure-storage",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "pulpcore Domain API does not mark Azure storage sas_token, connection_string, and token_credential as write-only. Users with permission to view a Domain can read these Azure credentials. CVSS 7.7."
     }
   },
   "CVE-2026-142597": {
@@ -4819,6 +5348,27 @@
       "summary": "Netty HAProxyMessage validates PROXY V1 TCP6 addresses without checking IPv6 zone ids, and the encoder writes CR/LF/space unchanged. Attacker-supplied address data can end the header early and inject "
     }
   },
+  "CVE-2026-147405": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:15.957Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "netty",
+        "java-jvm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Netty SslHandler does not bound the queue of TLS 1.3 KeyUpdate replies; a client sending repeated KeyUpdate(update_requested) without reading causes unbounded queued output, enabling memory exhaustion"
+    }
+  },
   "CVE-2026-147406": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:34:37.996Z",
@@ -4837,6 +5387,67 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Netty's kqueue native transport fails to detect a TCP RST sent after a peer half-closes a channel with ALLOW_HALF_CLOSURE enabled, so the channel is never closed or reported. CVSS 7.5."
+    }
+  },
+  "CVE-2026-147407": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:05.798Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "netty"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Netty's PemReader ignores OpenSSL TRUSTED CERTIFICATE trust settings, so certificates marked rejected or trusted only for other purposes become unconditional trust anchors. CVSS 7.4. Text truncated."
+    }
+  },
+  "CVE-2026-147409": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:13.497Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "netty"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-147409: race conditions in Netty's AdaptivePoolingAllocator (netty-buffer) can let a pooled buffer overrun its allocated range. Rated high (CVSS 7). No fix details in the text."
+    }
+  },
+  "CVE-2026-147410": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:04.486Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "netty",
+        "java-jvm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Netty kqueue transport on macOS: a client TCP reset before accept causes setsockopt EINVAL, an uncaught ChannelException, and an unclosed accepted fd left in CLOSE_WAIT. CVSS 7.5."
     }
   },
   "CVE-2026-147411": {
@@ -4899,6 +5510,26 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Netty HTTP/3 QPACK encoder: a remote peer advertising a very large SETTINGS_QPACK_MAX_TABLE_CAPACITY can cause excessive CPU consumption. CVSS 5.3 (medium). Fix status not stated in text."
+    }
+  },
+  "CVE-2026-147416": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:15.501Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "netty"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Netty AbstractByteBuf.toString(index, length, charset) lacks bounds checks against buffer capacity. For array-backed buffers, out-of-range reads return bytes from neighbouring pooled buffers. CVSS 5.9"
     }
   },
   "CVE-2026-147418": {
@@ -6306,6 +6937,46 @@
       "summary": "Sudo 1.9.8 through 1.9.17p2 sudo_logsrvd has a NULL pointer dereference. Unauthenticated remote attackers can crash the log server via crafted RestartMessage and ExitMessage, blocking sudo clients. CV"
     }
   },
+  "CVE-2026-149849": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:06.315Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "privilege-escalation",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-149849 in TYPO3 CMS: the HTTP_TYPO3_CONTEXT env fallback lets a client switch requests to Development context, treating backend admins as maintainers and skipping sudo mode checks. Needs a va"
+    }
+  },
+  "CVE-2026-149893": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:21.350Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Stored XSS in a CMS page module's headline overview: headline markup escaped in the frontend executes in the backend. Requires a backend user with content-edit permission. CVSS 5.1."
+    }
+  },
   "CVE-2026-149921": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:34:18.149Z",
@@ -6508,6 +7179,27 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "Laravel-S (PHP) 3.7.22-3.7.45 and 3.8.0-3.8.10 fail to escape metric label values in Exporter::render(). Unauthenticated requests to unrouted paths can forge Prometheus labels or break scrape parsing."
+    }
+  },
+  "CVE-2026-150269": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:07.360Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "postgresql",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "PgCat through 1.2.1 allocates memory from a client-declared PostgreSQL message length before the body arrives. An authenticated remote client can exhaust memory and kill sessions. Fixed in 1.2.2."
     }
   },
   "CVE-2026-150301": {
@@ -6901,6 +7593,46 @@
       "summary": "Local privilege escalation in rancher-desktop up to 1.24.0 via the sudoersFile function in the Lima backend (pkg/rancher-desktop/backend/lima.ts). Exploit is public. Fixed in 1.25.0."
     }
   },
+  "CVE-2026-150916": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:17.695Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-150916: stored/reflected XSS (CWE-79) in Rustaurius Order Tracking plugin, versions before 3.8.0. CVSS 5.3. Not related to any watchlist product."
+    }
+  },
+  "CVE-2026-150917": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:19.000Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVSS 5.3 stored/basic XSS (script-tag neutralization flaw) in Rustaurius Ultimate FAQ WordPress plugin (ultimate-faqs) before 2.8.0. Not a listed watchlist product."
+    }
+  },
   "CVE-2026-151147": {
     "for": "2026-12-14T05:54:17.078Z",
     "at": "2026-12-14T05:55:21.368Z",
@@ -6960,6 +7692,27 @@
       "fixAvailable": "no",
       "injectionSuspected": false,
       "summary": "CVE-2026-151245: integer overflow in fused_moe_int8_impl (CPU int8 MoE kernel) in vLLM up to 0.35.0. Remote exploitation possible, public exploit exists. Fix PR pending acceptance."
+    }
+  },
+  "CVE-2026-151409": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:16.789Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "safe-json-to-csv before 1.0.8 (Node.js) fails to fully neutralize formula elements in CSV/XLSX output (CWE-1236). Escaping is off unless sanitize:true is set. Fixed in 1.0.8."
     }
   },
   "CVE-2026-151419": {
@@ -7208,6 +7961,26 @@
       "summary": "XWiki Pro Macros (not default in XWiki Standard) has unescaped color parameter in Button macro allowing guest RCE and stored XSS. Patched in 1.31.3. CVSS 9.3."
     }
   },
+  "CVE-2026-151669": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:14.003Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-151669 in Mailgoose's inbound SMTP receiver: unauthenticated clients can send messages to arbitrary recipients, storing copies in Redis without limits and exhausting memory (DoS). Fixed in 1."
+    }
+  },
   "CVE-2026-151788": {
     "for": "2026-12-14T20:41:17.572Z",
     "at": "2026-12-14T20:42:25.739Z",
@@ -7288,6 +8061,375 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "AxoSyslog 4.7.1 to before 4.31.0 has an out-of-bounds read in the opentelemetry() destination. Leaked process memory is sent to the OTLP server. A remote sender to a default unauthenticated source can"
+    }
+  },
+  "CVE-2026-152138": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:23.686Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "TYPO3 DataTargetXMLStream does not encode exported record content in the backend export response. A backend user who can edit exported records can inject HTML/JavaScript that runs for users who run th"
+    }
+  },
+  "CVE-2026-152623": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:18.883Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "ollama",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "AudioMuse-AI 3.7.0 before 3.8.1 has an SSRF flaw: authenticated users can make server-side POST requests via the ollama_server_url parameter, bypassing validate_ai_config() to reach loopback or privat"
+    }
+  },
+  "CVE-2026-152624": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:23.488Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "local",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "RustyFiles before 1.1.6 has a TOCTOU symlink-following flaw in rf-archive editing. Local attackers with write access to an archive's directory can plant a symlink at the predictable .part path, so rew"
+    }
+  },
+  "CVE-2026-152640": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:21.483Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-152640: stored XSS in Twenty CRM 2.28.0 to before 2.65.0 via the Advanced Text Editor HTML block. Authenticated Members can run JavaScript in other users' sessions. Fixed in 2.65.0."
+    }
+  },
+  "CVE-2026-152663": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:13.169Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes",
+        "java-jvm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "adjacent",
+      "authRequired": "none",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "JGroups KUBE_PING falls back to an insecure trust manager when the configured Kubernetes CA certificate is missing, empty, or unreadable, allowing a cluster-adjacent or on-path attacker to intercept K"
+    }
+  },
+  "CVE-2026-152868": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:13:59.463Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-152868: MJML through 5.4.1 has a ReDoS in buildFontsTags(). Unescaped mj-font name attributes are interpolated into regexes, so crafted templates can block the Node.js event loop."
+    }
+  },
+  "CVE-2026-152879": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:19.024Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes",
+        "prometheus"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Kite through 0.21.0 has a missing authorization flaw in the GetResourceUsageHistory handler. Authenticated low-privilege users can query the resource-usage-history endpoint and read node and cluster C"
+    }
+  },
+  "CVE-2026-152885": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:23.249Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "unclear",
+      "products": [
+        "gitlab",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Tracecat through 1.5.3 has an SSRF in GitLabWorkspaceSyncTransport, which bypasses egress policy. Org admins with org:settings:update can reach loopback/metadata hosts and read partial responses via e"
+    }
+  },
+  "CVE-2026-152921": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:18.611Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Reflected XSS in GetSimpleCMS-CE 3.3.19.1 before 3.3.23 via the func parameter in filebrowser.php and imagebrowser.php; exploitable via crafted links against logged-in admins. CVSS 5.3."
+    }
+  },
+  "CVE-2026-152936": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:08.148Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "atlassian",
+        "mcp"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "mcp-atlassian before 0.24.8 lets attackers exhaust shared worker threads on SSE and streamable-http transports via slow requests to attacker-controlled Jira/Confluence sites in X-Atlassian-*-Url heade"
+    }
+  },
+  "CVE-2026-152947": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:09.729Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mcp",
+        "atlassian"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "mcp-atlassian before 0.24.5 fails to bind Jira attachment downloads and TLS settings to the configured Atlassian origin on SSE and streamable-http transports, enabling SSRF to private hosts and respon"
+    }
+  },
+  "CVE-2026-152949": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:13:59.221Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mcp",
+        "atlassian"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "mcp-atlassian before 0.24.5 has path traversal: caller-supplied IDs in Atlassian API paths bypass JIRA_PROJECTS_FILTER and CONFLUENCE_SPACES_FILTER, enabling read (and write, if enabled) of disallowed"
+    }
+  },
+  "CVE-2026-152960": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:20.613Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "atlassian",
+        "mcp"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "mcp-atlassian before 0.24.1 has a reflected XSS in scripts/oauth_authorize.py via an unescaped error parameter. Attackers can use a crafted /callback link to run JavaScript and read OAuth authorizatio"
+    }
+  },
+  "CVE-2026-152962": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:13:59.335Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mcp",
+        "atlassian"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "mcp-atlassian before 0.24.1 reuses Atlassian sessions for off-origin Jira/Confluence attachment URLs and keeps secret headers across cross-origin redirects, enabling Authorization or header capture. C"
+    }
+  },
+  "CVE-2026-153070": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:11.544Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Cyberwatch Vulnerability Manager and Compliance Manager 12.4.0 before 15.7.0: nginx config gap lets unauthenticated attackers view the Sidekiq Web UI dashboard via /admin/sidekiq. CVSS 6.9."
+    }
+  },
+  "CVE-2026-153079": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:23.592Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Stored XSS via javascript: Markdown links in asset comments of Cyberwatch Vulnerability/Compliance Manager 13.0.0 before 16.2.0. Authenticated users can target others who click the link. Fixed in 16.2"
+    }
+  },
+  "CVE-2026-153082": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:02.774Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "local",
+      "authRequired": "low",
+      "impact": "privilege-escalation",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Cyberwatch Vulnerability/Compliance Manager 11.0.2 before 16.3.0: uncontrolled search path in optional Linux scans lets a local unprivileged user run code as root via a Python module in /tmp."
+    }
+  },
+  "CVE-2026-153086": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:11.699Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Cyberwatch Vulnerability Manager and Compliance Manager 15.8.0 to before 16.3.0 expose decrypted Kubeconfig credentials via the edit page to remote authenticated users. Fixed in 16.3.0."
     }
   },
   "CVE-2026-18407": {
@@ -7985,6 +9127,26 @@
       "summary": "CVE-2026-77624 (CVSS 9.3) in Kargo: generic resource POST/PUT endpoints check only coarse create/update permission, then write Kubernetes RBAC using the server's privileged identity, enabling escalati"
     }
   },
+  "CVE-2026-77629": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:02.601Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "rust"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Multi-Key (Rust multikey/nonce spec implementation) silently falls back to legacy unauthenticated ChaCha20 when authenticated decryption fails. An attacker altering ciphertext can get unauthenticated "
+    }
+  },
   "CVE-2026-77631": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:09:10.089Z",
@@ -8506,6 +9668,47 @@
       "summary": "GitLab EE 17.4 to before 19.4.12, 19.5 before 19.5.10, 19.6 before 19.6.3: incorrect authorization let an authenticated user tamper with pipeline execution policy jobs. Remediated; CVSS 5.4."
     }
   },
+  "CVE-2026-93663": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:33.276Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mongodb",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "NoSQL operator injection in Apache Grails GORM MongoDB query handling (7.0.0-7.0.16, 7.1.0-RC1-7.1.6, 7.2.0-7.2.3, 8.0.0-M1-M6) lets unauthenticated remote attackers alter queries, bypass auth lookups"
+    }
+  },
+  "CVE-2026-94232": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:31.858Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "tomcat"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Improper input validation in Apache Tomcat; incomplete fix for CVE-2026-65637 affects 11.0.25-11.0.29, 10.1.58-10.1.62, 9.0.121-9.0.124. Fixed in 11.0.30, 10.1.63, 9.0.125."
+    }
+  },
   "CVE-2026-96632": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:34:21.783Z",
@@ -8544,6 +9747,27 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Microsoft Threat Intelligence reports a ClickFix campaign targeting crypto users. It deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The agent is not named"
+    }
+  },
+  "news:06cf8b1661f2abef": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:33.186Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "siemens",
+        "ot-ics"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CISA ICS advisory: multiple vulnerabilities in WIBU CodeMeter Runtime affect Siemens industrial products including SIMATIC PCS neo V5.0 and V6.0. Siemens released fixed versions and recommends updatin"
     }
   },
   "news:07e61eedff2749e5": {
@@ -8589,6 +9813,27 @@
       "summary": "Wiz announces Supply Chain Gateway, which blocks malicious npm and PyPI packages at install time using customer policies and Wiz threat intelligence, citing risks from AI coding agents installing pack"
     }
   },
+  "news:0c33a8c032bdd530": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:33.961Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "ot-ics",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CISA ICS advisory: Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid and BESS products are affected by critical CVE-2026-127148 in the CODESYS Control runtime (PLC2Shell), allowing unauthent"
+    }
+  },
   "news:0cba0062afc12be1": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:45:51.543Z",
@@ -8609,6 +9854,26 @@
       "summary": "AWS bulletin 2026-214-AWS on CVE-2026-150127: crafted QUIC frames in s2n-quic's frame reassembler let a remote unauthenticated actor exhaust memory and CPU, causing DoS. Versions below v1.93.0 affecte"
     }
   },
+  "news:0f059c5940b0507f": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:34.916Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "siemens"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Multiple vulnerabilities in Siemens Polarion before V2512 (affected V2506 builds) could allow data extraction, denial of service, or arbitrary code execution. CVSS 8.8. Siemens released fixed versions"
+    }
+  },
   "news:105badaa2684de7f": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:45:51.662Z",
@@ -8627,6 +9892,47 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "AWS bulletin 2026-213-AWS (CVE-2026-149916): s2n-quic builds with the FIPS TLS provider can let a remote unauthenticated peer make servers drop all QUIC connections until restart. Clients can fail aft"
+    }
+  },
+  "news:15841267b05ea885": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:35.353Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "aws"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-151630: AWS Amplify CLI 14.4.0 to before 14.6.0 Gen1-to-Gen2 storage migration generator drops per-user scoping, letting authenticated users access other users' private and protected files."
+    }
+  },
+  "news:18f3fa938b122eb4": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:34.353Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "siemens",
+        "ot-ics"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CISA ICS advisory: Siemens SIMATIC S7-1500 PLC integrated web server has multiple flaws allowing remote attackers to keep unauthorized session access and perform CSRF-based PLC variable writes. Fixes "
     }
   },
   "news:19366280e9c23733": {
@@ -8669,6 +9975,67 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "HashiCorp bulletin HCSEC-2026-64: unauthorized access to the HCP Terraform environment affected a small subset of customers, who were notified directly. HCP Terraform is suspended during ongoing harde"
+    }
+  },
+  "news:25e42b71c0b7199f": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:37.686Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "attack-technique",
+      "exploitation": "in-the-wild",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Hostile Harbor phishing kit automated over 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in 18 seconds. No listed watchlist product is involved."
+    }
+  },
+  "news:2916dbe0d88fe8ad": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:35.805Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "siemens",
+        "ot-ics"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Siemens SICAM FCM Configurator (all versions) has a directory path traversal flaw (CVE-2026-121879, CVSS v3 9.8) allowing local file overwrite that can lead to code execution. Fixes being prepared."
+    }
+  },
+  "news:2946a1e78d51c750": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:36.863Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "siemens"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Siemens debsbom versions below 0.11.0 have an improper checksum verification flaw in their download function (CVE-2026-137897), allowing modified source files to go undetected. Siemens released a fix."
     }
   },
   "news:29e0e30993a07abe": {
@@ -8731,6 +10098,28 @@
       "summary": "Changelog podcast episode with Socket CTO Ahmad Nassri on AI-driven development, package registry security, and software supply chain attacks. No specific vulnerability or product named."
     }
   },
+  "news:395dcdbbc0cd1e8c": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:38.040Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "github-actions",
+        "kubernetes",
+        "other"
+      ],
+      "eventType": "supply-chain-compromise",
+      "exploitation": "in-the-wild",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Malicious commits to the Bex AI-native deployment platform bypassed secret masking, exfiltrating cloud and Kubernetes credentials through public GitHub Actions logs."
+    }
+  },
   "news:3ba14549ed4a4b30": {
     "for": "2026-12-15T09:15:09.623Z",
     "at": "2026-12-15T09:16:22.849Z",
@@ -8749,6 +10138,88 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "AWS bulletin 2026-216 covers CVE-2026-150126, -150290 and -150291 in AWS Defect Detection Edge CV Portal. An authenticated remote user could bypass authorization to access S3 objects. Fixed in later c"
+    }
+  },
+  "news:3eb288921fb93d51": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:38.043Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes",
+        "etcd"
+      ],
+      "eventType": "other",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Kubernetes and etcd maintainers warn that website sorona.xyz posed as a vulnerability disclosure channel with a bug bounty for their products. Authorized reporting paths are listed; the site was asked"
+    }
+  },
+  "news:406a28ee25bd0d39": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:40.142Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "aws"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "privilege-escalation",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "AWS bulletin 2026-217 covers Media Resource Manager versions before 1.0.4: Cognito attribute abuse enabling admin access (CVE-2026-151562) and an API authorizer that skipped Cognito token signature ch"
+    }
+  },
+  "news:42cc723ec040cd5b": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:40.335Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "supply-chain-compromise",
+      "exploitation": "in-the-wild",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "A threat actor used an agentic offensive framework to breach the hosting service an engine manufacturer uses for SerDia updates, reportedly affecting hundreds of organizations. No watchlist product is"
+    }
+  },
+  "news:47c75663e617b521": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:39.003Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "siemens",
+        "ot-ics"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Siemens COMOS (versions below 10.6.2) has multiple heap-based buffer overflows in bundled PDFium, enabling code execution via a crafted PDF. Siemens released a fixed version; CVSS 8.8."
     }
   },
   "news:4815e7ac5f722458": {
@@ -8875,6 +10346,26 @@
       "summary": "Siemens is assessing Java4Shell (CVE-2026-114938) impact on Industrial Edge Management Pro/Virtual. Exposure requires a vulnerable JVM, specific x86-64 AVX-512 VBMI hardware, and untrusted Base64 deco"
     }
   },
+  "news:4d323351d19113be": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:39.925Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "aws"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "local",
+      "authRequired": "low",
+      "impact": "privilege-escalation",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-151629: AWS CLI v2 update command on Windows could execute a crafted file in the current directory with the user's privileges, possibly Administrator. Affects >=2.36.0 and <2.39.1."
+    }
+  },
   "news:4e8a3ddc18662173": {
     "for": "2026-12-15T09:15:09.623Z",
     "at": "2026-12-15T09:16:24.273Z",
@@ -8895,6 +10386,48 @@
       "summary": "Official Mailbird email client installer and update packages for Windows were modified in a supply-chain attack to deliver malware giving attackers access to affected Windows systems."
     }
   },
+  "news:4f1c45d88387d2b5": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:40.154Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "siemens",
+        "ot-ics"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Siemens Building X Access Android/iOS app has multiple OAuth authorization handling flaws allowing access token theft and unauthorized access. Fixed versions released (Android <2.3.2 affected)."
+    }
+  },
+  "news:5a5d9de902ce434a": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:43.820Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "unclear",
+      "products": [
+        "ot-ics",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CISA ICS advisory for Malcolm <=26.09.0: ten CVEs including hard-coded credentials, missing authentication, and link resolution flaws. Impact includes unauthorized access, credential exposure, and DoS"
+    }
+  },
   "news:5e4d92ce214906e9": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:45:55.098Z",
@@ -8913,6 +10446,27 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "CVE-2026-146624 in the ssh_keygen PAM module of AWS Research and Engineering Studio before 2026.09 follows symlinks when changing SSH directory ownership, letting an authenticated non-admin user gain "
+    }
+  },
+  "news:5eaf7a8e09ad27ac": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:42.991Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "nodejs",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Schneider Electric advisory on a critical Google Brotli decoder vulnerability (Node2Shell/Brotli2Shell) affecting Node.js and .NET components in its products. Unauthenticated attacker may cause DoS, d"
     }
   },
   "news:5fd8c9572502db9d": {
@@ -8937,6 +10491,26 @@
       "summary": "Trail of Bits shares a patching playbook of plugins for faster build, test, and review of fixes, drawing on 500+ merged fixes to open-source projects such as PHP, Node.js, SQLite, and OpenSSL."
     }
   },
+  "news:65915818ca9e437a": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:42.838Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "terraform"
+      ],
+      "eventType": "vendor-breach",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Article on an HCP Terraform security incident involving federated trust with external CI/CD platforms. Argues credential rotation alone is insufficient; advises investigating, restricting and revoking"
+    }
+  },
   "news:6984242d39266673": {
     "for": "2026-12-12T06:52:21.974Z",
     "at": "2026-12-12T06:55:18.149Z",
@@ -8955,6 +10529,70 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Microsoft blog post says attackers abuse ARTEX, an open-source agentic offensive (AI pentesting) framework used by nation-state and criminal actors. No listed product or vulnerability is named."
+    }
+  },
+  "news:6ad2838a61b8a7c7": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:42.367Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "ot-ics"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CISA ICS advisory: Schneider Electric PowerLogic Engineering Suite (PLES) configuration software has a vulnerability that may expose sensitive data to unauthorized access or modification. Remediations"
+    }
+  },
+  "news:6d8c97960e6b8803": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:44.551Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "github-actions",
+        "github",
+        "kubernetes"
+      ],
+      "eventType": "supply-chain-compromise",
+      "exploitation": "in-the-wild",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Attacker pushed commits to main of bex-co/bex and used its workflows to write production credentials and Kubernetes Secrets into public GitHub Actions logs, via a redactor bypass."
+    }
+  },
+  "news:7390ee2af75f3807": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:44.565Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "siemens",
+        "ot-ics",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "local",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Mitsubishi Electric GX Works3 has a Block Password security bypass (CVE-2026-128787, CVSS v3 8.8). A local attacker can open project files and view or alter protected control programs."
     }
   },
   "news:75d74e35cefb397d": {
@@ -8997,6 +10635,28 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "GitHub Blog post announcing Copilot Fusion, an agentic coding feature that selects models, workflow, and reasoning effort per turn. Reports a first-place ranking on the Artificial Analysis Coding Agen"
+    }
+  },
+  "news:7dbed0d69c6bc015": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:45.451Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "siemens",
+        "ot-ics",
+        "linux-kernel"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CISA ICS advisory: Siemens SENTRON 7KT PAC1261 Data Manager affected by CVE-2026-98432, a Linux kernel IPv4 TCP use-after-free. Unauthenticated remote attacker may cause DoS or possibly code execution"
     }
   },
   "news:7ffa3c49c5206eaf": {
@@ -9164,6 +10824,27 @@
       "summary": "Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. No listed product or technology is named."
     }
   },
+  "news:96465952a6f12542": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:44.797Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "siemens",
+        "ot-ics"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "adjacent",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Siemens SCALANCE LPE9403 and LPE9423 with firmware ≤ V5.0 have memory corruption flaws (CVE-2026-101197, CVE-2026-101198) allowing unauthenticated adjacent attackers to cause DoS. CVSS 7.1."
+    }
+  },
   "news:9699633d11493413": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:10:01.606Z",
@@ -9208,6 +10889,26 @@
       "summary": "StepSecurity announces Harden-Runner now monitors GitHub Agentic Workflows, showing runtime activity of AI agents on GitHub-hosted, self-hosted and ARC runners. No vulnerability described."
     }
   },
+  "news:9c56a08e09229e56": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:48.059Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "supply-chain-compromise",
+      "exploitation": "in-the-wild",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Supply-chain attack compromised update infrastructure for DEUTZ SerDia engine diagnostic software, delivering infostealer malware to hundreds of organizations. No listed watchlist product is involved."
+    }
+  },
   "news:9ee78765ea097811": {
     "for": "2026-12-11T20:06:09.314Z",
     "at": "2026-12-11T20:10:05.520Z",
@@ -9244,6 +10945,24 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Unit 42 announces two Palo Alto Networks AI security papers accepted to the NeurIPS 2026 main conference, covering model alignment testing and safeguarding AI evaluators. No vulnerability or listed pr"
+    }
+  },
+  "news:a3513b73f0445cf3": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:46.236Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [],
+      "eventType": "other",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "SecurityWeek promotional webinar item on testing and verifying AI agents, covering Legora's SOC 2 and AIUC-1 examination. No vulnerability or specific product is described."
     }
   },
   "news:a89c987fefc2ddfe": {
@@ -9345,6 +11064,27 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "CISA ICS advisory on CEFALY Connected (CVE-2026-3414, CVSS 8.1): hard-coded credentials in a 6-digit Bluetooth pairing scheme let attackers take over connections or impersonate devices. Medical device"
+    }
+  },
+  "news:b4f3e6fd602e0220": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:47.744Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "siemens",
+        "java-jvm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Siemens Private Mendix Platform versions below 2.8.2 are affected by CVE-2026-114938, a heap out-of-bounds write in the OpenJDK HotSpot JVM Base64 decoder that may allow unauthenticated remote code ex"
     }
   },
   "news:b6be99d47d906fc0": {
@@ -9489,6 +11229,27 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Two compromised HashiCorp bot accounts pushed secret-stealing CI workflows to 12 repositories on December 5. The report covers how the attacker adapted after runs were held and how to detect it."
+    }
+  },
+  "news:d3e8fc89418a7eed": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:48.056Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "github",
+        "coding-agents"
+      ],
+      "eventType": "product-news",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "GitHub Blog post on an analysis with Microsoft's AI for Good Lab claiming GitHub Copilot Fusion used about 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. No security issue descr"
     }
   },
   "news:d8a8f5b923b8beef": {
@@ -9638,6 +11399,68 @@
       "summary": "CVE-2026-142466 in Systerel S2OPC (>=1.0.0, <1.7.4): when run as a Discovery Server, RegisterServer2 accepts requests without authentication, allowing forged discovery entries. Fixed in 1.7.4."
     }
   },
+  "news:ec34ea1753415428": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:47.284Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "siemens",
+        "ot-ics"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Siemens SIMATIC S7-1500 PLCs have two vulnerabilities in PUT/GET and BRCV SFB allowing unauthenticated remote attackers to disclose memory or cause DoS. Firmware fixes released; mitigations given."
+    }
+  },
+  "news:eec37f9927c93573": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:48.230Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "siemens",
+        "ot-ics"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Siemens SIMATIC S7-1500 PLCs have two HTTP request smuggling flaws in the integrated web server, exploitable unauthenticated when behind an intermediate HTTP proxy. Siemens released fixed versions."
+    }
+  },
+  "news:f38d0f78e96d94ae": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:50.438Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "aws"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "AWS bulletin 2026-218-AWS: nine authorization, authentication and SSRF issues in Loom for AWS. Version 1.10.3 or later fixes all nine. No exploitation is stated."
+    }
+  },
   "news:f44fa680f5e6413c": {
     "for": "2026-12-12T12:24:53.903Z",
     "at": "2026-12-12T12:46:04.989Z",
@@ -9677,6 +11500,27 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Malicious zotero-mcp-server 0.18.1 and 0.18.2 on PyPI, published via the project's release workflow with valid provenance. A dropper enables remote AppleScript execution on macOS and an implant on Win"
+    }
+  },
+  "news:faeeae3eac7ab1de": {
+    "for": "2026-12-16T00:12:31.320Z",
+    "at": "2026-12-16T00:14:49.066Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "siemens",
+        "ot-ics"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "local",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Siemens Tecnomatix Plant Simulation has two file parsing flaws triggered by opening malicious SPP files, causing crash or possible code execution. Siemens released fixed versions (V2504 below 2504.002"
     }
   },
   "news:fd896d4868bce4f1": {
