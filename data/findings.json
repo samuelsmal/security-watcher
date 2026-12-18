@@ -1,11 +1,41 @@
 {
+  "CVE-2022-51036": {
+    "id": "CVE-2022-51036",
+    "kind": "vulnerability",
+    "title": "CVE-2022-51036: Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a serve…",
+    "summary": "Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authentication. When s_bean is set to ruleFormulaValidate, the script parameter is evaluated as Java code by the formula validation engine. Unauthenticated remote attackers can submit a crafted POST request to execute arbitrary Java code and operating system commands with the privileges of the application server process. Exploitation evidence was first observed by the Shadowserver Fo…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-51036",
+    "published": "2026-12-17T19:17:48.820Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.3,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2023-45648": {
     "id": "CVE-2023-45648",
     "kind": "vulnerability",
     "title": "Apache Tomcat: Apache Tomcat Improper Input Validation Vulnerability",
     "summary": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL i…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
-    "published": "2026-12-16T00:00:00.000Z",
+    "published": "2026-12-16",
     "sources": [
       "kev"
     ],
@@ -25,6 +55,57 @@
     "changedAt": "2026-12-17T10:54:04.596Z",
     "changes": [
       "new"
+    ]
+  },
+  "CVE-2024-37152": {
+    "id": "CVE-2024-37152",
+    "kind": "vulnerability",
+    "title": "Unauthenticated Access to sensitive settings in Argo CD",
+    "summary": "# Summary The CVE allows unauthorized access to the sensitive settings exposed by /api/v1/settings endpoint without authentication. # Details ## **Unauthenticated Access:** ### Endpoint: /api/v1/settings Description: This endpoint is accessible without any form of authentication as expected. All sensitive settings are hidden except `passwordPattern`. Patches A patch for this vulnerability has been released in the following Argo CD versions: v2.11.3 v2.10.12 v2.9.17 # Impact ## Unauthenticated Access: * Type: Unauthorized Information Disclosure. * Affected Parties: All users and administrators…",
+    "url": "https://github.com/advisories/GHSA-87p9-x75h-p4j2",
+    "published": "2024-06-06T21:27:43Z",
+    "sources": [
+      "ghsa"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [],
+    "packages": [
+      "go:github.com/argoproj/argo-cd/v2"
+    ],
+    "aliases": [
+      "GHSA-87p9-x75h-p4j2"
+    ],
+    "affected": [
+      {
+        "ecosystem": "go",
+        "name": "github.com/argoproj/argo-cd/v2",
+        "vulnerable": ">= 2.9.3, < 2.9.17",
+        "patched": "2.9.17"
+      },
+      {
+        "ecosystem": "go",
+        "name": "github.com/argoproj/argo-cd/v2",
+        "vulnerable": ">= 2.10.0, < 2.10.12",
+        "patched": "2.10.12"
+      },
+      {
+        "ecosystem": "go",
+        "name": "github.com/argoproj/argo-cd/v2",
+        "vulnerable": ">= 2.11.0, < 2.11.3",
+        "patched": "2.11.3"
+      }
+    ],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": true,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "kev"
     ]
   },
   "CVE-2024-58411": {
@@ -63,7 +144,7 @@
     "title": "Grafana Grafana: Grafana Cross-Site Scripting and Open Redirect Vulnerability",
     "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes)…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
-    "published": "2026-12-16T00:00:00.000Z",
+    "published": "2026-12-16",
     "sources": [
       "kev"
     ],
@@ -91,7 +172,7 @@
     "title": "SAP NetWeaver: SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
     "summary": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment properties or a URL used during JNDI lookup operations. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-42884",
-    "published": "2026-11-20T00:00:00.000Z",
+    "published": "2026-11-20",
     "sources": [
       "kev"
     ],
@@ -119,7 +200,7 @@
     "title": "Palo Alto Networks PAN-OS: Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
     "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-    "published": "2026-12-10T00:00:00.000Z",
+    "published": "2026-12-10",
     "sources": [
       "kev"
     ],
@@ -1020,6 +1101,36 @@
     ],
     "affected": []
   },
+  "CVE-2026-109489": {
+    "id": "CVE-2026-109489",
+    "kind": "vulnerability",
+    "title": "CVE-2026-109489: Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.",
+    "summary": "Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109489",
+    "published": "2026-12-17T23:18:21.317Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "azure-databricks"
+    ],
+    "terms": [
+      "Entra"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.1,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-109792": {
     "id": "CVE-2026-109792",
     "kind": "vulnerability",
@@ -1049,6 +1160,66 @@
       "new"
     ],
     "affected": []
+  },
+  "CVE-2026-110267": {
+    "id": "CVE-2026-110267",
+    "kind": "vulnerability",
+    "title": "CVE-2026-110267: IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 is vulnerable to cross-site scripting. This vulnerability allows an unauthenticated attacker to embed arbitrary JavaScript code in…",
+    "summary": "IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 is vulnerable to cross-site scripting. This vulnerability allows an unauthenticated attacker to embed arbitrary JavaScript code in the Web UI thus altering the intended functionality potentially leading to credentials disclosure within a trusted session.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110267",
+    "published": "2026-12-17T19:17:53.827Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-110269": {
+    "id": "CVE-2026-110269",
+    "kind": "vulnerability",
+    "title": "CVE-2026-110269: IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 is vulnerable to cross-site scripting. This vulnerability allows an unauthenticated attacker to embed arbitrary JavaScript code in…",
+    "summary": "IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 is vulnerable to cross-site scripting. This vulnerability allows an unauthenticated attacker to embed arbitrary JavaScript code in the Web UI thus altering the intended functionality potentially leading to credentials disclosure within a trusted session.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110269",
+    "published": "2026-12-17T19:17:54.393Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
   },
   "CVE-2026-110740": {
     "id": "CVE-2026-110740",
@@ -1708,7 +1879,7 @@
     "title": "SAP NetWeaver AS ABAP and ABAP Platform: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
     "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Require…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-    "published": "2026-12-16T00:00:00.000Z",
+    "published": "2026-12-16",
     "sources": [
       "kev"
     ],
@@ -2034,6 +2205,36 @@
       "new"
     ]
   },
+  "CVE-2026-122092": {
+    "id": "CVE-2026-122092",
+    "kind": "vulnerability",
+    "title": "CVE-2026-122092: IBM SDK, Java Technology Edition 7.1.5.33 and 8.0.8.75 may expose sensitive information to a local attacker due to flaw in the hardware accelerated encryption/decryption implementati…",
+    "summary": "IBM SDK, Java Technology Edition 7.1.5.33 and 8.0.8.75 may expose sensitive information to a local attacker due to flaw in the hardware accelerated encryption/decryption implementation.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122092",
+    "published": "2026-12-17T16:18:16.973Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.7,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-122256": {
     "id": "CVE-2026-122256",
     "kind": "vulnerability",
@@ -2131,7 +2332,7 @@
     "title": "Check Point Multiple Products: Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
     "summary": "Check Point Firewall, Multi-Domain Security Management Server, Scalable Platforms, Security Gateway, and Security Management Server contain an incorrect permissions assignment for critical resources vulnerability when the Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket without authenticating connecting processes. An authenticated local user can send a command to the socket and have it executed as root. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on R…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123039",
-    "published": "2026-11-13T00:00:00.000Z",
+    "published": "2026-11-13",
     "sources": [
       "kev"
     ],
@@ -2975,7 +3176,7 @@
     "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewal…",
     "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stak…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-    "published": "2026-12-16T00:00:00.000Z",
+    "published": "2026-12-16",
     "sources": [
       "kev"
     ],
@@ -5048,6 +5249,37 @@
     ],
     "affected": []
   },
+  "CVE-2026-138352": {
+    "id": "CVE-2026-138352",
+    "kind": "vulnerability",
+    "title": "CVE-2026-138352: In Apache Pinot versions 1.2.0 through 1.6.0 inclusive, the Protobuf codegen decoder allowed a realtime table configuration to select a Java JAR from a location writable by an untrus…",
+    "summary": "In Apache Pinot versions 1.2.0 through 1.6.0 inclusive, the Protobuf codegen decoder allowed a realtime table configuration to select a Java JAR from a location writable by an untrusted party. A caller able to configure such a table and supply the JAR could execute arbitrary code with the operating-system privileges of the Pinot Server when it initialized the decoder. In deployments where the Controller management API was reachable and permitted anonymous table and segment writes, a remote caller could exercise those privileges without credentials. The reporter demonstrated the issue on 1.6.0…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138352",
+    "published": "2026-12-17T15:23:14.507Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "JVM",
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.8,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-138810": {
     "id": "CVE-2026-138810",
     "kind": "vulnerability",
@@ -5114,7 +5346,7 @@
     "title": "Microsoft Azure API Management (APIM): Microsoft Azure API Management Incorrect Authorization Vulnerability",
     "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
-    "published": "2026-12-04T00:00:00.000Z",
+    "published": "2026-12-04",
     "sources": [
       "kev"
     ],
@@ -6472,7 +6704,7 @@
     "title": "Fortinet FortiWeb: Fortinet FortiWeb Path Traversal Vulnerability",
     "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evalua…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-    "published": "2026-12-16T00:00:00.000Z",
+    "published": "2026-12-16",
     "sources": [
       "kev"
     ],
@@ -6920,6 +7152,37 @@
     ],
     "affected": []
   },
+  "CVE-2026-143945": {
+    "id": "CVE-2026-143945",
+    "kind": "vulnerability",
+    "title": "CVE-2026-143945: A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, m…",
+    "summary": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding its continuation stack, so the per-level HandleScopes are closed out of order and a handle block that is still in use is released and later reused. The call throws a SyntaxError as expected, and catching it does not help, but the process keeps running with corrupted memory. A rem…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143945",
+    "published": "2026-12-17T19:18:16.647Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java",
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.8,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-143946": {
     "id": "CVE-2026-143946",
     "kind": "vulnerability",
@@ -7171,7 +7434,7 @@
     "title": "F5 AI Guardrails and Red Team: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
     "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow appli…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-    "published": "2026-12-09T00:00:00.000Z",
+    "published": "2026-12-09",
     "sources": [
       "kev"
     ],
@@ -7998,7 +8261,7 @@
     "title": "F5 BIG-IP APM: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
     "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirement…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
-    "published": "2026-12-09T00:00:00.000Z",
+    "published": "2026-12-09",
     "sources": [
       "kev"
     ],
@@ -8019,6 +8282,36 @@
       "new"
     ],
     "affected": []
+  },
+  "CVE-2026-145776": {
+    "id": "CVE-2026-145776",
+    "kind": "vulnerability",
+    "title": "CVE-2026-145776: In Wren:AM before 15.3.2, the legacy remote authentication endpoint /authservice accepts XML requests from the client SDK. When it parses a SubmitRequirements request, AuthXMLUtils.c…",
+    "summary": "In Wren:AM before 15.3.2, the legacy remote authentication endpoint /authservice accepts XML requests from the client SDK. When it parses a SubmitRequirements request, AuthXMLUtils.createCustomCallback takes the class name of a custom callback from the request, loads the class with static initialization, and creates an instance before it checks that the class is a callback type. An unauthenticated attacker can therefore make the server initialize any class on the server classpath and instantiate any class that has a public no-argument constructor; the request needs only the identifier of an a…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145776",
+    "published": "2026-12-17T15:23:30.263Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
   },
   "CVE-2026-145791": {
     "id": "CVE-2026-145791",
@@ -9642,7 +9935,7 @@
     "title": "Fortinet FortiAnalyzer and FortiManager: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
     "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. St…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-    "published": "2026-12-10T00:00:00.000Z",
+    "published": "2026-12-10",
     "sources": [
       "kev"
     ],
@@ -10239,6 +10532,37 @@
       "new"
     ],
     "affected": []
+  },
+  "CVE-2026-147813": {
+    "id": "CVE-2026-147813",
+    "kind": "vulnerability",
+    "title": "CVE-2026-147813: Cudy TR3000 before 2.5.42 contains an OS command injection vulnerability in the mesh agent's router/batchcmd handler that allows unauthenticated adjacent attackers to run arbitrary c…",
+    "summary": "Cudy TR3000 before 2.5.42 contains an OS command injection vulnerability in the mesh agent's router/batchcmd handler that allows unauthenticated adjacent attackers to run arbitrary commands as root by impersonating the mesh MQTT broker with the TLS certificate and private key shared by every unit. The firmware ships one encrypted broker certificate (CN=Server), its RSA private key, and the CA certificate, which /etc/init.d/mosquitto decrypts at startup; the key pair can be recovered from the public firmware image using the factory secret disclosed in CVE-2026-71960. The mesh agent /usr/sbin/c…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147813",
+    "published": "2026-12-17T16:18:25.537Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "ot-ics"
+    ],
+    "terms": [
+      "MQTT",
+      "Mosquitto"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
   },
   "CVE-2026-148247": {
     "id": "CVE-2026-148247",
@@ -11449,6 +11773,36 @@
     ],
     "affected": []
   },
+  "CVE-2026-149929": {
+    "id": "CVE-2026-149929",
+    "kind": "vulnerability",
+    "title": "CVE-2026-149929: Unverified ownership of the default S3 bucket in the training and AI Registry workflows in AWS SageMaker Python SDK before 3.22.1 might allow a remote unauthenticated actor to receiv…",
+    "summary": "Unverified ownership of the default S3 bucket in the training and AI Registry workflows in AWS SageMaker Python SDK before 3.22.1 might allow a remote unauthenticated actor to receive customer training data and replace model artifacts used by downstream workflows via a pre-created bucket that matches the SDK's predictable default bucket name. To remediate this issue, users should upgrade to version 3.22.1 or later. Users of affected versions should also confirm that their account owns the default SageMaker bucket in each region they use.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149929",
+    "published": "2026-12-17T20:18:14.870Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "other-clouds"
+    ],
+    "terms": [
+      "AWS"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.9,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-150002": {
     "id": "CVE-2026-150002",
     "kind": "vulnerability",
@@ -11569,6 +11923,36 @@
     ],
     "affected": []
   },
+  "CVE-2026-150185": {
+    "id": "CVE-2026-150185",
+    "kind": "vulnerability",
+    "title": "CVE-2026-150185: Stale multibyte state in shell escaping can hang requests on ZTS builds. On thread-safe (ZTS) builds, escapeshellarg() and escapeshellcmd() keep the multibyte conversion state of the…",
+    "summary": "Stale multibyte state in shell escaping can hang requests on ZTS builds. On thread-safe (ZTS) builds, escapeshellarg() and escapeshellcmd() keep the multibyte conversion state of the worker thread between calls and requests. An argument that ends in an incomplete multibyte character, escaped after the application selected a multibyte locale such as GBK, GB18030, Big5 or Shift_JIS with setlocale(), leaves that state pending. Once the locale is restored at the end of the request, the next call to either function on the same thread can hang. An attacker who controls such an argument can hang the…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150185",
+    "published": "2026-12-17T15:24:05.700Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "glibc"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-150202": {
     "id": "CVE-2026-150202",
     "kind": "vulnerability",
@@ -11685,6 +12069,36 @@
     "incident": false,
     "firstSeen": "2026-12-14T20:41:17.572Z",
     "changedAt": "2026-12-14T20:41:17.572Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-150239": {
+    "id": "CVE-2026-150239",
+    "kind": "vulnerability",
+    "title": "CVE-2026-150239: rsyncwrapper versions prior to 4.0.0 contain an OS command injection vulnerability in lib/rsyncwrapper.js. The library always assembles the rsync invocation as a single command strin…",
+    "summary": "rsyncwrapper versions prior to 4.0.0 contain an OS command injection vulnerability in lib/rsyncwrapper.js. The library always assembles the rsync invocation as a single command string and executes it through a shell, using /bin/sh -c on POSIX systems and cmd.exe /s /c on Windows. Its only sanitizer, escapeSpaces(), escapes space characters only and is applied only to the src, dest, include, exclude and excludeFirst options, while the host, port, privateKey and sshCmdArgs options are interpolated without any escaping. Shell metacharacters such as ;, |, &, $(), backticks, redirection operators…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150239",
+    "published": "2026-12-17T20:18:15.223Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.2,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
     "changes": [
       "new"
     ]
@@ -11840,6 +12254,36 @@
     ],
     "affected": []
   },
+  "CVE-2026-150387": {
+    "id": "CVE-2026-150387",
+    "kind": "vulnerability",
+    "title": "CVE-2026-150387: PHP-FPM sample status page XSS via status values inserted as HTML. The sample status page installed with PHP-FPM (status.html) inserts the values of the JSON status response into the…",
+    "summary": "PHP-FPM sample status page XSS via status values inserted as HTML. The sample status page installed with PHP-FPM (status.html) inserts the values of the JSON status response into the page as HTML. An unauthenticated remote attacker can place markup in a worker's scoreboard entry, for example through the query string of an ordinary request to any PHP script of the pool, and it runs as JavaScript in the browser of an operator who later loads status data in that page. The status endpoint has to be enabled and the operator has to serve the page, which is not done by default. The script can read t…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150387",
+    "published": "2026-12-17T15:24:06.903Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-150441": {
     "id": "CVE-2026-150441",
     "kind": "vulnerability",
@@ -11961,6 +12405,36 @@
       "new"
     ],
     "affected": []
+  },
+  "CVE-2026-150580": {
+    "id": "CVE-2026-150580",
+    "kind": "vulnerability",
+    "title": "CVE-2026-150580: Apache Traffic Server built against OpenSSL 3.2 or later negotiates TLS certificate compression with origins and mTLS clients even when the certificate compression algorithm settings…",
+    "summary": "Apache Traffic Server built against OpenSSL 3.2 or later negotiates TLS certificate compression with origins and mTLS clients even when the certificate compression algorithm settings are empty, which the documentation describes as disabled. This issue affects Apache Traffic Server: from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150580",
+    "published": "2026-12-17T15:24:29.303Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
   },
   "CVE-2026-150600": {
     "id": "CVE-2026-150600",
@@ -12902,6 +13376,70 @@
       "new"
     ]
   },
+  "CVE-2026-151627": {
+    "id": "CVE-2026-151627",
+    "kind": "vulnerability",
+    "title": "CVE-2026-151627: OS command injection in the GoFunction bundling in the Amazon Web Services (AWS) Cloud Development Kit (CDK) @aws-cdk/aws-lambda-go-alpha module before 2.269.0 allows arbitrary code…",
+    "summary": "OS command injection in the GoFunction bundling in the Amazon Web Services (AWS) Cloud Development Kit (CDK) @aws-cdk/aws-lambda-go-alpha module before 2.269.0 allows arbitrary code execution via crafted inputs to the construct function calls. To remediate this issue, users should upgrade to version 2.269.0-alpha.0 or later. Users who suspect their build output was tampered with should also delete the cdk.out directory, re-synthesize, and redeploy.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151627",
+    "published": "2026-12-17T17:20:30.420Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "other-clouds"
+    ],
+    "terms": [
+      "AWS",
+      "Amazon Web Services"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-151628": {
+    "id": "CVE-2026-151628",
+    "kind": "vulnerability",
+    "title": "CVE-2026-151628: OS command injection in the PythonFunction Docker bundling in the Amazon Web Services (AWS) Cloud Development Kit (CDK) @aws-cdk/aws-lambda-python-alpha module before 2.267.0 might a…",
+    "summary": "OS command injection in the PythonFunction Docker bundling in the Amazon Web Services (AWS) Cloud Development Kit (CDK) @aws-cdk/aws-lambda-python-alpha module before 2.267.0 might allow an actor who can influence construct property values to execute arbitrary commands in the bundling container and tamper with the Lambda deployment package via shell metacharacters in asset exclusion patterns or the output path suffix. To remediate this issue, users should upgrade to version 2.267.0-alpha.0 or later. Users who suspect their build output was tampered with should also delete the cdk.out director…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151628",
+    "published": "2026-12-17T17:20:30.607Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "dev-tooling",
+      "other-clouds"
+    ],
+    "terms": [
+      "AWS",
+      "Amazon Web Services",
+      "Docker"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.2,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-151668": {
     "id": "CVE-2026-151668",
     "kind": "vulnerability",
@@ -13475,6 +14013,68 @@
       "new"
     ]
   },
+  "CVE-2026-152737": {
+    "id": "CVE-2026-152737",
+    "kind": "vulnerability",
+    "title": "CVE-2026-152737: Temporal UI Server does not validate the Host header of incoming requests, and its cross-site request forgery protection is a double-submit token whose cookie is readable by JavaScri…",
+    "summary": "Temporal UI Server does not validate the Host header of incoming requests, and its cross-site request forgery protection is a double-submit token whose cookie is readable by JavaScript. A web page that uses DNS rebinding to point its own hostname at a UI server's address is treated by the browser as the same origin as that server. The page can then read the token cookie and call the UI server's API. Where the UI server listens on a loopback address without UI authentication, a malicious page visited by a user on the same machine can read workflow histories and start, signal, and terminate wor…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152737",
+    "published": "2026-12-17T16:18:42.877Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-152764": {
+    "id": "CVE-2026-152764",
+    "kind": "vulnerability",
+    "title": "CVE-2026-152764: Allocation of resources without limits in the request handling of Amazon aws-smithy-http-server before 0.69.0 and aws-smithy-legacy-http-server before 0.68.0 might allow a remote una…",
+    "summary": "Allocation of resources without limits in the request handling of Amazon aws-smithy-http-server before 0.69.0 and aws-smithy-legacy-http-server before 0.68.0 might allow a remote unauthenticated actor to exhaust server connections and tasks via requests with crafted timing. This issue affects customers who build and run their own servers with the smithy-rs server code generator. It does not affect the AWS SDK for Rust or other clients generated with smithy-rs. To remediate this issue, users should regenerate their server SDK with the smithy-rs server code generator version 0.1.35 or later. Us…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152764",
+    "published": "2026-12-17T17:20:31.260Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes",
+      "other-clouds"
+    ],
+    "terms": [
+      "AWS",
+      "Rust"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-152868": {
     "id": "CVE-2026-152868",
     "kind": "vulnerability",
@@ -13795,6 +14395,38 @@
       "new"
     ]
   },
+  "CVE-2026-152996": {
+    "id": "CVE-2026-152996",
+    "kind": "vulnerability",
+    "title": "CVE-2026-152996: Cross-site scripting in the OAuth authorization endpoint handling of Loom for AWS before version 1.9.0 might allow a third party to run script in another user's browser session and o…",
+    "summary": "Cross-site scripting in the OAuth authorization endpoint handling of Loom for AWS before version 1.9.0 might allow a third party to run script in another user's browser session and obtain that user's Loom session tokens. This could occur if the third party controls the discovery document of a registered authorizer or identity provider and sets the authorization endpoint to a javascript: URL. To remediate this issue, users should upgrade to version 1.9.0 or later.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152996",
+    "published": "2026-12-17T21:18:04.210Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes",
+      "other-clouds"
+    ],
+    "terms": [
+      "AWS",
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.3,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-153070": {
     "id": "CVE-2026-153070",
     "kind": "vulnerability",
@@ -13947,6 +14579,66 @@
       "new"
     ]
   },
+  "CVE-2026-153384": {
+    "id": "CVE-2026-153384",
+    "kind": "vulnerability",
+    "title": "CVE-2026-153384: In affected versions of Octopus Server with Microsoft Entra ID SCIM provisioning enabled, the SCIM API accepted any user's API key. A user with no permissions could set the SCIM exte…",
+    "summary": "In affected versions of Octopus Server with Microsoft Entra ID SCIM provisioning enabled, the SCIM API accepted any user's API key. A user with no permissions could set the SCIM externalId on their own account to another person's Entra ID object ID. That person's first Entra ID sign-in then landed in the user's account, with their Entra ID groups and any teams mapped to them. Fixed versions require the UserEdit permission to call the SCIM API.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153384",
+    "published": "2026-12-17T15:25:39.627Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "azure-databricks"
+    ],
+    "terms": [
+      "Entra"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-153824": {
+    "id": "CVE-2026-153824",
+    "kind": "vulnerability",
+    "title": "CVE-2026-153824: In Eclipse Vert.x versions [5.2.0,5.2.4], In the Vert.x PostgreSQL client, the `ChannelBinding.REQUIRE` option is not enforced outside the SCRAM authentication path.\\ The setting is…",
+    "summary": "In Eclipse Vert.x versions [5.2.0,5.2.4], In the Vert.x PostgreSQL client, the `ChannelBinding.REQUIRE` option is not enforced outside the SCRAM authentication path.\\ The setting is only passed to the SCRAM session, so connections are completed when the server replies with `AuthenticationOk`, `AuthenticationCleartextPassword` or `AuthenticationMD5Password`. An attacker in a man-in-the-middle position who terminates TLS with a certificate the client accepts (for example, when the client is configured with trust-all or without hostname verification) can exploit this to impersonate the PostgreSQ…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153824",
+    "published": "2026-12-17T17:20:31.723Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "PostgreSQL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.1,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-154156": {
     "id": "CVE-2026-154156",
     "kind": "vulnerability",
@@ -14003,6 +14695,99 @@
     "incident": false,
     "firstSeen": "2026-12-16T15:17:31.362Z",
     "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-154223": {
+    "id": "CVE-2026-154223",
+    "kind": "vulnerability",
+    "title": "CVE-2026-154223: Access of resource using incompatible type in the MQTT5 client in AWS aws-c-mqtt before 1.1.2 might allow a remote actor controlling an MQTT broker to crash the client application vi…",
+    "summary": "Access of resource using incompatible type in the MQTT5 client in AWS aws-c-mqtt before 1.1.2 might allow a remote actor controlling an MQTT broker to crash the client application via a crafted acknowledgement packet. To remediate this issue, users should upgrade to aws-c-mqtt 1.1.2 or later, or to an AWS Common Runtime or AWS IoT Device SDK release that bundles it.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154223",
+    "published": "2026-12-17T21:18:06.237Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "ot-ics",
+      "other-clouds"
+    ],
+    "terms": [
+      "AWS",
+      "MQTT"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.2,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-154293": {
+    "id": "CVE-2026-154293",
+    "kind": "vulnerability",
+    "title": "CVE-2026-154293: XStream's RecordConverter incorrectly bypasses the configured type-permission whitelist when deserializing XML into Java records on JDK 14+. It loads attacker-controlled classes dire…",
+    "summary": "XStream's RecordConverter incorrectly bypasses the configured type-permission whitelist when deserializing XML into Java records on JDK 14+. It loads attacker-controlled classes directly using Class.forName() without validating them against the SecurityMapper allow-list. This flaw allows an attacker to load arbitrary classpath classes, execute their static initializers, and leverage existing deserialization gadgets. Ultimately, this can lead to remote code execution under the service account privileges.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154293",
+    "published": "2026-12-17T22:18:13.203Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "JDK",
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.2,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-154331": {
+    "id": "CVE-2026-154331",
+    "kind": "vulnerability",
+    "title": "CVE-2026-154331: ### Summary `parse_options_header` miscounted quotes when splitting header parameters on `;` in `_parseparam`. Any `\\\"` sequence was treated as an escaped quote without checking whet…",
+    "summary": "### Summary `parse_options_header` miscounted quotes when splitting header parameters on `;` in `_parseparam`. Any `\\\"` sequence was treated as an escaped quote without checking whether the backslash itself was escaped (`\\\\\"`) or whether the parser was inside a double-quoted string. An attacker can use this to make `python-multipart` extract a different `name`, `filename`, or `boundary` parameter than an RFC-compliant parser reading the same request. ### Details In `python_multipart/multipart.py`, `_parseparam` (vendored from CPython's `email.message._parseparam`) decided whether a `;` was in…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154331",
+    "published": "2026-12-17T15:25:41.190Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "CPython"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
     "changes": [
       "new"
     ]
@@ -14217,6 +15002,398 @@
     "incident": false,
     "firstSeen": "2026-12-17T10:54:04.596Z",
     "changedAt": "2026-12-17T10:54:04.596Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-154656": {
+    "id": "CVE-2026-154656",
+    "kind": "vulnerability",
+    "title": "CVE-2026-154656: Source review identified potential cross-namespace configuration disclosure through OpenTelemetry Operator's injection webhook. A tenant-controlled Pod annotation can reference a col…",
+    "summary": "Source review identified potential cross-namespace configuration disclosure through OpenTelemetry Operator's injection webhook. A tenant-controlled Pod annotation can reference a collector or instrumentation resource in another namespace and cause its configuration or environment values to be injected into the tenant's Pod without checking permission to read the source object. This may disclose credentials embedded in that configuration.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154656",
+    "published": "2026-12-18T02:17:48.080Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "observability"
+    ],
+    "terms": [
+      "OpenTelemetry"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-154726": {
+    "id": "CVE-2026-154726",
+    "kind": "vulnerability",
+    "title": "CVE-2026-154726: Flagsmith before 2.298.1 contains an information disclosure vulnerability that allows view-only members to read integration API keys and webhook secrets via configuration endpoints.…",
+    "summary": "Flagsmith before 2.298.1 contains an information disclosure vulnerability that allows view-only members to read integration API keys and webhook secrets via configuration endpoints. Authenticated users with only VIEW_PROJECT or VIEW_ENVIRONMENT permission can list or retrieve integration and webhook records to obtain unmasked Datadog, New Relic, Grafana, Dynatrace, Sentry and webhook signing secrets.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154726",
+    "published": "2026-12-17T15:25:47.603Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "observability"
+    ],
+    "terms": [
+      "Grafana"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-154858": {
+    "id": "CVE-2026-154858",
+    "kind": "vulnerability",
+    "title": "CVE-2026-154858: Axoflow AxoSyslog 4.7.1 through 4.30.x before 4.31.0 has a NULL pointer dereference in the opentelemetry() destination. type_cast_to_boolean() in lib/logmsg/type-hinting.c returns fa…",
+    "summary": "Axoflow AxoSyslog 4.7.1 through 4.30.x before 4.31.0 has a NULL pointer dereference in the opentelemetry() destination. type_cast_to_boolean() in lib/logmsg/type-hinting.c returns failure for a zero-length value without setting the error object, and _set_AnyValue() in modules/grpc/otel/otel-protobuf-formatter.cpp then reads error->message. A remote sender to a syslog-ng-otlp() source, which requires no authentication by default, can crash the daemon with one request that carries an empty value of type boolean.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154858",
+    "published": "2026-12-17T15:26:08.597Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "observability"
+    ],
+    "terms": [
+      "OpenTelemetry"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-154890": {
+    "id": "CVE-2026-154890",
+    "kind": "vulnerability",
+    "title": "CVE-2026-154890: A privilege escalation flaw was found in Operator Lifecycle Manager v0 (OLMv0) role aggregation as utilized by OpenShift Data Foundation. OLMv0 automatically aggregates permissions f…",
+    "summary": "A privilege escalation flaw was found in Operator Lifecycle Manager v0 (OLMv0) role aggregation as utilized by OpenShift Data Foundation. OLMv0 automatically aggregates permissions for operator-owned custom resources into default Kubernetes roles. A user granted an affected role through a namespace RoleBinding can create custom resources that trigger privileged actions by installed storage operators without sufficient authorization validation. Depending on the custom resource, an attacker can access sensitive storage secrets across namespaces, compromise volume snapshots, or escalate privileg…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154890",
+    "published": "2026-12-17T15:26:11.960Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Kubernetes"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.9,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-155002": {
+    "id": "CVE-2026-155002",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155002: MongoDB Compass does not properly neutralize special substitution characters that may appear in the host portion of a connection URL before that URL is rebuilt for use. As a result,…",
+    "summary": "MongoDB Compass does not properly neutralize special substitution characters that may appear in the host portion of a connection URL before that URL is rebuilt for use. As a result, the connection options actually applied can differ from the ones the application's connection-option policy check inspected. A party who induces a user to open a specially crafted connection link can silently turn on connection options that the policy check would otherwise flag and prompt about, which may result in unintended disclosure or modification of the data exchanged with the connected deployment. No privil…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155002",
+    "published": "2026-12-17T15:26:13.237Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "MongoDB"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.2,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-155025": {
+    "id": "CVE-2026-155025",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155025: Sudo 1.9.9 through 1.9.17p2 contains a double free vulnerability in the DSO-based command intercept implementation in src/exec_intercept.c. Local users running commands under interce…",
+    "summary": "Sudo 1.9.9 through 1.9.17p2 contains a double free vulnerability in the DSO-based command intercept implementation in src/exec_intercept.c. Local users running commands under intercept or log_subcmds policies can skip the InterceptHello exchange to trigger use-after-free and double free, corrupting heap memory and crashing sudo.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155025",
+    "published": "2026-12-17T15:26:17.117Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "sudo"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.3,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-155136": {
+    "id": "CVE-2026-155136",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155136: BBOT's `gitlab_onprem` module sends its configured access token to any in-scope web server that identifies itself as GitLab. The module treats a host as a self-hosted GitLab instance…",
+    "summary": "BBOT's `gitlab_onprem` module sends its configured access token to any in-scope web server that identifies itself as GitLab. The module treats a host as a self-hosted GitLab instance when a response carries an `X-Gitlab-Meta` header, then queries that host's API with the token in an `Authorization` header. Nothing ties the token to the instance it was issued for, so a server that only adds that header receives it. The server's API response can also name another host in a group's `web_url`. BBOT then queries that host with the token as well, even though it was never a scan target. A project's…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155136",
+    "published": "2026-12-17T17:20:44.373Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "dev-tooling"
+    ],
+    "terms": [
+      "GitLab"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.4,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-155166": {
+    "id": "CVE-2026-155166",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155166: OpenCATS before 0.13.1 contains a reflected cross-site scripting vulnerability in ajax/getPipelineJobOrder.php that echoes the indexFile parameter into onclick handlers and candidate…",
+    "summary": "OpenCATS before 0.13.1 contains a reflected cross-site scripting vulnerability in ajax/getPipelineJobOrder.php that echoes the indexFile parameter into onclick handlers and candidate link hrefs. Attackers can send crafted getPipelineJobOrder links using encoded quotes or javascript: values to execute JavaScript in a logged-in user's session upon clicking pipeline links.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155166",
+    "published": "2026-12-17T18:18:39.713Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-155356": {
+    "id": "CVE-2026-155356",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155356: Stump before 0.1.15 contains a stored cross-site scripting vulnerability in the MarkdownPreview component that allows authenticated users with EDIT_METADATA permission to inject raw…",
+    "summary": "Stump before 0.1.15 contains a stored cross-site scripting vulnerability in the MarkdownPreview component that allows authenticated users with EDIT_METADATA permission to inject raw HTML into book descriptions rendered via rehype-raw without sanitization. Attackers can embed iframe srcdoc payloads in descriptions or imported EPUB metadata to execute JavaScript in viewers' browsers, including the server owner, and create API keys as them.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155356",
+    "published": "2026-12-17T23:21:11.487Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-155369": {
+    "id": "CVE-2026-155369",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155369: Rocket.Chat before 9.0.0 contains a NoSQL injection vulnerability that allows authenticated users with manage-own integrations permissions to modify other users' integrations by pass…",
+    "summary": "Rocket.Chat before 9.0.0 contains a NoSQL injection vulnerability that allows authenticated users with manage-own integrations permissions to modify other users' integrations by passing MongoDB operator objects as integrationId. Attackers can supply operators like $ne or $regex so the ownership check matches their own integration while findOneAndUpdate overwrites another user's token, URLs, target channel and script.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155369",
+    "published": "2026-12-17T23:21:14.080Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "MongoDB"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.1,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-155448": {
+    "id": "CVE-2026-155448",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155448: The serde_yaml crate through 0.9.34 for Rust has excessive memory consumption when deserializing YAML because an alias jump is mishandled.",
+    "summary": "The serde_yaml crate through 0.9.34 for Rust has excessive memory consumption when deserializing YAML because an alias jump is mishandled.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155448",
+    "published": "2026-12-18T05:19:33.310Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Rust"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-155452": {
+    "id": "CVE-2026-155452",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155452: Invicton-Labs terraform-external-shell-data (\"Invicton-Labs/shell-data/exernal\" on the Terraform Registry) 0.4.0 through 0.4.2 can expose values supplied through environment_sensitiv…",
+    "summary": "Invicton-Labs terraform-external-shell-data (\"Invicton-Labs/shell-data/exernal\" on the Terraform Registry) 0.4.0 through 0.4.2 can expose values supplied through environment_sensitive in error diagnostics. The module checks successful stdout and stderr for those values and marks matching outputs sensitive, but its Unix and Windows helpers write raw command stderr when a command fails. If the failed command includes a sensitive environment value in stderr, Terraform error output or collected logs can disclose it to processes or accounts with diagnostic access. Exploitation requires a failing c…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155452",
+    "published": "2026-12-18T06:17:49.477Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "k8s-edge-iac",
+      "python-ml-agents"
+    ],
+    "terms": [
+      "CI/CD",
+      "Terraform"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.7,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-155454": {
+    "id": "CVE-2026-155454",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155454: Invicton-Labs terraform-external-shell-data (Invicton-Labs/shell-data/external on the Terraform Registry) 0.1.0 through 0.4.2 creates temporary files containing command stdout and st…",
+    "summary": "Invicton-Labs terraform-external-shell-data (Invicton-Labs/shell-data/external on the Terraform Registry) 0.1.0 through 0.4.2 creates temporary files containing command stdout and stderr without restricting their permissions on UNIX-like systems. When Terraform runs with a permissive umask, such as 022, another local non-privileged process can traverse the installed module directory and read those files while the command runs. Command output may contain credentials or other sensitive values.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155454",
+    "published": "2026-12-18T06:17:49.630Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Terraform"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.7,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
     "changes": [
       "new"
     ]
@@ -14503,7 +15680,7 @@
     "title": "F5 BIG-IP: F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
     "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
-    "published": "2026-12-16T00:00:00.000Z",
+    "published": "2026-12-16",
     "sources": [
       "kev"
     ],
@@ -14621,7 +15798,7 @@
     "title": "Linux Kernel: Linux Kernel BPF Reuseport Race Condition Vulnerability",
     "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirem…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
-    "published": "2026-12-09T00:00:00.000Z",
+    "published": "2026-12-09",
     "sources": [
       "kev"
     ],
@@ -14783,6 +15960,37 @@
       "new"
     ],
     "affected": []
+  },
+  "CVE-2026-61565": {
+    "id": "CVE-2026-61565",
+    "kind": "vulnerability",
+    "title": "CVE-2026-61565: Flow-Logs Pipeline (a.k.a. FLP) is an observability tool that consumes logs from various inputs, transform them and export logs to loki and / or time series metrics to prometheus. Pri…",
+    "summary": "Flow-Logs Pipeline (a.k.a. FLP) is an observability tool that consumes logs from various inputs, transform them and export logs to loki and / or time series metrics to prometheus. Prior to version 1.12.0-community, api.EncodeS3 carries AccessKeyID and SecretAccessKey as plain string fields (pkg/api/encode_s3.go:23-24). NewEncodeS3 logs the entire struct with `log.Debugf(\"NewEncodeS3, config = %v\", configParams)`, and connectS3 logs the constructed minio client with `%#v`. Version 1.12.0-community contains a patch. As a workaround, do not enable debug-level logging when using S3 export, and/or…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61565",
+    "published": "2026-12-17T20:18:39.443Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "observability"
+    ],
+    "terms": [
+      "Loki",
+      "Prometheus"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.5,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
   },
   "CVE-2026-61727": {
     "id": "CVE-2026-61727",
@@ -15968,6 +17176,36 @@
     ],
     "affected": []
   },
+  "CVE-2026-86072": {
+    "id": "CVE-2026-86072",
+    "kind": "vulnerability",
+    "title": "CVE-2026-86072: Kata Containers is an open source implementation of lightweight Virtual Machines (VMs) that perform like containers. In versions up to and including 3.32.0, Kata Containers' Rust runt…",
+    "summary": "Kata Containers is an open source implementation of lightweight Virtual Machines (VMs) that perform like containers. In versions up to and including 3.32.0, Kata Containers' Rust runtime applies its operator annotation allowlist to hypervisor annotations but not to a runtime setting that bind-mounts host paths. A tenant who can set pod annotations for a pod using that runtime can expose arbitrary existing host paths to the guest and read sensitive host files. Version 4.0.0 is listed as patched.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86072",
+    "published": "2026-12-17T22:18:15.400Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Rust"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.1,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-87002": {
     "id": "CVE-2026-87002",
     "kind": "vulnerability",
@@ -16337,6 +17575,36 @@
       "severity"
     ]
   },
+  "CVE-2026-93702": {
+    "id": "CVE-2026-93702",
+    "kind": "vulnerability",
+    "title": "CVE-2026-93702: In Revive Adserver through 6.1.0, the backcolor and bordercolor request parameters are reflected without escaping in the colour swatches of the adlayer invocation settings. An attacke…",
+    "summary": "In Revive Adserver through 6.1.0, the backcolor and bordercolor request parameters are reflected without escaping in the colour swatches of the adlayer invocation settings. An attacker can craft a link to the invocation page of an interstitial zone that executes JavaScript in the administration interface when a logged-in user opens it. An existing interstitial zone is required; such zones can no longer be created through the user interface, but may exist on upgraded installations or be created through the API.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93702",
+    "published": "2026-12-18T00:17:48.390Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.7,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-94232": {
     "id": "CVE-2026-94232",
     "kind": "vulnerability",
@@ -16590,6 +17858,36 @@
     "incident": true,
     "firstSeen": "2026-12-16T00:12:31.320Z",
     "changedAt": "2026-12-16T00:12:31.320Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:0c5f367b5166f92b": {
+    "id": "news:0c5f367b5166f92b",
+    "kind": "incident",
+    "title": "Crebri Technologies ERP",
+    "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability Weak Password Recovery Mechanism for Forgotten Password Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: India Vulnerabilities CVE-2026-147536 In all versions of Crebri ERP, an unauthenticated attacker can access the…",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+    "published": "2026-12-17T12:00:00.000Z",
+    "sources": [
+      "feed:cisa-ics-advisories"
+    ],
+    "areas": [
+      "ot-ics"
+    ],
+    "terms": [],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-147536"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
     "changes": [
       "new"
     ]
@@ -16945,6 +18243,36 @@
       "new"
     ]
   },
+  "news:1d69eb53de3cc266": {
+    "id": "news:1d69eb53de3cc266",
+    "kind": "incident",
+    "title": "Inductive Automation Ignition",
+    "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0|<=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability Incorrect Authorization Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-14…",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+    "published": "2026-12-17T12:00:00.000Z",
+    "sources": [
+      "feed:cisa-ics-advisories"
+    ],
+    "areas": [
+      "ot-ics"
+    ],
+    "terms": [],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-146833"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:20485e6d7b9d875b": {
     "id": "news:20485e6d7b9d875b",
     "kind": "incident",
@@ -17262,6 +18590,39 @@
     "incident": true,
     "firstSeen": "2026-12-16T00:12:31.320Z",
     "changedAt": "2026-12-16T00:12:31.320Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:3ef57b96ddb6ed92": {
+    "id": "news:3ef57b96ddb6ed92",
+    "kind": "incident",
+    "title": "Issue with AWS CDK - OS command injection issues in Go and Python Lambda function bundling (CVE-2026-151627, CVE-2026-151628)",
+    "summary": "Bulletin ID: 2026-226-AWS Publication Date: 12/17/2026 08:30 AM PST Description: We are aware of CVE-2026-151627 an issue in the GoFunction construct of the AWS CDK @aws-cdk/aws-lambda-go-alpha module. Before version 2.269.0-alpha.0, an actor who can influence construct property values might be able to run arbitrary commands on the host running the CDK toolchain. We are aware of CVE-2026-151628, an issue in the PythonFunction construct of the AWS CDK @aws-cdk/aws-lambda-python-alpha module. Before version 2.267.0-alpha.0, an actor who can influence construct property values might be able to r…",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-226-aws/",
+    "published": "2026-12-17T22:41:55.000Z",
+    "sources": [
+      "feed:aws-security-bulletins"
+    ],
+    "areas": [
+      "other-clouds"
+    ],
+    "terms": [
+      "AWS"
+    ],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-151627",
+      "CVE-2026-151628"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
     "changes": [
       "new"
     ]
@@ -17698,6 +19059,45 @@
       "new"
     ]
   },
+  "news:57616b9043b8347e": {
+    "id": "news:57616b9043b8347e",
+    "kind": "incident",
+    "title": "DPS Telecom NetGuardian832-G5",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742, CVE-2026-146745, CVE-2026-146852, CVE-2026-147462, CVE-2026-147468, CVE-2026-147469, CVE-2026-149190) CVSS Vendor Equipment v3 9.8 DPS Telecom NetGuardian832-G5 12 Vulnerabilities Stack-…",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+    "published": "2026-12-17T12:00:00.000Z",
+    "sources": [
+      "feed:cisa-ics-advisories"
+    ],
+    "areas": [
+      "ot-ics"
+    ],
+    "terms": [],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-134590",
+      "CVE-2026-134906",
+      "CVE-2026-134911",
+      "CVE-2026-140328",
+      "CVE-2026-140438",
+      "CVE-2026-140439",
+      "CVE-2026-141678",
+      "CVE-2026-144494",
+      "CVE-2026-144495",
+      "CVE-2026-146742"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:5a5d9de902ce434a": {
     "id": "news:5a5d9de902ce434a",
     "kind": "incident",
@@ -17833,38 +19233,6 @@
     ],
     "affected": []
   },
-  "news:65915818ca9e437a": {
-    "id": "news:65915818ca9e437a",
-    "kind": "incident",
-    "title": "Cloud security: Credentials can be rotated, but trust can't",
-    "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-    "published": "2026-12-15T15:01:11.000Z",
-    "sources": [
-      "feed:bleepingcomputer"
-    ],
-    "areas": [
-      "k8s-edge-iac",
-      "python-ml-agents"
-    ],
-    "terms": [
-      "CI/CD",
-      "Terraform"
-    ],
-    "packages": [],
-    "aliases": [],
-    "affected": [],
-    "cvss": null,
-    "severity": null,
-    "kev": false,
-    "malware": false,
-    "incident": false,
-    "firstSeen": "2026-12-16T00:12:31.320Z",
-    "changedAt": "2026-12-16T00:12:31.320Z",
-    "changes": [
-      "new"
-    ]
-  },
   "news:689f4169155276fc": {
     "id": "news:689f4169155276fc",
     "kind": "incident",
@@ -17987,6 +19355,36 @@
       "new"
     ]
   },
+  "news:721f83804f11e05a": {
+    "id": "news:721f83804f11e05a",
+    "kind": "incident",
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+    "published": "2026-12-17T14:27:54.000Z",
+    "sources": [
+      "feed:bleepingcomputer"
+    ],
+    "areas": [
+      "sap"
+    ],
+    "terms": [
+      "SAP NetWeaver"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:7390ee2af75f3807": {
     "id": "news:7390ee2af75f3807",
     "kind": "incident",
@@ -18048,6 +19446,66 @@
       "new"
     ],
     "affected": []
+  },
+  "news:7857bee8809e87cc": {
+    "id": "news:7857bee8809e87cc",
+    "kind": "incident",
+    "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+    "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router <=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3 8.8 Tozed Kangwei ZLT X300 / X300A 5G CPE Router 1 Vulnerability Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') Background Critical Infrastructure Sectors: Communications, Critical Manufacturing Countries/Areas Deployed: Worldwide Com…",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+    "published": "2026-12-17T12:00:00.000Z",
+    "sources": [
+      "feed:cisa-ics-advisories"
+    ],
+    "areas": [
+      "ot-ics"
+    ],
+    "terms": [],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-147761"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:7b3388048ccf23e5": {
+    "id": "news:7b3388048ccf23e5",
+    "kind": "incident",
+    "title": "Node.js Patches Critical Remote Code Execution Vulnerability in JSON.parse()",
+    "summary": "The emergency release addresses a V8 memory corruption flaw discovered through AI-assisted research, with exposure extending to routine JSON request processing.",
+    "url": "https://socket.dev/blog/nodejs-json-parse-rce?utm_medium=feed",
+    "published": "2026-12-17T23:34:57.669Z",
+    "sources": [
+      "feed:socket"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
   },
   "news:7d37ab63cbd6929a": {
     "id": "news:7d37ab63cbd6929a",
@@ -18143,6 +19601,36 @@
       "new"
     ],
     "affected": []
+  },
+  "news:80aaa123c742f3bb": {
+    "id": "news:80aaa123c742f3bb",
+    "kind": "incident",
+    "title": "Lantronix Inc. EDS5000",
+    "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware <2.3.0.1R1 (CVE-2026-147700) CVSS Vendor Equipment v3 7.4 Lantronix Inc. EDS5000 Device Server Firmware 1 Vulnerability Improper Link Resolution Before File Access ('Link Following') Background Critical Infrastructure Sectors: Communications, Critical Manufacturing, Information Technology C…",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+    "published": "2026-12-17T12:00:00.000Z",
+    "sources": [
+      "feed:cisa-ics-advisories"
+    ],
+    "areas": [
+      "ot-ics"
+    ],
+    "terms": [],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-147700"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
   },
   "news:81c6445a59a1224d": {
     "id": "news:81c6445a59a1224d",
@@ -18382,6 +19870,36 @@
       "new"
     ],
     "affected": []
+  },
+  "news:8d3a33fa9fc73e77": {
+    "id": "news:8d3a33fa9fc73e77",
+    "kind": "incident",
+    "title": "LPD-MAX LPD-503",
+    "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX LPD-503 1 Vulnerability Exposed Dangerous Method or Function Background Critical Infrastructure Sectors: Critical Manufacturing, Chemical Countries/Areas Deployed: Worldwide Company Headquarters Location: Australia Vulnerabilities CVE-2026-123793 An unauthenticated attacker can fully view and modif…",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+    "published": "2026-12-17T12:00:00.000Z",
+    "sources": [
+      "feed:cisa-ics-advisories"
+    ],
+    "areas": [
+      "ot-ics"
+    ],
+    "terms": [],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-123793"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
   },
   "news:921072ecd5b97d6c": {
     "id": "news:921072ecd5b97d6c",
@@ -18724,6 +20242,36 @@
       "new"
     ]
   },
+  "news:a74b50a52e4963b2": {
+    "id": "news:a74b50a52e4963b2",
+    "kind": "incident",
+    "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+    "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
+    "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+    "published": "2026-12-18T09:06:31.000Z",
+    "sources": [
+      "feed:securityweek"
+    ],
+    "areas": [
+      "perimeter"
+    ],
+    "terms": [
+      "SonicWall"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:a89c987fefc2ddfe": {
     "id": "news:a89c987fefc2ddfe",
     "kind": "incident",
@@ -18817,6 +20365,36 @@
       "kev"
     ],
     "affected": []
+  },
+  "news:b1f82ded9e3b5160": {
+    "id": "news:b1f82ded9e3b5160",
+    "kind": "incident",
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "published": "2026-12-18T09:16:32.000Z",
+    "sources": [
+      "feed:bleepingcomputer"
+    ],
+    "areas": [
+      "perimeter"
+    ],
+    "terms": [
+      "SonicWall"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
   },
   "news:b27998fc2ba9a9ff": {
     "id": "news:b27998fc2ba9a9ff",
@@ -18975,6 +20553,36 @@
     ],
     "affected": []
   },
+  "news:bd41b560c18a72d4": {
+    "id": "news:bd41b560c18a72d4",
+    "kind": "incident",
+    "title": "PHP Foundation Security Releases – December 17, 2026",
+    "summary": "Bulletin ID: 2026-232-AWS Publication Date: 12/17/2026 14:00 PM PST Description: AWS is aware of security releases that the PHP Foundation published on December 17, 2026. PHP versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 address 15 issues across the PHP 8.2, 8.3, 8.4, 8.5, and 8.6 branches. We recommend upgrading to the latest patched version for your PHP branch. Refer to the article for the most up-to-date and complete information.",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-232-aws/",
+    "published": "2026-12-17T22:42:51.000Z",
+    "sources": [
+      "feed:aws-security-bulletins"
+    ],
+    "areas": [
+      "other-clouds"
+    ],
+    "terms": [
+      "AWS"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:be8430b2a3bebb04": {
     "id": "news:be8430b2a3bebb04",
     "kind": "incident",
@@ -19004,6 +20612,41 @@
       "new"
     ],
     "affected": []
+  },
+  "news:c04e77850ef7d891": {
+    "id": "news:c04e77850ef7d891",
+    "kind": "incident",
+    "title": "Tycon Systems TPDIN-SC48-20",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 (CVE-2026-149932, CVE-2026-149933, CVE-2026-149934, CVE-2026-149935, CVE-2026-149936, CVE-2026-149937) CVSS Vendor Equipment v3 10 Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) 5 Vulnerabilities Missing Authentic…",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+    "published": "2026-12-17T12:00:00.000Z",
+    "sources": [
+      "feed:cisa-ics-advisories"
+    ],
+    "areas": [
+      "ot-ics"
+    ],
+    "terms": [],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-149932",
+      "CVE-2026-149933",
+      "CVE-2026-149934",
+      "CVE-2026-149935",
+      "CVE-2026-149936",
+      "CVE-2026-149937"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
   },
   "news:c28ac62705db953a": {
     "id": "news:c28ac62705db953a",
@@ -19072,6 +20715,38 @@
     ],
     "affected": []
   },
+  "news:c9f1dce3fbbac81a": {
+    "id": "news:c9f1dce3fbbac81a",
+    "kind": "incident",
+    "title": "CVE-2026-152764 - Allocation of resources without limits in aws-smithy-http-server request handling",
+    "summary": "Bulletin ID: 2026-227-AWS Publication Date: 12/17/2026 09:00 AM PST Description: We are aware of CVE-2026-152764, an issue in the request handling of aws-smithy-http-server before 0.69.0 and aws-smithy-legacy-http-server before 0.68.0. Under specific conditions, a remote unauthenticated actor might exhaust server connections and tasks, so the server stops accepting new connections. The issue affects availability only and does not disclose or modify data. Refer to the article for the most up-to-date and complete information.",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-227-aws/",
+    "published": "2026-12-17T22:42:06.000Z",
+    "sources": [
+      "feed:aws-security-bulletins"
+    ],
+    "areas": [
+      "other-clouds"
+    ],
+    "terms": [
+      "AWS"
+    ],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-152764"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:caca43ec0f305660": {
     "id": "news:caca43ec0f305660",
     "kind": "incident",
@@ -19103,6 +20778,69 @@
       "kev"
     ],
     "affected": []
+  },
+  "news:cf9fd04da8f32124": {
+    "id": "news:cf9fd04da8f32124",
+    "kind": "incident",
+    "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+    "summary": "AI/ML training, batch processing and other distributed workloads need the scheduler to treat a group of Pods as one unit: place all of it or none of it, keep it close together on the network, and preempt it as a whole rather than Pod by Pod. Since Kubernetes v1.35, the Workload-Aware Scheduling (WAS) effort has been building these capabilities into kube-scheduler , one release at a time. In Kubernetes v1.38, topology-aware scheduling and the CompositePodGroup API graduate to Beta. They join gang scheduling and workload-aware preemption, which got there in v1.37, so for the first time the enti…",
+    "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+    "published": "2026-12-17T18:30:00.000Z",
+    "sources": [
+      "feed:kubernetes-blog"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Kubernetes"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:cfdedcd6f6a76354": {
+    "id": "news:cfdedcd6f6a76354",
+    "kind": "incident",
+    "title": "CVE-2026-149929 - Unverified ownership of the default S3 bucket in the SageMaker Python SDK",
+    "summary": "Bulletin ID: 2026-228-AWS Publication Date: 12/17/2026 11:30 AM PST Description: We identified CVE-2026-149929, an issue in the training and AI Registry workflows of the SageMaker Python SDK. The SDK derived a predictable default Amazon S3 bucket name and used that bucket without verifying that the caller's account owns it. A remote actor who creates that bucket before the customer first uses it in a region could receive customer training data and replace model artifacts used by downstream workflows. Impacted versions: >= 3.1.0 AND < 3.22.1 Refer to the article for the most up-to-date a…",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/",
+    "published": "2026-12-17T19:55:24.000Z",
+    "sources": [
+      "feed:aws-security-bulletins"
+    ],
+    "areas": [
+      "other-clouds"
+    ],
+    "terms": [
+      "AWS",
+      "Amazon S3"
+    ],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-149929"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
   },
   "news:d02221c729d9adec": {
     "id": "news:d02221c729d9adec",
@@ -19160,6 +20898,37 @@
     "incident": false,
     "firstSeen": "2026-12-16T00:12:31.320Z",
     "changedAt": "2026-12-16T00:12:31.320Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:d86b6ef67da8c31d": {
+    "id": "news:d86b6ef67da8c31d",
+    "kind": "incident",
+    "title": "Tenda Technology Co. HG15",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT <=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410) CVSS Vendor Equipment v3 9.8 Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT 2 Vulnerabilities Use of Hard-coded Credentials, Hidden Functionality Background Critical Infrastructure Sectors: Communications, Information Technolog…",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+    "published": "2026-12-17T12:00:00.000Z",
+    "sources": [
+      "feed:cisa-ics-advisories"
+    ],
+    "areas": [
+      "ot-ics"
+    ],
+    "terms": [],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-134905",
+      "CVE-2026-146410"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
     "changes": [
       "new"
     ]
@@ -19326,6 +21095,70 @@
     ],
     "affected": []
   },
+  "news:e3e6f366fd6dadba": {
+    "id": "news:e3e6f366fd6dadba",
+    "kind": "incident",
+    "title": "Issue with Amazon RDS for Oracle - Oracle Database December 2026 Critical Security Patch Update (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508)",
+    "summary": "Bulletin ID: 2026-225-AWS Publication Date: 12/17/2026 08:20 AM PST Description: Oracle's December 2026 Critical Security Patch Update addresses three issues that apply to Amazon RDS for Oracle. Some fixed engine versions are already available, and the rest will be released soon. We recommend upgrading to the latest available engine version. Refer to the article for the most up-to-date and complete information.",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/",
+    "published": "2026-12-17T22:41:44.000Z",
+    "sources": [
+      "feed:aws-security-bulletins"
+    ],
+    "areas": [
+      "other-clouds"
+    ],
+    "terms": [
+      "AWS"
+    ],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-127506",
+      "CVE-2026-127507",
+      "CVE-2026-127508"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:e3e84a30806634c5": {
+    "id": "news:e3e84a30806634c5",
+    "kind": "incident",
+    "title": "Netis Systems MW5360",
+    "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router <=V1.0.1.7563 (CVE-2026-144285) CVSS Vendor Equipment v3 10 Netis Systems MW5360 Router 1 Vulnerability Hidden Functionality Background Critical Infrastructure Sectors: Commercial Facilities, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities CVE-2026-1…",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+    "published": "2026-12-17T12:00:00.000Z",
+    "sources": [
+      "feed:cisa-ics-advisories"
+    ],
+    "areas": [
+      "ot-ics"
+    ],
+    "terms": [],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-144285"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:e44299412cfa10ad": {
     "id": "news:e44299412cfa10ad",
     "kind": "incident",
@@ -19363,6 +21196,36 @@
       "new"
     ],
     "affected": []
+  },
+  "news:e7dd2ceabaf3813f": {
+    "id": "news:e7dd2ceabaf3813f",
+    "kind": "incident",
+    "title": "Redis suffers security breach exposing customer database backups",
+    "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "published": "2026-12-17T19:24:00.000Z",
+    "sources": [
+      "feed:bleepingcomputer"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "Redis"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
   },
   "news:e815c15467d5bcce": {
     "id": "news:e815c15467d5bcce",
@@ -19422,6 +21285,39 @@
     ],
     "affected": []
   },
+  "news:ebc4dce950d2befc": {
+    "id": "news:ebc4dce950d2befc",
+    "kind": "incident",
+    "title": "Issue with Strands Shell - URL path scope enforcement issues (CVE-2026-150292, CVE-2026-150370)",
+    "summary": "Bulletin ID: 2026-229-AWS Publication Date: 12/17/2026 12:00 PM PST Description: We are aware of CVE-2026-150292, an issue in the credential scope check in Strands Shell before 0.7.2. When an application configures a credential for a URL path prefix, an actor who can influence the URLs an agent requests could cause that credential to be attached to requests for other paths on the same origin. We are aware of CVE-2026-150370, an issue in the URL allowlist check in Strands Shell before 0.7.2. When an application allows a private destination with a path-scoped allowlist entry, an actor who can i…",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/",
+    "published": "2026-12-17T22:42:23.000Z",
+    "sources": [
+      "feed:aws-security-bulletins"
+    ],
+    "areas": [
+      "other-clouds"
+    ],
+    "terms": [
+      "AWS"
+    ],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-150292",
+      "CVE-2026-150370"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:ec34ea1753415428": {
     "id": "news:ec34ea1753415428",
     "kind": "incident",
@@ -19449,6 +21345,40 @@
     "incident": false,
     "firstSeen": "2026-12-16T00:12:31.320Z",
     "changedAt": "2026-12-16T00:12:31.320Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:ec7080c2f11ce113": {
+    "id": "news:ec7080c2f11ce113",
+    "kind": "incident",
+    "title": "CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt",
+    "summary": "Bulletin ID: 2026-231-AWS Publication Date: 12/17/2026 13:00 PM PST Description: We identified CVE-2026-154223, an issue in the MQTT5 client in aws-c-mqtt versions 0.8.0 through 1.1.1. The client did not check that an acknowledgement packet from the broker matched the type of the pending operation it completed. An actor who controls an MQTT broker the client connects to might send a crafted acknowledgement packet that crashes the client application. Impacted versions: >= 0.8.0 AND < 1.1.2 Refer to the article for the most up-to-date and complete information.",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-231-aws/",
+    "published": "2026-12-17T22:42:42.000Z",
+    "sources": [
+      "feed:aws-security-bulletins"
+    ],
+    "areas": [
+      "ot-ics",
+      "other-clouds"
+    ],
+    "terms": [
+      "AWS",
+      "MQTT"
+    ],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-154223"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
     "changes": [
       "new"
     ]
@@ -19481,6 +21411,36 @@
     "incident": true,
     "firstSeen": "2026-12-16T00:12:31.320Z",
     "changedAt": "2026-12-16T00:12:31.320Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:f2120535beee3534": {
+    "id": "news:f2120535beee3534",
+    "kind": "incident",
+    "title": "Issues with Loom for AWS - Authorization, resource group isolation and cross-site scripting issues",
+    "summary": "Bulletin ID: 2026-230-AWS Publication Date: 12/17/2026 12:30 PM PST Description: We are aware of five issues in Loom for AWS. These issues involve access controls between users and resource groups, stored credential handling, and the OAuth sign-in flow. Version 1.10.6 or later resolves all five issues in this bulletin. We recommend you upgrade to the latest version. Refer to the article for the most up-to-date and complete information.",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-230-aws/",
+    "published": "2026-12-17T22:42:32.000Z",
+    "sources": [
+      "feed:aws-security-bulletins"
+    ],
+    "areas": [
+      "other-clouds"
+    ],
+    "terms": [
+      "AWS"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
     "changes": [
       "new"
     ]
@@ -19665,6 +21625,36 @@
     "incident": false,
     "firstSeen": "2026-12-16T00:12:31.320Z",
     "changedAt": "2026-12-16T00:12:31.320Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:fd12350188ef80b0": {
+    "id": "news:fd12350188ef80b0",
+    "kind": "incident",
+    "title": "Redis Development Systems Hacked, Customer Data Exposed",
+    "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
+    "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+    "published": "2026-12-17T14:41:17.000Z",
+    "sources": [
+      "feed:securityweek"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "Redis"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-18T10:18:20.296Z",
     "changes": [
       "new"
     ]
