@@ -45,6 +45,12 @@ Product weight (0–3) is how central the product is to `profile.md`. The thresh
 | Watch | ≥ watch threshold | Read when you have time: relevant but not urgent |
 | Ignored | below | Off-stack, false positives, marketing; kept 14 days |
 
+Findings the judge classifies as **commentary** (opinion pieces, sponsored or vendor-contributed
+articles, explainers, retrospectives that only mention an incident as background) are always
+ignored unless known exploited or malicious. A specific false positive can be removed for good by
+adding its URL to `exclude` in `sources.json`: the collector never stores it again and drops it on
+the next run.
+
 Findings whose relevance is unclear are capped at Watch. The page shows the same explanation.
 
 ## Triage in the browser

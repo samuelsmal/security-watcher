@@ -8,6 +8,7 @@ export function score(finding, facts, policy) {
   const rel = facts.relevant === 'no' ? 0 : Math.max(0, ...products.map((p) => policy.productWeights[p]));
 
   if (rel === 0) return { verdict: 'ignore', score: 0, reasons: [facts.relevant === 'no' ? 'not about the watched stack' : 'no watched product identified'] };
+  if (facts.eventType === 'commentary' && !finding.kev && !finding.malware) return { verdict: 'ignore', score: 0, reasons: ['commentary, not a new incident or vulnerability'] };
   if (policy.ignoreEventTypes.includes(facts.eventType) && !finding.kev && !finding.malware) {
     return { verdict: 'ignore', score: 0, reasons: [`event type: ${facts.eventType}`] };
   }

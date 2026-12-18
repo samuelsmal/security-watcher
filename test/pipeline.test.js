@@ -201,3 +201,14 @@ test('feeds with an area keep every item; new areas match', () => {
   assert.ok(matcher.match('Snowflake customers hit by credential stuffing').areas.includes('other-clouds'));
   assert.deepEqual(matcher.match('Sapphire and sapling').areas, [], 'SAP terms are specific phrases');
 });
+
+test('excluded news URLs are skipped and dropped from the store, whatever the URL decoration', async () => {
+  const { excludedIds, dropExcluded } = await import('../src/collect.js');
+  const sources = { exclude: [{ url: 'https://www.example.com/news/a-blog-post/', reason: 'general blog post' }] };
+  const id = newsId('https://example.com/news/a-blog-post?utm_source=rss');
+  assert.ok(excludedIds(sources).has(id));
+  const store = { [id]: { id }, keep: { id: 'keep' } };
+  assert.equal(dropExcluded(store, sources), 1);
+  assert.deepEqual(Object.keys(store), ['keep']);
+  assert.equal(dropExcluded(store, {}), 0);
+});

@@ -103,3 +103,11 @@ test('disabled feeds: their findings are dropped and the source list shows them'
   assert.equal(list.find((s) => s.name === 'a').enabled, false);
   assert.deepEqual([list.find((s) => s.name === 'b').items, list.find((s) => s.name === 'nvd').error], [10, 'HTTP 503']);
 });
+
+test('commentary is always ignored unless known exploited or malicious', () => {
+  const facts = validateFacts({ relevant: 'yes', products: ['terraform'], eventType: 'commentary', credentialsAtRisk: true, impact: 'credential-exposure' });
+  assert.equal(facts.eventType, 'commentary');
+  const policy = validatePolicy({ ignoreEventTypes: [] });
+  assert.equal(score({ kev: false, malware: false, cvss: null }, facts, policy).verdict, 'ignore');
+  assert.notEqual(score({ kev: true, malware: false, cvss: null }, facts, policy).verdict, 'ignore');
+});
