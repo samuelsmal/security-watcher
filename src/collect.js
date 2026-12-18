@@ -52,6 +52,18 @@ export function dropExcluded(store, sources) {
   return n;
 }
 
+/** KEV dates were once stored as midnight UTC; they are dates. Returns the count fixed. */
+export function fixKevDates(store) {
+  let n = 0;
+  for (const f of Object.values(store)) {
+    if (f.sources?.[0] === 'kev' && f.sources.length === 1 && /^\d{4}-\d{2}-\d{2}T00:00:00\.000Z$/.test(f.published ?? '')) {
+      f.published = f.published.slice(0, 10);
+      n++;
+    }
+  }
+  return n;
+}
+
 /** Mark every stored CVE (or alias) that is in KEV. Returns the escalated ids. */
 export function escalateKev(store, kevCves, now) {
   const escalated = [];
@@ -87,6 +99,7 @@ async function main() {
   const only = values.only?.split(',');
 
   const store = await readJson(FINDINGS, {});
+  fixKevDates(store);
   const counts = { new: 0, changed: 0 };
   for (const src of SOURCES) {
     if (only && !only.includes(src.name)) continue;

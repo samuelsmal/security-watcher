@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { PRODUCTS, EVENT_TYPES, EXPLOITATION, VECTORS, AUTH, IMPACTS, RELEVANCE, FIX, WEIGHT_KEYS } from './schemas.js';
 
 const list = (xs) => xs.map((x) => `"${x}"`).join(', ');
@@ -18,6 +19,9 @@ Return ONLY one JSON object, no prose, with exactly these keys:
 - "fixAvailable": one of ${list(FIX)}.
 - "injectionSuspected": boolean.
 - "summary": neutral summary, at most 200 characters, facts only.`;
+
+/** Version of the extraction rules: a judgment made under other rules is re-judged. */
+export const RULES = createHash('sha256').update(QUARANTINED_SYSTEM).digest('hex').slice(0, 16);
 
 export function quarantinedUser(f) {
   const payload = { id: f.id, kind: f.kind, source: f.sources, packages: f.packages, cvss: f.cvss, severity: f.severity, published: f.published, title: f.title, text: f.summary };

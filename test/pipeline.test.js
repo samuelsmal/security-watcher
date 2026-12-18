@@ -129,7 +129,19 @@ test('kev: watched products only, recent only; returns full CVE set', () => {
     ['CVE-2026-33333'],
   );
   assert.ok(findings[0].kev);
+  assert.equal(findings[0].published, '2026-12-08'); // a date, shown without an invented time
   assert.ok(kevCves.has('CVE-2026-44444'));
+});
+
+test('fixKevDates turns stored midnight-UTC KEV dates back into dates, nothing else', async () => {
+  const { fixKevDates } = await import('../src/collect.js');
+  const store = {
+    a: { sources: ['kev'], published: '2026-12-08T00:00:00.000Z' },
+    b: { sources: ['ghsa', 'kev'], published: '2026-12-08T00:00:00.000Z' },
+    c: { sources: ['kev'], published: '2026-12-08' },
+  };
+  assert.equal(fixKevDates(store), 1);
+  assert.deepEqual([store.a.published, store.b.published, store.c.published], ['2026-12-08', '2026-12-08T00:00:00.000Z', '2026-12-08']);
 });
 
 test('k8s and nvd mapping', () => {

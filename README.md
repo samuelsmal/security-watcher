@@ -29,7 +29,10 @@ re-scores everything without LLM calls.
 Needs the repository secret `ANTHROPIC_API_KEY`. Without it the LLM steps skip and every finding
 shows as pending. Models: `claude-haiku-5-5` (quarantined) and `claude-sonnet-5-5` (privileged),
 overridable with the repository variables `QUARANTINED_MODEL` and `PRIVILEGED_MODEL`. At most 200
-quarantined calls per run, 4 in parallel.
+findings judged per run (each with one retry on unparsable output), 4 in parallel. Each judgment
+records a hash of the extraction prompt: when the prompt changes, findings judged under the old one
+are re-judged over the following runs (new and changed findings first) and keep their old verdict
+until then.
 
 ## Verdicts: Alerts, Watch, Ignored
 

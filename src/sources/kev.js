@@ -25,7 +25,7 @@ export function toFindings(feed, watchlist, now) {
         title: `${v.vendorProject} ${v.product}: ${v.vulnerabilityName ?? ''}`,
         summary: `${v.shortDescription ?? ''} Required action: ${v.requiredAction ?? ''}${v.knownRansomwareCampaignUse === 'Known' ? ' Used in ransomware campaigns.' : ''}`,
         url: `https://nvd.nist.gov/vuln/detail/${v.cveID}`,
-        published: v.dateAdded ? `${v.dateAdded}T00:00:00.000Z` : null,
+        published: /^\d{4}-\d{2}-\d{2}$/.test(v.dateAdded ?? '') ? v.dateAdded : null, // a date, not a time
         sources: [name],
         areas,
         kev: true,
