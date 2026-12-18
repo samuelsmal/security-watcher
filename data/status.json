@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-18T10:18:20.296Z",
+  "lastRun": "2026-12-18T10:28:09.312Z",
   "counts": {
-    "new": 65,
+    "new": 1,
     "changed": 0,
-    "escalatedKev": 1,
-    "pruned": 1,
-    "total": 703
+    "escalatedKev": 0,
+    "pruned": 0,
+    "total": 704
   },
   "sources": {
     "feed:aws-security-bulletins": {
@@ -116,32 +116,32 @@
     "feeds": {
       "ok": true,
       "count": 98,
-      "new": 24,
-      "ms": 1024
+      "new": 0,
+      "ms": 933
     },
     "ghsa": {
       "ok": true,
       "count": 6,
-      "new": 1,
-      "ms": 3732
+      "new": 0,
+      "ms": 4910
     },
     "k8s": {
       "ok": true,
       "count": 1,
       "new": 0,
-      "ms": 156
+      "ms": 154
     },
     "kev": {
       "ok": true,
       "count": 13,
       "new": 0,
-      "ms": 198
+      "ms": 218
     },
     "nvd": {
       "ok": true,
-      "count": 244,
-      "new": 40,
-      "ms": 61830
+      "count": 245,
+      "new": 1,
+      "ms": 63696
     }
   }
 }

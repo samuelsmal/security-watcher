@@ -4254,6 +4254,36 @@
       "severity"
     ]
   },
+  "CVE-2026-135907": {
+    "id": "CVE-2026-135907",
+    "kind": "vulnerability",
+    "title": "CVE-2026-135907: Stored cross-site scripting (XSS) in several modules of the administration panel of Daylight Studio FUEL CMS 1.4, such as Content, News, Activities and Posts. An authenticated attack…",
+    "summary": "Stored cross-site scripting (XSS) in several modules of the administration panel of Daylight Studio FUEL CMS 1.4, such as Content, News, Activities and Posts. An authenticated attacker could store malicious JavaScript code that would be executed in the browser of users who view the affected content.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135907",
+    "published": "2026-12-18T10:17:56.083Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-18T10:28:09.312Z",
+    "changedAt": "2026-12-18T10:28:09.312Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-135912": {
     "id": "CVE-2026-135912",
     "kind": "vulnerability",
