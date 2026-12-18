@@ -4,8 +4,11 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const https = (u) => (typeof u === 'string' && u.startsWith('https://') ? u : null);
 const key = (id) => String(id).replace(/[^A-Za-z0-9_-]/g, '_');
-const fmt = (iso) => { const d = new Date(iso); return Number.isNaN(d.getTime()) ? '' : d.toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' }); };
-const day = (iso) => { const d = new Date(iso); return Number.isNaN(d.getTime()) ? '' : d.toLocaleDateString([], { dateStyle: 'medium' }); };
+// ISO order (YYYY-MM-DD HH:MM, 24 h) in the browser's time zone, always with the zone name; date-only values stay dates.
+const parts = (d, o) => Object.fromEntries(new Intl.DateTimeFormat('en-GB', o).formatToParts(d).map((x) => [x.type, x.value]));
+const ymd = (p) => `${p.year}-${p.month}-${p.day}`;
+const fmt = (iso) => { const d = new Date(iso); if (Number.isNaN(d.getTime())) return ''; const p = parts(d, { year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZoneName: 'short' }); return `${ymd(p)} ${p.hour}:${p.minute} ${p.timeZoneName}`; };
+const when = (iso) => { if (/T\d{2}:\d{2}/.test(String(iso))) return fmt(iso); const d = new Date(iso); return Number.isNaN(d.getTime()) ? '' : ymd(parts(d, { year: 'numeric', month: '2-digit', day: '2-digit', timeZone: 'UTC' })); };
 const TABS = ['alert', 'watch', 'pending', 'ignore', 'sources'];
 
 let tab = 'alert', inbox = null;
@@ -107,12 +110,12 @@ function card(f) {
     f.score != null ? `<span class="chip">score ${esc(f.score)}</span>` : '',
     f.injectionSuspected ? '<span class="chip hot">Suspected injection</span>' : '',
     `<span>${esc(f.id)}</span>`,
-    f.published ? `<span>published ${esc(day(f.published))}</span>` : '',
+    f.published ? `<span>published ${esc(when(f.published))}</span>` : '',
   ].join('');
   const reasons = (f.reasons || []).filter((r) => !r.startsWith('affects ')).join(' · ');
   return `<article class="f${st === 'dismissed' ? ' is-dismissed' : ''}${st === 'new' || st === 'escalated' ? ' is-new' : ''}">
-    <div><h2>${pill}${esc(f.title)}</h2>${affectsHtml(f)}${reasons ? `<p>${esc(reasons)}</p>` : ''}${f.summary ? `<p style="color:var(--mute);font-size:14px">Source says: ${esc(f.summary)}</p>` : ''}<div class="meta">${chips}</div></div>
-    <div class="act">${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Source</a>` : ''}${st ? `<button type="button" data-id="${esc(f.id)}" data-act="${st === 'dismissed' ? 'undo' : 'dismiss'}">${st === 'dismissed' ? 'Undo' : 'Dismiss'}</button>` : ''}</div>
+    <div><h2>${pill}${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(f.title)}</a>` : esc(f.title)}</h2>${affectsHtml(f)}${reasons ? `<p>${esc(reasons)}</p>` : ''}${f.summary ? `<p class="says">Source says: ${esc(f.summary)}</p>` : ''}<div class="meta">${chips}</div></div>
+    <div class="act">${st ? `<button type="button" data-id="${esc(f.id)}" data-act="${st === 'dismissed' ? 'undo' : 'dismiss'}">${st === 'dismissed' ? 'Undo' : 'Dismiss'}</button>` : ''}</div>
   </article>`;
 }
 
@@ -120,10 +123,10 @@ function sourcesHtml(list) {
   const row = (s) => {
     const u = https(s.url);
     const health = !s.enabled ? 'switched off' : s.ok === false ? `failing: ${s.error || 'error'}` : s.ok ? `${s.items != null ? `${s.items} items, ` : ''}${s.kept ?? 0} kept in last run` : 'not run yet';
-    return `<div class="ig"><b>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a>` : esc(s.label)}</b> — ${esc(s.kind)} <span style="color:var(--mute)">(${esc(health)})</span></div>`;
+    return `<div class="ig"><b>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a>` : esc(s.label)}</b> — ${esc(s.kind)} <span class="mute">(${esc(health)})</span></div>`;
   };
   const on = list.filter((s) => s.enabled), off = list.filter((s) => !s.enabled);
-  return on.map(row).join('') + (off.length ? `<p class="empty" style="padding:16px 0 4px">Switched off in sources.json</p>${off.map(row).join('')}` : '');
+  return on.map(row).join('') + (off.length ? `<p class="empty off">Switched off in sources.json</p>${off.map(row).join('')}` : '');
 }
 
 function render() {

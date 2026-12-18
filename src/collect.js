@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { parseArgs } from 'node:util';
 import { readJson, writeJson, sortByKey } from './lib/store.js';
 import { makeMatcher } from './lib/match.js';
-import { upsert } from './lib/finding.js';
+import { upsert, newsId } from './lib/finding.js';
 import * as ghsa from './sources/ghsa.js';
 import * as kev from './sources/kev.js';
 import * as k8s from './sources/k8s.js';
@@ -35,6 +35,29 @@ export function dropDisabled(store, sources) {
   for (const [id, f] of Object.entries(store)) {
     if (off.size && f.sources?.length && f.sources.every((s) => off.has(s))) {
       delete store[id];
+      n++;
+    }
+  }
+  return n;
+}
+
+/** Ids of news items excluded in sources.json (same URL normalisation as the collector). */
+export const excludedIds = (sources) => new Set((sources.exclude ?? []).map((e) => (typeof e === 'string' ? e : e?.url)).filter(Boolean).map(newsId));
+
+/** Drop excluded findings from the store. Returns the count. */
+export function dropExcluded(store, sources) {
+  const ids = excludedIds(sources);
+  let n = 0;
+  for (const id of Object.keys(store)) if (ids.has(id)) { delete store[id]; n++; }
+  return n;
+}
+
+/** KEV dates were once stored as midnight UTC; they are dates. Returns the count fixed. */
+export function fixKevDates(store) {
+  let n = 0;
+  for (const f of Object.values(store)) {
+    if (f.sources?.[0] === 'kev' && f.sources.length === 1 && /^\d{4}-\d{2}-\d{2}T00:00:00\.000Z$/.test(f.published ?? '')) {
+      f.published = f.published.slice(0, 10);
       n++;
     }
   }
@@ -72,9 +95,11 @@ async function main() {
     warn: (src, msg) => (ctx.status[src] = { ...(ctx.status[src] ?? {}), warning: msg }),
   };
   ctx.matcher = makeMatcher(ctx.watchlist);
+  ctx.excluded = excludedIds(ctx.sources);
   const only = values.only?.split(',');
 
   const store = await readJson(FINDINGS, {});
+  fixKevDates(store);
   const counts = { new: 0, changed: 0 };
   for (const src of SOURCES) {
     if (only && !only.includes(src.name)) continue;
@@ -83,6 +108,7 @@ async function main() {
       const found = await src.collect(ctx);
       let fresh = 0;
       for (const f of found) {
+        if (ctx.excluded.has(f.id)) continue;
         const ch = upsert(store, f, now);
         if (ch[0] === 'new') fresh++;
         else if (ch.length) counts.changed++;
@@ -95,7 +121,7 @@ async function main() {
     console.log(`${src.name}: ${JSON.stringify(ctx.status[src.name])}`);
   }
   const escalated = ctx.kevCves ? escalateKev(store, ctx.kevCves, now) : [];
-  const pruned = prune(store, nowDate) + dropDisabled(store, ctx.sources);
+  const pruned = prune(store, nowDate) + dropDisabled(store, ctx.sources) + dropExcluded(store, ctx.sources);
 
   await writeJson(FINDINGS, sortByKey(store));
   await writeJson(STATUS, { lastRun: now, counts: { ...counts, escalatedKev: escalated.length, pruned, total: Object.keys(store).length }, sources: sortByKey(ctx.status) });

@@ -129,7 +129,19 @@ test('kev: watched products only, recent only; returns full CVE set', () => {
     ['CVE-2026-33333'],
   );
   assert.ok(findings[0].kev);
+  assert.equal(findings[0].published, '2026-12-08'); // a date, shown without an invented time
   assert.ok(kevCves.has('CVE-2026-44444'));
+});
+
+test('fixKevDates turns stored midnight-UTC KEV dates back into dates, nothing else', async () => {
+  const { fixKevDates } = await import('../src/collect.js');
+  const store = {
+    a: { sources: ['kev'], published: '2026-12-08T00:00:00.000Z' },
+    b: { sources: ['ghsa', 'kev'], published: '2026-12-08T00:00:00.000Z' },
+    c: { sources: ['kev'], published: '2026-12-08' },
+  };
+  assert.equal(fixKevDates(store), 1);
+  assert.deepEqual([store.a.published, store.b.published, store.c.published], ['2026-12-08', '2026-12-08T00:00:00.000Z', '2026-12-08']);
 });
 
 test('k8s and nvd mapping', () => {
@@ -200,4 +212,15 @@ test('feeds with an area keep every item; new areas match', () => {
   assert.deepEqual(areasForKev(watchlist, 'Fortinet', 'FortiOS'), ['perimeter']);
   assert.ok(matcher.match('Snowflake customers hit by credential stuffing').areas.includes('other-clouds'));
   assert.deepEqual(matcher.match('Sapphire and sapling').areas, [], 'SAP terms are specific phrases');
+});
+
+test('excluded news URLs are skipped and dropped from the store, whatever the URL decoration', async () => {
+  const { excludedIds, dropExcluded } = await import('../src/collect.js');
+  const sources = { exclude: [{ url: 'https://www.example.com/news/a-blog-post/', reason: 'general blog post' }] };
+  const id = newsId('https://example.com/news/a-blog-post?utm_source=rss');
+  assert.ok(excludedIds(sources).has(id));
+  const store = { [id]: { id }, keep: { id: 'keep' } };
+  assert.equal(dropExcluded(store, sources), 1);
+  assert.deepEqual(Object.keys(store), ['keep']);
+  assert.equal(dropExcluded(store, {}), 0);
 });

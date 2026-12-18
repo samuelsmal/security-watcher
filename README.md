@@ -29,7 +29,10 @@ re-scores everything without LLM calls.
 Needs the repository secret `ANTHROPIC_API_KEY`. Without it the LLM steps skip and every finding
 shows as pending. Models: `claude-haiku-5-5` (quarantined) and `claude-sonnet-5-5` (privileged),
 overridable with the repository variables `QUARANTINED_MODEL` and `PRIVILEGED_MODEL`. At most 200
-quarantined calls per run, 4 in parallel.
+findings judged per run (each with one retry on unparsable output), 4 in parallel. Each judgment
+records a hash of the extraction prompt: when the prompt changes, findings judged under the old one
+are re-judged over the following runs (new and changed findings first) and keep their old verdict
+until then.
 
 ## Verdicts: Alerts, Watch, Ignored
 
@@ -44,6 +47,12 @@ Product weight (0–3) is how central the product is to `profile.md`. The thresh
 | Alerts | ≥ alert threshold | Act today: exploited, compromised release, vendor breach exposing credentials, critical unauthenticated flaw in a core product |
 | Watch | ≥ watch threshold | Read when you have time: relevant but not urgent |
 | Ignored | below | Off-stack, false positives, marketing; kept 14 days |
+
+Findings the judge classifies as **commentary** (opinion pieces, sponsored or vendor-contributed
+articles, explainers, retrospectives that only mention an incident as background) are always
+ignored unless known exploited or malicious. A specific false positive can be removed for good by
+adding its URL to `exclude` in `sources.json`: the collector never stores it again and drops it on
+the next run.
 
 Findings whose relevance is unclear are capped at Watch. The page shows the same explanation.
 

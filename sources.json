@@ -1,5 +1,11 @@
 {
-  "$comment": "RSS/Atom feeds for incident news. Policy: original reporting, official vendor/project channels, or research teams of established security vendors with a track record of original discoveries; no aggregators. Set enabled:false to switch a feed off. Items are kept only if they mention a watchlist term, except for feeds with an \"area\": every item of those is kept and tagged with that area. A failing feed is logged in data/status.json and never fails the run.",
+  "$comment": "RSS/Atom feeds for incident news. Policy: original reporting, official vendor/project channels, or research teams of established security vendors with a track record of original discoveries; no aggregators. Set enabled:false to switch a feed off. Items are kept only if they mention a watchlist term, except for feeds with an \"area\": every item of those is kept and tagged with that area. A failing feed is logged in data/status.json and never fails the run. exclude: news URLs that are never listed (false positives); the next collector run drops them from the database.",
+  "exclude": [
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "reason": "sponsored general blog post, no new incident"
+    }
+  ],
   "feeds": [
     {
       "name": "thehackernews",

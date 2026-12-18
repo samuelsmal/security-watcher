@@ -6,7 +6,7 @@ import { extractJson } from '../src/judge/llm.js';
 import { extractFacts, needsJudgment } from '../src/judge.js';
 import { buildInbox } from '../src/judge/inbox.js';
 import { summarize } from '../src/notify.js';
-import { quarantinedUser, QUARANTINED_SYSTEM, PRIVILEGED_SYSTEM } from '../src/judge/prompts.js';
+import { quarantinedUser, QUARANTINED_SYSTEM, PRIVILEGED_SYSTEM, RULES } from '../src/judge/prompts.js';
 import { makeFinding } from '../src/lib/finding.js';
 
 const policy = validatePolicy({ ...DEFAULT_POLICY, productWeights: { ...DEFAULT_POLICY.productWeights, vault: 3, terraform: 3, kafka: 3 } });
@@ -72,8 +72,16 @@ test('quarantined call: one finding, no profile, no tools; output validated', as
 
 test('needsJudgment re-queues changed findings, KEV first', () => {
   const store = { a: { ...vuln({}), id: 'a' }, b: { ...vuln({ kev: true }), id: 'b' }, c: { ...vuln({}), id: 'c' } };
-  const judgments = { a: { for: store.a.changedAt }, c: { for: 'older' } };
-  assert.deepEqual(needsJudgment(store, judgments).map((f) => f.id), ['b', 'c']);
+  const judgments = { a: { for: store.a.changedAt, rules: 'r1' }, c: { for: 'older', rules: 'r1' } };
+  assert.deepEqual(needsJudgment(store, judgments, 'r1').map((f) => f.id), ['b', 'c']);
+});
+
+test('needsJudgment re-judges findings judged under older extraction rules, after changed ones', () => {
+  const at = (id, changedAt) => ({ ...vuln({}), id, changedAt });
+  const store = { old: at('old', '2026-12-01T00:00:00.000Z'), recent: at('recent', '2026-12-10T00:00:00.000Z'), fresh: at('fresh', '2026-12-11T00:00:00.000Z'), ok: at('ok', '2026-12-11T00:00:00.000Z') };
+  const judgments = { old: { for: store.old.changedAt }, recent: { for: store.recent.changedAt, rules: 'r0' }, ok: { for: store.ok.changedAt, rules: 'r1' } };
+  assert.deepEqual(needsJudgment(store, judgments, 'r1').map((f) => f.id), ['fresh', 'recent', 'old']);
+  assert.match(RULES, /^[0-9a-f]{16}$/);
 });
 
 test('inbox and notify: only code-derived fields reach the privileged side', () => {
@@ -102,4 +110,12 @@ test('disabled feeds: their findings are dropped and the source list shows them'
   const list = sourceList(sources, { sources: { 'feed:b': { ok: true, items: 10, count: 2 }, nvd: { ok: false, error: 'HTTP 503' } } });
   assert.equal(list.find((s) => s.name === 'a').enabled, false);
   assert.deepEqual([list.find((s) => s.name === 'b').items, list.find((s) => s.name === 'nvd').error], [10, 'HTTP 503']);
+});
+
+test('commentary is always ignored unless known exploited or malicious', () => {
+  const facts = validateFacts({ relevant: 'yes', products: ['terraform'], eventType: 'commentary', credentialsAtRisk: true, impact: 'credential-exposure' });
+  assert.equal(facts.eventType, 'commentary');
+  const policy = validatePolicy({ ignoreEventTypes: [] });
+  assert.equal(score({ kev: false, malware: false, cvss: null }, facts, policy).verdict, 'ignore');
+  assert.notEqual(score({ kev: true, malware: false, cvss: null }, facts, policy).verdict, 'ignore');
 });

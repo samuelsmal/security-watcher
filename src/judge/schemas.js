@@ -18,7 +18,7 @@ export const PRODUCTS = [
   'grafana', 'prometheus', 'opentelemetry', 'other',
 ];
 
-export const EVENT_TYPES = ['vulnerability', 'malicious-package', 'supply-chain-compromise', 'vendor-breach', 'attack-technique', 'advisory-update', 'product-news', 'other'];
+export const EVENT_TYPES = ['vulnerability', 'malicious-package', 'supply-chain-compromise', 'vendor-breach', 'attack-technique', 'advisory-update', 'product-news', 'commentary', 'other'];
 export const EXPLOITATION = ['in-the-wild', 'public-poc', 'none-known', 'unknown'];
 export const VECTORS = ['network', 'adjacent', 'local', 'physical', 'unknown'];
 export const AUTH = ['none', 'low', 'high', 'unknown'];
