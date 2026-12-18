@@ -4,9 +4,11 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const https = (u) => (typeof u === 'string' && u.startsWith('https://') ? u : null);
 const key = (id) => String(id).replace(/[^A-Za-z0-9_-]/g, '_');
-// Times in the browser's time zone, always with the zone name; date-only values stay dates.
-const fmt = (iso) => { const d = new Date(iso); return Number.isNaN(d.getTime()) ? '' : d.toLocaleString([], { year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', timeZoneName: 'short' }); };
-const when = (iso) => (/T\d{2}:\d{2}/.test(String(iso)) ? fmt(iso) : (() => { const d = new Date(iso); return Number.isNaN(d.getTime()) ? '' : d.toLocaleDateString([], { dateStyle: 'medium', timeZone: 'UTC' }); })());
+// ISO order (YYYY-MM-DD HH:MM, 24 h) in the browser's time zone, always with the zone name; date-only values stay dates.
+const parts = (d, o) => Object.fromEntries(new Intl.DateTimeFormat('en-GB', o).formatToParts(d).map((x) => [x.type, x.value]));
+const ymd = (p) => `${p.year}-${p.month}-${p.day}`;
+const fmt = (iso) => { const d = new Date(iso); if (Number.isNaN(d.getTime())) return ''; const p = parts(d, { year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZoneName: 'short' }); return `${ymd(p)} ${p.hour}:${p.minute} ${p.timeZoneName}`; };
+const when = (iso) => { if (/T\d{2}:\d{2}/.test(String(iso))) return fmt(iso); const d = new Date(iso); return Number.isNaN(d.getTime()) ? '' : ymd(parts(d, { year: 'numeric', month: '2-digit', day: '2-digit', timeZone: 'UTC' })); };
 const TABS = ['alert', 'watch', 'pending', 'ignore', 'sources'];
 
 let tab = 'alert', inbox = null;
