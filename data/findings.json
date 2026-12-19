@@ -2569,6 +2569,66 @@
     ],
     "affected": []
   },
+  "CVE-2026-124706": {
+    "id": "CVE-2026-124706",
+    "kind": "vulnerability",
+    "title": "CVE-2026-124706: In Progress Telerik UI for ASP.NET Core and Telerik UI for ASP.NET MVC, the server-side JavaScript initializer writes string values for url options into initialization scripts withou…",
+    "summary": "In Progress Telerik UI for ASP.NET Core and Telerik UI for ASP.NET MVC, the server-side JavaScript initializer writes string values for url options into initialization scripts without JavaScript string encoding. In an application that supplies attacker-controlled URL values to an affected component, an attacker with permission to supply those values can inject JavaScript into the initialization script. When another user loads the affected page, the script can execute in that user's browser in the application's origin, potentially compromising data accessible to that user.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124706",
+    "published": "2026-12-18T17:17:54.083Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.4,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-124707": {
+    "id": "CVE-2026-124707",
+    "kind": "vulnerability",
+    "title": "CVE-2026-124707: In Progress Telerik UI for ASP.NET Core and Telerik UI for ASP.NET MVC, client template processing can HTML-decode previously encoded content. Affected paths include ToClientTemplate…",
+    "summary": "In Progress Telerik UI for ASP.NET Core and Telerik UI for ASP.NET MVC, client template processing can HTML-decode previously encoded content. Affected paths include ToClientTemplate() and Grid client template settings. In an application that incorporates attacker-controlled values into affected templates, an attacker with permission to supply those values can cause encoded content to become active markup. When another user renders the affected content, JavaScript can execute in that user's browser in the application's origin, potentially compromising data accessible to that user.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124707",
+    "published": "2026-12-18T17:17:54.283Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.4,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-125462": {
     "id": "CVE-2026-125462",
     "kind": "vulnerability",
@@ -3375,6 +3435,36 @@
     "incident": false,
     "firstSeen": "2026-12-16T15:17:31.362Z",
     "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-132558": {
+    "id": "CVE-2026-132558",
+    "kind": "vulnerability",
+    "title": "CVE-2026-132558: Temporal Server authorizes the OperatorService operations AddSearchAttributes and RemoveSearchAttributes as namespace-scoped operations that require the administrator role in the req…",
+    "summary": "Temporal Server authorizes the OperatorService operations AddSearchAttributes and RemoveSearchAttributes as namespace-scoped operations that require the administrator role in the request namespace, but with Elasticsearch visibility these operations change the custom search attribute definitions that every namespace on the visibility index reads. An authenticated caller who holds the administrator role in one namespace can therefore add or remove custom search attributes for every namespace in the cluster. Removing an attribute that another namespace uses makes the server reject that namespace…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132558",
+    "published": "2026-12-18T18:18:48.880Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "Elasticsearch"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.1,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
     "changes": [
       "new"
     ]
@@ -4695,15 +4785,15 @@
     "packages": [],
     "aliases": [],
     "affected": [],
-    "cvss": null,
-    "severity": null,
+    "cvss": 9.8,
+    "severity": "critical",
     "kev": false,
     "malware": false,
     "incident": false,
     "firstSeen": "2026-12-16T15:17:31.362Z",
-    "changedAt": "2026-12-16T15:17:31.362Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
     "changes": [
-      "new"
+      "severity"
     ]
   },
   "CVE-2026-136989": {
@@ -5219,6 +5309,37 @@
       "severity"
     ]
   },
+  "CVE-2026-137925": {
+    "id": "CVE-2026-137925",
+    "kind": "vulnerability",
+    "title": "CVE-2026-137925: An Execution with Unnecessary Privileges vulnerability in custom training jobs in Google Cloud Vertex AI prior to 2026-11-09 on Google Cloud allows an authenticated attacker permitte…",
+    "summary": "An Execution with Unnecessary Privileges vulnerability in custom training jobs in Google Cloud Vertex AI prior to 2026-11-09 on Google Cloud allows an authenticated attacker permitted to create custom jobs to obtain the project's Vertex AI Service Agent credentials and act with elevated service agent permissions using misconfigured Google-provided training container images. This vulnerability was patched on 09 November 2026, and no customer action is needed.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137925",
+    "published": "2026-12-18T12:18:42.210Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "other-clouds"
+    ],
+    "terms": [
+      "Google Cloud",
+      "Vertex AI"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.4,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-138046": {
     "id": "CVE-2026-138046",
     "kind": "vulnerability",
@@ -5601,8 +5722,8 @@
     "packages": [],
     "aliases": [],
     "affected": [],
-    "cvss": null,
-    "severity": null,
+    "cvss": 6.5,
+    "severity": "medium",
     "kev": false,
     "malware": false,
     "incident": false,
@@ -12133,6 +12254,38 @@
       "new"
     ]
   },
+  "CVE-2026-150244": {
+    "id": "CVE-2026-150244",
+    "kind": "vulnerability",
+    "title": "CVE-2026-150244: phpIPAM before 1.9.4 contains a stored cross-site scripting vulnerability in the Vaults certificate views, where vault-items-certificates.php and vault-item-details-general.php print…",
+    "summary": "phpIPAM before 1.9.4 contains a stored cross-site scripting vulnerability in the Vaults certificate views, where vault-items-certificates.php and vault-item-details-general.php print the subject, issuer and subjectAltName values returned by openssl_x509_parse() into the HTML response without escaping. A user with write access to a vault can import a certificate whose Common Name or other fields contain script, which executes in the browser of any user who opens the vault's certificate list or details view, allowing actions with that user's session and access to data shown in the unlocked vaul…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150244",
+    "published": "2026-12-18T21:18:11.113Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "k8s-edge-iac",
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSL",
+      "Vault"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-150257": {
     "id": "CVE-2026-150257",
     "kind": "vulnerability",
@@ -13650,6 +13803,36 @@
       "new"
     ]
   },
+  "CVE-2026-152009": {
+    "id": "CVE-2026-152009",
+    "kind": "vulnerability",
+    "title": "CVE-2026-152009: Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js requi…",
+    "summary": "Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js require() to load a plugin in the main server process after upload. An authenticated builder able to install a datasource plugin can cause its code to run with the server process's privileges, which may be root in the default container. Version 4.0.0 fixes the issue.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152009",
+    "published": "2026-12-19T06:38:47.637Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.4,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-152067": {
     "id": "CVE-2026-152067",
     "kind": "vulnerability",
@@ -13826,6 +14009,36 @@
     "incident": false,
     "firstSeen": "2026-12-16T00:12:31.320Z",
     "changedAt": "2026-12-16T00:12:31.320Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-152690": {
+    "id": "CVE-2026-152690",
+    "kind": "vulnerability",
+    "title": "CVE-2026-152690: In JetBrains Rider before 2026.3.2 code execution was possible in untrusted projects via Claude Code hook migration",
+    "summary": "In JetBrains Rider before 2026.3.2 code execution was possible in untrusted projects via Claude Code hook migration",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152690",
+    "published": "2026-12-18T17:18:11.093Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "Claude Code"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.8,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
     "changes": [
       "new"
     ]
@@ -14963,8 +15176,8 @@
     "packages": [],
     "aliases": [],
     "affected": [],
-    "cvss": null,
-    "severity": null,
+    "cvss": 3.3,
+    "severity": "low",
     "kev": false,
     "malware": false,
     "incident": false,
@@ -14995,8 +15208,8 @@
     "packages": [],
     "aliases": [],
     "affected": [],
-    "cvss": null,
-    "severity": null,
+    "cvss": 5.5,
+    "severity": "medium",
     "kev": false,
     "malware": false,
     "incident": false,
@@ -15025,13 +15238,43 @@
     "packages": [],
     "aliases": [],
     "affected": [],
-    "cvss": null,
-    "severity": null,
+    "cvss": 7.5,
+    "severity": "high",
     "kev": false,
     "malware": false,
     "incident": false,
     "firstSeen": "2026-12-17T10:54:04.596Z",
-    "changedAt": "2026-12-17T10:54:04.596Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "severity"
+    ]
+  },
+  "CVE-2026-154579": {
+    "id": "CVE-2026-154579",
+    "kind": "vulnerability",
+    "title": "CVE-2026-154579: A flaw was found in Red Hat Advanced Cluster Management for Kubernetes (RHACM) in the multiclusterhub-operator. During the window between operator installation and the first creation…",
+    "summary": "A flaw was found in Red Hat Advanced Cluster Management for Kubernetes (RHACM) in the multiclusterhub-operator. During the window between operator installation and the first creation of the MulticlusterHub custom resource (CR), a user with namespace edit permissions can create the MulticlusterHub CR in a namespace they control, causing the operator to create its privileged resources in that namespace. This allows privilege escalation on affected clusters. Clusters with an existing MulticlusterHub CR are not affected, as the operator rejects creation of additional instances.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154579",
+    "published": "2026-12-18T11:17:56.733Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Kubernetes"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.1,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
     "changes": [
       "new"
     ]
@@ -15055,8 +15298,8 @@
     "packages": [],
     "aliases": [],
     "affected": [],
-    "cvss": null,
-    "severity": null,
+    "cvss": 6.5,
+    "severity": "medium",
     "kev": false,
     "malware": false,
     "incident": false,
@@ -15276,6 +15519,66 @@
       "new"
     ]
   },
+  "CVE-2026-155222": {
+    "id": "CVE-2026-155222",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155222: Server-side request forgery exists in remote URL loading in Amazon Deep Java Library before 0.37.0. This might allow an actor who controls an artifact URL to send requests to non-pub…",
+    "summary": "Server-side request forgery exists in remote URL loading in Amazon Deep Java Library before 0.37.0. This might allow an actor who controls an artifact URL to send requests to non-public network destinations via a URL that points to one directly or through an HTTP redirect. These destinations include the cloud instance metadata service. The actor might also be able to learn each destination's reachability, error text, and a digest of the response. To remediate this issue, users should upgrade to version 0.37.0 or later, which refuses non-public destinations for HTTP and HTTPS URLs. In 0.37.0 a…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155222",
+    "published": "2026-12-18T20:19:14.603Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-155240": {
+    "id": "CVE-2026-155240",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155240: A flaw was found in the Node Feature Discovery (NFD) Operator. When the operator is installed through OLMv0 with role aggregation enabled, a user with admin or edit access to a singl…",
+    "summary": "A flaw was found in the Node Feature Discovery (NFD) Operator. When the operator is installed through OLMv0 with role aggregation enabled, a user with admin or edit access to a single namespace can create NodeFeature and NodeFeatureRule resources in that namespace. The NFD master processes these resources from every namespace by default and applies them to nodes with its own permissions. As a result, the user can add, overwrite or remove node labels and annotations outside the kubernetes.io domain, including labels set by other components, and can replace extended resources advertised by node…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155240",
+    "published": "2026-12-18T11:17:56.947Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Kubernetes"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-155356": {
     "id": "CVE-2026-155356",
     "kind": "vulnerability",
@@ -15424,6 +15727,246 @@
     "incident": false,
     "firstSeen": "2026-12-18T10:18:20.296Z",
     "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-155639": {
+    "id": "CVE-2026-155639",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155639: RSSBox before 2026.12.7 contains a stored cross-site scripting vulnerability that allows attackers controlling a LibreTranslate server to inject scripts by returning malicious error…",
+    "summary": "RSSBox before 2026.12.7 contains a stored cross-site scripting vulnerability that allows attackers controlling a LibreTranslate server to inject scripts by returning malicious error messages. Unescaped error text is written to Agent.log and rendered with mark_safe() in AgentAdmin.show_log, executing JavaScript in the administrator's Django admin session.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155639",
+    "published": "2026-12-18T14:18:11.700Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.3,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-155660": {
+    "id": "CVE-2026-155660",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155660: Robusta before 0.55.0 contains a missing authentication vulnerability that allows network-adjacent attackers to invoke playbook actions via the runner's POST /api/trigger endpoint. A…",
+    "summary": "Robusta before 0.55.0 contains a missing authentication vulnerability that allows network-adjacent attackers to invoke playbook actions via the runner's POST /api/trigger endpoint. Attackers with network access, such as a compromised pod, can supply action_name and action_params to drain nodes or restart workloads using the runner's Kubernetes service account.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155660",
+    "published": "2026-12-18T13:18:04.970Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Kubernetes"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-155681": {
+    "id": "CVE-2026-155681",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155681: RSSBox before 2026.12.7 contains a stored cross-site scripting vulnerability that allows attackers to inject scripts because DigestAdmin.show_log renders the Digest.log field with ma…",
+    "summary": "RSSBox before 2026.12.7 contains a stored cross-site scripting vulnerability that allows attackers to inject scripts because DigestAdmin.show_log renders the Digest.log field with mark_safe(). Attackers controlling a summarizer endpoint error response or a subscribed feed article title can store unescaped HTML and JavaScript that executes in the administrator's Django admin session.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155681",
+    "published": "2026-12-18T14:18:15.220Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.3,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-155725": {
+    "id": "CVE-2026-155725",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155725: ### Summary `MultiPartParser` read the `charset` parameter from a `multipart/form-data` request's `Content-Type` header and passed it to Python's `codecs` registry to decode field na…",
+    "summary": "### Summary `MultiPartParser` read the `charset` parameter from a `multipart/form-data` request's `Content-Type` header and passed it to Python's `codecs` registry to decode field names, filenames, and text field values. Because any registered Python codec was accepted - including `punycode`, whose decoder runs in quadratic time (`O(n^2)`) - a single unauthenticated multipart request well within default limits could block the worker's event loop for seconds to minutes. ### Details In `starlette/formparsers.py`, `MultiPartParser.parse()` extracted `charset` from `Content-Type: multipart/form-d…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155725",
+    "published": "2026-12-18T16:18:23.753Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "CPython"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-155792": {
+    "id": "CVE-2026-155792",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155792: apexcharts.js 7.1.0 before 8.10.1 contains a stored cross-site scripting vulnerability in the endpointRow helper of the default dumbbell chart tooltip. Attackers controlling dumbbell…",
+    "summary": "apexcharts.js 7.1.0 before 8.10.1 contains a stored cross-site scripting vulnerability in the endpointRow helper of the default dumbbell chart tooltip. Attackers controlling dumbbell chart series data can inject HTML into series names or colours to execute JavaScript when users hover over the chart.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155792",
+    "published": "2026-12-18T20:19:15.720Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-155793": {
+    "id": "CVE-2026-155793",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155793: apexcharts.js 7.1.0 before 8.10.1 contains a cross-site scripting vulnerability that allows attackers to inject script by supplying unescaped streamgraph series names. Attackers can…",
+    "summary": "apexcharts.js 7.1.0 before 8.10.1 contains a cross-site scripting vulnerability that allows attackers to inject script by supplying unescaped streamgraph series names. Attackers can store malicious series names that the tooltip handler in src/modules/settings/Defaults.js renders as HTML, executing JavaScript when users hover over the chart.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155793",
+    "published": "2026-12-18T20:19:15.893Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-155807": {
+    "id": "CVE-2026-155807",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155807: qcadoo MES before 3.2.3 contains a reflected cross-site scripting vulnerability in the login and password change pages of the qcadoo framework, where the targetUrl parameter of /logi…",
+    "summary": "qcadoo MES before 3.2.3 contains a reflected cross-site scripting vulnerability in the login and password change pages of the qcadoo framework, where the targetUrl parameter of /login.html is written unescaped into a JavaScript string in login.jsp and the token parameter of /passwordChange.html is written unescaped into an HTML attribute in passwordChange.jsp. An unauthenticated attacker can send a crafted link that runs script in the browser of a user who opens it, which, when the user is signed in, can perform actions with that user's session, such as uploading a plugin through the plugin i…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155807",
+    "published": "2026-12-18T20:19:16.670Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-155918": {
+    "id": "CVE-2026-155918",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155918: Sudo 1.8.6 through 1.9.17p2 contains a privilege escalation vulnerability that allows local users to bypass site Defaults settings because sudo_sss_getdefs() treats failed SSSD cn=de…",
+    "summary": "Sudo 1.8.6 through 1.9.17p2 contains a privilege escalation vulnerability that allows local users to bypass site Defaults settings because sudo_sss_getdefs() treats failed SSSD cn=defaults queries as non-fatal. Users with an SSSD sudo rule can freeze their sudo process via the cgroup v2 freezer until sssd_sudo drops the connection, losing runas_default and running commands as root.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155918",
+    "published": "2026-12-18T21:18:28.660Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "sudo"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.3,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
     "changes": [
       "new"
     ]
@@ -15883,6 +16426,45 @@
     ],
     "affected": []
   },
+  "CVE-2026-5530": {
+    "id": "CVE-2026-5530",
+    "kind": "vulnerability",
+    "title": "Ollama Model Pull API server-side request forgery",
+    "summary": "A flaw has been found in Ollama up to 18.1. This issue affects some unknown processing of the file server/download.go of the component Model Pull API. Executing a manipulation can lead to server-side request forgery. The attack can be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "url": "https://github.com/advisories/GHSA-r4wp-gg33-whwg",
+    "published": "2026-04-05T03:30:23Z",
+    "sources": [
+      "ghsa"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [],
+    "packages": [
+      "go:github.com/ollama/ollama"
+    ],
+    "aliases": [
+      "GHSA-r4wp-gg33-whwg"
+    ],
+    "affected": [
+      {
+        "ecosystem": "go",
+        "name": "github.com/ollama/ollama",
+        "vulnerable": ">= 0.18.0, <= 0.18.1",
+        "patched": null
+      }
+    ],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-59718": {
     "id": "CVE-2026-59718",
     "kind": "vulnerability",
@@ -16242,6 +16824,36 @@
     ],
     "affected": []
   },
+  "CVE-2026-66962": {
+    "id": "CVE-2026-66962",
+    "kind": "vulnerability",
+    "title": "CVE-2026-66962: Use of Components with Known Vulnerabilities in bundled third-party Java Archive (.jar) and Dynamic Link Library (.dll) dependencies in HCL AppScan Source allows a low-privileged loca…",
+    "summary": "Use of Components with Known Vulnerabilities in bundled third-party Java Archive (.jar) and Dynamic Link Library (.dll) dependencies in HCL AppScan Source allows a low-privileged local attacker to compromise data integrity or cause a partial denial of service via crafted project/configuration inputs or exploitation.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66962",
+    "published": "2026-12-18T15:18:34.550Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.5,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-67532": {
     "id": "CVE-2026-67532",
     "kind": "vulnerability",
@@ -16340,6 +16952,45 @@
       "areas"
     ],
     "affected": []
+  },
+  "CVE-2026-69148": {
+    "id": "CVE-2026-69148",
+    "kind": "vulnerability",
+    "title": "MLflow: CreateModelVersion source validation does not check READ permission on referenced run_id",
+    "summary": "### Affected / Patched Affected: MLflow deployments using the built-in basic-auth plugin, before 3.15.0. Fixed in **3.15.0** — `CreateModelVersion` now requires READ permission on the source `run_id`/`model_id` (https://github.com/mlflow/mlflow/pull/24293). ### Summary The `_validate_source_run` and `_validate_source_model` functions in `mlflow/server/handlers.py` verify that a model version source path is within the artifact directory of a specified run or logged model, but do not check whether the caller has READ permission on that run or model. An authenticated MLflow user can therefore re…",
+    "url": "https://github.com/advisories/GHSA-gqch-g4w5-7qcw",
+    "published": "2026-08-17T21:59:09Z",
+    "sources": [
+      "ghsa"
+    ],
+    "areas": [
+      "azure-databricks"
+    ],
+    "terms": [],
+    "packages": [
+      "pip:mlflow"
+    ],
+    "aliases": [
+      "GHSA-gqch-g4w5-7qcw"
+    ],
+    "affected": [
+      {
+        "ecosystem": "pip",
+        "name": "mlflow",
+        "vulnerable": "< 3.15.0",
+        "patched": "3.15.0"
+      }
+    ],
+    "cvss": 7.1,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
   },
   "CVE-2026-71484": {
     "id": "CVE-2026-71484",
@@ -16804,6 +17455,66 @@
       "new"
     ],
     "affected": []
+  },
+  "CVE-2026-81183": {
+    "id": "CVE-2026-81183",
+    "kind": "vulnerability",
+    "title": "CVE-2026-81183: OSP Director Operator Dev Tools provides dev tools for OpenStack Kubernetes Operators. Prior to commit 35a1c6d946fb9de6fa91e4c61666d871431abf48, in the CNOSP demo surfaced in osp-dire…",
+    "summary": "OSP Director Operator Dev Tools provides dev tools for OpenStack Kubernetes Operators. Prior to commit 35a1c6d946fb9de6fa91e4c61666d871431abf48, in the CNOSP demo surfaced in osp-director-dev-tools, a \"demo\" OpenShift user is created and given cluster-admin access. This allows this demo user unrestricted control of the cluster. Commit 35a1c6d946fb9de6fa91e4c61666d871431abf48 contains a patch. Not using the CNOSP demo functionality avoids the problem.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81183",
+    "published": "2026-12-18T19:18:04.363Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Kubernetes"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.1,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-81184": {
+    "id": "CVE-2026-81184",
+    "kind": "vulnerability",
+    "title": "CVE-2026-81184: OSP Director Operator Dev Tools provides dev tools for OpenStack Kubernetes Operators. Prior to commit 34d58cf791ec32fe9a4ae98e0cc6a4da63fb291e, the CNOSP demo in osp-director-dev-too…",
+    "summary": "OSP Director Operator Dev Tools provides dev tools for OpenStack Kubernetes Operators. Prior to commit 34d58cf791ec32fe9a4ae98e0cc6a4da63fb291e, the CNOSP demo in osp-director-dev-tools grants a permissive OpenShift SecurityContextConstraints policy to all authenticated principals. An authenticated user or service account with permission to create pods can run containers as root with privilege escalation and host ports, bypassing normal container isolation restrictions. Commit 34d58cf791ec32fe9a4ae98e0cc6a4da63fb291e fixes the issue.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81184",
+    "published": "2026-12-18T19:18:04.510Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Kubernetes"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.1,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
   },
   "CVE-2026-81510": {
     "id": "CVE-2026-81510",
@@ -17665,6 +18376,36 @@
       "severity"
     ]
   },
+  "CVE-2026-96621": {
+    "id": "CVE-2026-96621",
+    "kind": "vulnerability",
+    "title": "CVE-2026-96621: Haraka is a Node.js mail server. Prior to version 1.4.2, Haraka's inbound email header parser uses an unanchored regular expression whose worst-case processing time grows quadraticall…",
+    "summary": "Haraka is a Node.js mail server. Prior to version 1.4.2, Haraka's inbound email header parser uses an unanchored regular expression whose worst-case processing time grows quadratically with header length. An unauthenticated sender can cause a worker's event loop to stall while it parses an email, interrupting service for the entire server in a single-worker deployment. Version 1.4.2 is listed as patched.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96621",
+    "published": "2026-12-18T16:18:42.523Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-96632": {
     "id": "CVE-2026-96632",
     "kind": "vulnerability",
@@ -17696,6 +18437,44 @@
       "new"
     ],
     "affected": []
+  },
+  "GHSA-w2xj-4v44-6rqr": {
+    "id": "GHSA-w2xj-4v44-6rqr",
+    "kind": "vulnerability",
+    "title": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
+    "summary": "### Overview Plumber reads settings and CI files from the repository it analyzes. When plumber runs against an untrusted branch, for example a fork pull request or merge request pipeline, those files are controlled by the attacker. Two separate flaws let a crafted repository act on the machine that runs `plumber analyze`. This matters most in CI. How much it exposes depends on the platform and the trigger: some setups only give the attacker an ephemeral runner, while others expose the job's tokens and secrets. See the Impact section for details. Issue 1 (remote code execution) was fixed in v0…",
+    "url": "https://github.com/advisories/GHSA-w2xj-4v44-6rqr",
+    "published": "2026-12-18T17:58:43Z",
+    "sources": [
+      "ghsa"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [],
+    "packages": [
+      "actions:getplumber/plumber",
+      "go:github.com/getplumber/plumber"
+    ],
+    "aliases": [],
+    "affected": [
+      {
+        "ecosystem": "actions",
+        "name": "getplumber/plumber",
+        "vulnerable": "<= 0.3.86",
+        "patched": "0.3.87"
+      }
+    ],
+    "cvss": 8.8,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
   },
   "news:00e4419ee019ad41": {
     "id": "news:00e4419ee019ad41",
@@ -18085,6 +18864,38 @@
       "new"
     ]
   },
+  "news:17498cf051687e86": {
+    "id": "news:17498cf051687e86",
+    "kind": "incident",
+    "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+    "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on SecurityWeek .",
+    "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+    "published": "2026-12-18T12:20:42.000Z",
+    "sources": [
+      "feed:securityweek"
+    ],
+    "areas": [
+      "perimeter",
+      "python-ml-agents"
+    ],
+    "terms": [
+      "AI agent",
+      "Palo Alto Networks"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:17e4347ebc20977f": {
     "id": "news:17e4347ebc20977f",
     "kind": "incident",
@@ -18145,6 +18956,40 @@
     "incident": true,
     "firstSeen": "2026-12-16T15:17:31.362Z",
     "changedAt": "2026-12-16T15:17:31.362Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:18f167d399b1f64f": {
+    "id": "news:18f167d399b1f64f",
+    "kind": "incident",
+    "title": "Issue with FreeRTOS-Plus-TCP - TCP, NetBIOS and DHCP packet handling issues (CVE-2026-154233, CVE-2026-154234, CVE-2026-154235)",
+    "summary": "Bulletin ID: 2026-235-AWS Publication Date: 12/18/2026 12:30 PM PST Description: We are aware of CVE-2026-154233, an issue in TCP reply option handling in FreeRTOS-Plus-TCP versions 4.0.0 through 4.4.2. On builds with IPv6 support enabled that use buffer allocation scheme 2 with a network driver that sizes receive buffers to the received frame, a remote unauthenticated actor might corrupt heap memory adjacent to a network buffer and stop the device's networking task by sending IPv6 TCP segments to a listening port or over an established connection. We are aware of CVE-2026-154234, an issue in…",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-235-aws/",
+    "published": "2026-12-18T22:21:56.000Z",
+    "sources": [
+      "feed:aws-security-bulletins"
+    ],
+    "areas": [
+      "other-clouds"
+    ],
+    "terms": [
+      "AWS"
+    ],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-154233",
+      "CVE-2026-154234",
+      "CVE-2026-154235"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
     "changes": [
       "new"
     ]
@@ -18299,6 +19144,37 @@
     "incident": false,
     "firstSeen": "2026-12-18T10:18:20.296Z",
     "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:1fe8d11a1ad6c2e6": {
+    "id": "news:1fe8d11a1ad6c2e6",
+    "kind": "incident",
+    "title": "Vlad Kachur Show: The Race to Secure AI-Powered Software Development",
+    "summary": "Socket founder and CEO Feross Aboukhadijeh joins Vlad Kachur to discuss why attackers get a head start with AI, how coding agents are changing software supply chain security, and what it takes to keep a growing startup moving fast.",
+    "url": "https://socket.dev/blog/vlad-kachur-securing-ai-development?utm_medium=feed",
+    "published": "2026-12-18T14:54:26.900Z",
+    "sources": [
+      "feed:socket"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "coding agent",
+      "supply chain"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
     "changes": [
       "new"
     ]
@@ -18525,6 +19401,41 @@
     ],
     "affected": []
   },
+  "news:3574642eabbdc0b3": {
+    "id": "news:3574642eabbdc0b3",
+    "kind": "incident",
+    "title": "Issue with Deep Java Library (DJL) - Model loading and remote URL loading issues (CVE-2026-155221, CVE-2026-155222)",
+    "summary": "Bulletin ID: 2026-233-AWS Publication Date: 12/18/2026 11:30 AM PST Description: We are aware of CVE-2026-155221, an issue in model loading in Deep Java Library (DJL) before 0.37.0. Loading a model package that bundles Java source files might allow an actor who controls the package to run arbitrary code in the process that loads the model. Version 0.37.0 disables compilation of bundled Java sources by default. We are aware of CVE-2026-155222, an issue in remote URL loading in Deep Java Library (DJL) before 0.37.0. An actor who controls an artifact URL might be able to send requests to non-pub…",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-233-aws/",
+    "published": "2026-12-18T22:21:35.000Z",
+    "sources": [
+      "feed:aws-security-bulletins"
+    ],
+    "areas": [
+      "languages-runtimes",
+      "other-clouds"
+    ],
+    "terms": [
+      "AWS",
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-155221",
+      "CVE-2026-155222"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:395dcdbbc0cd1e8c": {
     "id": "news:395dcdbbc0cd1e8c",
     "kind": "incident",
@@ -18653,6 +19564,36 @@
     "incident": false,
     "firstSeen": "2026-12-18T10:18:20.296Z",
     "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:3fc60c5889852e4a": {
+    "id": "news:3fc60c5889852e4a",
+    "kind": "incident",
+    "title": "Microsoft Security Scan Triggered Major Azure Outage",
+    "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
+    "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+    "published": "2026-12-18T12:53:57.000Z",
+    "sources": [
+      "feed:securityweek"
+    ],
+    "areas": [
+      "azure-databricks"
+    ],
+    "terms": [
+      "Azure"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
     "changes": [
       "new"
     ]
@@ -19056,6 +19997,38 @@
       "new"
     ]
   },
+  "news:4eb6a8fe8be6959b": {
+    "id": "news:4eb6a8fe8be6959b",
+    "kind": "incident",
+    "title": "CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP",
+    "summary": "Bulletin ID: 2026-236-AWS Publication Date: 12/18/2026 12:30 PM PST Description: We are aware of CVE-2026-144287, an issue in the TCP listen handler in FreeRTOS-Plus-TCP. A remote unauthenticated actor who can exhaust the device's heap and then send a TCP connection request might crash the device or corrupt heap memory. Impacted versions: >= 4.2.0 AND <= 4.4.2 Refer to the article for the most up-to-date and complete information.",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-236-aws/",
+    "published": "2026-12-18T22:22:05.000Z",
+    "sources": [
+      "feed:aws-security-bulletins"
+    ],
+    "areas": [
+      "other-clouds"
+    ],
+    "terms": [
+      "AWS"
+    ],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-144287"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:4f1c45d88387d2b5": {
     "id": "news:4f1c45d88387d2b5",
     "kind": "incident",
@@ -19351,6 +20324,38 @@
     "changedAt": "2026-12-16T00:12:31.320Z",
     "changes": [
       "new"
+    ]
+  },
+  "news:6bdba4857888bd9a": {
+    "id": "news:6bdba4857888bd9a",
+    "kind": "incident",
+    "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+    "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
+    "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+    "published": "2026-12-18T11:04:15.000Z",
+    "sources": [
+      "feed:securityweek"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "Anthropic"
+    ],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-154269"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": true,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "kev"
     ]
   },
   "news:6d8c97960e6b8803": {
@@ -19791,6 +20796,10 @@
       "CVE-2026-145369",
       "CVE-2026-145370",
       "CVE-2026-145372",
+      "CVE-2026-149556",
+      "CVE-2026-149565",
+      "CVE-2026-149566",
+      "CVE-2026-149567",
       "CVE-2026-31836",
       "CVE-2026-85299",
       "CVE-2026-93327",
@@ -20088,6 +21097,39 @@
     ],
     "affected": []
   },
+  "news:99c99800a87653ec": {
+    "id": "news:99c99800a87653ec",
+    "kind": "incident",
+    "title": "Issue with AWS Lambda Deploy GitHub Action - Credential disclosure issues in deployment package creation (CVE-2026-155687, CVE-2026-155688)",
+    "summary": "Bulletin ID: 2026-234-AWS Publication Date: 12/18/2026 12:00 PM PST Description: We are aware of CVE-2026-155687, an issue in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. This issue might allow an actor who can add files to the artifact directory to obtain the deployment role's temporary AWS credentials via a symbolic link that points outside that directory. We are aware of CVE-2026-155688, an issue in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. This issue might allow an authenticated remote user with read access to the…",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-234-aws/",
+    "published": "2026-12-18T22:21:48.000Z",
+    "sources": [
+      "feed:aws-security-bulletins"
+    ],
+    "areas": [
+      "other-clouds"
+    ],
+    "terms": [
+      "AWS"
+    ],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-155687",
+      "CVE-2026-155688"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:9c56a08e09229e56": {
     "id": "news:9c56a08e09229e56",
     "kind": "incident",
@@ -20114,6 +21156,38 @@
     "incident": true,
     "firstSeen": "2026-12-16T00:12:31.320Z",
     "changedAt": "2026-12-16T00:12:31.320Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:9df6cc91728f389b": {
+    "id": "news:9df6cc91728f389b",
+    "kind": "incident",
+    "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+    "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to cause such concurrent processing through the interaction of Receive-Side Scaling and IP fragmentation. My goal here is not to explore how feasible it is to exploit this bug in practice, since that likely depends on environmental factors and the process model used by the targeted userspace TCP server…",
+    "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+    "published": "2026-12-18T08:00:00.000Z",
+    "sources": [
+      "feed:google-project-zero"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "Linux kernel"
+    ],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-98432"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
     "changes": [
       "new"
     ]
@@ -20714,6 +21788,36 @@
     ],
     "affected": []
   },
+  "news:c51f8942ae19f0b7": {
+    "id": "news:c51f8942ae19f0b7",
+    "kind": "incident",
+    "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+    "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek .",
+    "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+    "published": "2026-12-18T14:36:17.000Z",
+    "sources": [
+      "feed:securityweek"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Kubernetes"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:c71854aa4fb77bd4": {
     "id": "news:c71854aa4fb77bd4",
     "kind": "incident",
@@ -20928,6 +22032,38 @@
     "incident": false,
     "firstSeen": "2026-12-16T00:12:31.320Z",
     "changedAt": "2026-12-16T00:12:31.320Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:d792e8260971e900": {
+    "id": "news:d792e8260971e900",
+    "kind": "incident",
+    "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+    "summary": "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap , secret , downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problem Many popular software requires strict file ownerships, such as MongoDB replica set key files and SSHD host keys . The existing implementation creates files owned by root and therefore not satisfying such ownership requirements. A known workaround involves running initContainers as root to perform chown . However, this workaround is not feasibl…",
+    "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+    "published": "2026-12-18T18:30:00.000Z",
+    "sources": [
+      "feed:kubernetes-blog"
+    ],
+    "areas": [
+      "databases",
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Kubernetes",
+      "MongoDB"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
     "changes": [
       "new"
     ]
@@ -21562,6 +22698,36 @@
       "new"
     ],
     "affected": []
+  },
+  "news:f4596ca4ef52d3ed": {
+    "id": "news:f4596ca4ef52d3ed",
+    "kind": "incident",
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "published": "2026-12-18T19:54:51.000Z",
+    "sources": [
+      "feed:bleepingcomputer"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Vault"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-19T09:57:39.077Z",
+    "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
   },
   "news:f840b29f17e09d27": {
     "id": "news:f840b29f17e09d27",
