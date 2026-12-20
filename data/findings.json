@@ -12014,6 +12014,36 @@
     ],
     "affected": []
   },
+  "CVE-2026-150035": {
+    "id": "CVE-2026-150035",
+    "kind": "vulnerability",
+    "title": "cluster-api-provider-azure: AzureClusterIdentity allowedNamespaces not enforced outside AzureCluster and AzureManagedControlPlane controllers",
+    "summary": "A security issue was discovered in Cluster API Provider Azure (CAPZ) where `AzureClusterIdentity.spec.allowedNamespaces` was enforced only in the `AzureCluster` and `AzureManagedControlPlane` controllers. Other controllers that convert an `AzureClusterIdentity` into credentials did not check `allowedNamespaces`. On a multi-tenant management cluster, a user who can create Cluster API objects in one namespace could reference an `AzureClusterIdentity` in another namespace whose `allowedNamespaces` excludes theirs, allowing them to read copied service principal secrets or certificates from ` -aso…",
+    "url": "https://github.com/kubernetes/kubernetes/issues/145134",
+    "published": "2026-12-19T00:01:07.000Z",
+    "sources": [
+      "k8s"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Kubernetes"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-20T10:01:27.642Z",
+    "changedAt": "2026-12-20T10:01:27.642Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-150130": {
     "id": "CVE-2026-150130",
     "kind": "vulnerability",
@@ -14666,6 +14696,96 @@
     "incident": false,
     "firstSeen": "2026-12-18T10:18:20.296Z",
     "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-153059": {
+    "id": "CVE-2026-153059",
+    "kind": "vulnerability",
+    "title": "cluster-api-provider-azure: AzureClusterIdentity spec.certPath allows reading arbitrary files from the CAPZ controller pod",
+    "summary": "A security issue was discovered in Cluster API Provider Azure (CAPZ) versions 1.18.0 and later where setting `AzureClusterIdentity.spec.certPath` causes the CAPZ controller manager to read an arbitrary file from its own pod filesystem, and the ASO credential controller copies the file contents into the ` -aso-secret` Secret in the cluster's namespace. On management clusters where non-cluster-admin users can create or update `AzureClusterIdentity` objects, a tenant can read any file readable by the controller, including its Kubernetes ServiceAccount token (which can read and write Secrets acro…",
+    "url": "https://github.com/kubernetes/kubernetes/issues/145135",
+    "published": "2026-12-19T00:01:08.000Z",
+    "sources": [
+      "k8s"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Kubernetes"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-20T10:01:27.642Z",
+    "changedAt": "2026-12-20T10:01:27.642Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-153060": {
+    "id": "CVE-2026-153060",
+    "kind": "vulnerability",
+    "title": "cluster-api-provider-azure: AzureClusterIdentity spec.clientSecret allows reading and using Azure credentials from another namespace",
+    "summary": "A security issue was discovered in Cluster API Provider Azure (CAPZ) where the namespace field of `AzureClusterIdentity.spec.clientSecret` was not validated against the identity's own namespace. On management clusters where non-cluster-admin users can create or update `AzureClusterIdentity` objects, a tenant can reference a service principal credentials Secret in another namespace they cannot read. Because the CAPZ controller has cluster-wide Secret access, it uses those credentials to authenticate to Azure and copies them into ` -aso-secret` and `azure.json` Secrets in the tenant's namespace…",
+    "url": "https://github.com/kubernetes/kubernetes/issues/145136",
+    "published": "2026-12-19T00:01:09.000Z",
+    "sources": [
+      "k8s"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Kubernetes"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-20T10:01:27.642Z",
+    "changedAt": "2026-12-20T10:01:27.642Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-153061": {
+    "id": "CVE-2026-153061",
+    "kind": "vulnerability",
+    "title": "cluster-api-provider-azure: AzureClusterIdentity userAssignedIdentityCredentialsPath allows authenticating as another managed identity",
+    "summary": "Two flaws were discovered in Cluster API Provider Azure (CAPZ) versions 1.19.0 and later affecting `AzureClusterIdentity` objects of type `UserAssignedIdentityCredential`: (1) `spec.userAssignedIdentityCredentialsPath` was not restricted to operator-allowed directories, allowing a tenant to point at another identity's credentials file mounted on the CAPZ controller manager, and (2) the credential cache keyed `UserAssignedIdentityCredential` entries only by Azure authority host and credential type (ignoring the path), causing subsequent identities on the same cloud to reuse the first cached cr…",
+    "url": "https://github.com/kubernetes/kubernetes/issues/145137",
+    "published": "2026-12-19T00:01:10.000Z",
+    "sources": [
+      "k8s"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Kubernetes"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-20T10:01:27.642Z",
+    "changedAt": "2026-12-20T10:01:27.642Z",
     "changes": [
       "new"
     ]
@@ -20062,6 +20182,37 @@
       "new"
     ]
   },
+  "news:54b941c9e65065aa": {
+    "id": "news:54b941c9e65065aa",
+    "kind": "incident",
+    "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+    "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+    "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+    "published": "2026-12-19T12:24:27.000Z",
+    "sources": [
+      "feed:securityweek"
+    ],
+    "areas": [
+      "ot-ics"
+    ],
+    "terms": [
+      "ICS",
+      "SCADA"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-20T10:01:27.642Z",
+    "changedAt": "2026-12-20T10:01:27.642Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:57616b9043b8347e": {
     "id": "news:57616b9043b8347e",
     "kind": "incident",
@@ -20936,6 +21087,37 @@
     "incident": false,
     "firstSeen": "2026-12-18T10:18:20.296Z",
     "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:8ee21c24d18fc287": {
+    "id": "news:8ee21c24d18fc287",
+    "kind": "incident",
+    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+    "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "published": "2026-12-19T15:26:32.000Z",
+    "sources": [
+      "feed:bleepingcomputer"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "Anthropic",
+      "Claude Code"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-20T10:01:27.642Z",
+    "changedAt": "2026-12-20T10:01:27.642Z",
     "changes": [
       "new"
     ]
