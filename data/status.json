@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-20T10:01:27.642Z",
+  "lastRun": "2026-12-21T11:41:15.982Z",
   "counts": {
-    "new": 6,
-    "changed": 0,
+    "new": 31,
+    "changed": 2,
     "escalatedKev": 0,
     "pruned": 0,
-    "total": 747
+    "total": 778
   },
   "sources": {
     "feed:aws-security-bulletins": {
@@ -16,7 +16,7 @@
     "feed:bleepingcomputer": {
       "ok": true,
       "items": 15,
-      "count": 4
+      "count": 3
     },
     "feed:cisa-ics-advisories": {
       "ok": true,
@@ -76,7 +76,7 @@
     "feed:securityweek": {
       "ok": true,
       "items": 10,
-      "count": 6
+      "count": 3
     },
     "feed:socket": {
       "ok": true,
@@ -115,33 +115,33 @@
     },
     "feeds": {
       "ok": true,
-      "count": 102,
-      "new": 2,
-      "ms": 1007
+      "count": 98,
+      "new": 1,
+      "ms": 849
     },
     "ghsa": {
       "ok": true,
       "count": 7,
       "new": 0,
-      "ms": 4763
+      "ms": 3832
     },
     "k8s": {
       "ok": true,
       "count": 5,
-      "new": 4,
-      "ms": 128
+      "new": 0,
+      "ms": 32
     },
     "kev": {
       "ok": true,
-      "count": 13,
+      "count": 12,
       "new": 0,
-      "ms": 164
+      "ms": 188
     },
     "nvd": {
       "ok": true,
-      "count": 223,
-      "new": 0,
-      "ms": 60204
+      "count": 252,
+      "new": 30,
+      "ms": 55458
     }
   }
 }

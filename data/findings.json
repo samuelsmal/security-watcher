@@ -1341,6 +1341,96 @@
     ],
     "affected": []
   },
+  "CVE-2026-111878": {
+    "id": "CVE-2026-111878",
+    "kind": "vulnerability",
+    "title": "CVE-2026-111878: A mistake in libcurl made it do a Use-After-Free in some circumstances with the libcurl multi interface when tearing down a connection that used an OpenSSL provider.",
+    "summary": "A mistake in libcurl made it do a Use-After-Free in some circumstances with the libcurl multi interface when tearing down a connection that used an OpenSSL provider.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111878",
+    "published": "2026-12-20T20:21:01.300Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-111952": {
+    "id": "CVE-2026-111952",
+    "kind": "vulnerability",
+    "title": "CVE-2026-111952: When performing transfers using OpenSSL 3 providers, libcurl can cache a CA certificate store on the multi handle. Certificates loaded under a provider library context can remain in…",
+    "summary": "When performing transfers using OpenSSL 3 providers, libcurl can cache a CA certificate store on the multi handle. Certificates loaded under a provider library context can remain in this shared store after the context is freed, leaving dangling references and causing a heap-use-after-free upon a subsequent connection shutdown.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111952",
+    "published": "2026-12-20T20:21:08.813Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-112229": {
+    "id": "CVE-2026-112229",
+    "kind": "vulnerability",
+    "title": "CVE-2026-112229: The Popup Builder WordPress plugin before 4.4.7 does not escape a user-supplied value before reflecting it into an HTML attribute in the popup editor, and its own output filter permi…",
+    "summary": "The Popup Builder WordPress plugin before 4.4.7 does not escape a user-supplied value before reflecting it into an HTML attribute in the popup editor, and its own output filter permits event-handler attributes, allowing unauthenticated attackers to execute arbitrary JavaScript in the session of a logged-in user who is tricked into opening a crafted link, leading to full site takeover when that user is an administrator.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112229",
+    "published": "2026-12-20T20:21:54.467Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.1,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-113467": {
     "id": "CVE-2026-113467",
     "kind": "vulnerability",
@@ -1491,6 +1581,36 @@
       "new"
     ]
   },
+  "CVE-2026-114411": {
+    "id": "CVE-2026-114411",
+    "kind": "vulnerability",
+    "title": "CVE-2026-114411: The ShortPixel Image Optimizer WordPress plugin before 6.6.2 does not properly escape values when rewriting page output for its CDN delivery feature, allowing an unauthenticated user…",
+    "summary": "The ShortPixel Image Optimizer WordPress plugin before 6.6.2 does not properly escape values when rewriting page output for its CDN delivery feature, allowing an unauthenticated user to store a comment author URL and name that is turned into executing JavaScript on any front-end page that renders the stored comment, running in the session of whoever views it, including an administrator.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114411",
+    "published": "2026-12-20T20:25:02.013Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-115045": {
     "id": "CVE-2026-115045",
     "kind": "vulnerability",
@@ -1585,6 +1705,36 @@
       "new"
     ]
   },
+  "CVE-2026-115551": {
+    "id": "CVE-2026-115551",
+    "kind": "vulnerability",
+    "title": "CVE-2026-115551: IBM Sterling B2B Integrator 6.2.1.0 - 6.2.1.3 and 6.2.2.0 - 6.2.2.2, and IBM Sterling File Gateway 6.2.1.0 - 6.2.1.3 and 6.2.2.0 - 6.2.2.2 are vulnerable to stored cross-site scripti…",
+    "summary": "IBM Sterling B2B Integrator 6.2.1.0 - 6.2.1.3 and 6.2.2.0 - 6.2.2.2, and IBM Sterling File Gateway 6.2.1.0 - 6.2.1.3 and 6.2.2.0 - 6.2.2.2 are vulnerable to stored cross-site scripting. This vulnerability allows a privileged user to embed arbitrary JavaScript code in the Web UI thus altering the intended functionality potentially leading to credentials disclosure within a trusted session.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115551",
+    "published": "2026-12-20T20:26:41.630Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.5,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-115583": {
     "id": "CVE-2026-115583",
     "kind": "vulnerability",
@@ -1675,6 +1825,36 @@
       "new"
     ],
     "affected": []
+  },
+  "CVE-2026-116498": {
+    "id": "CVE-2026-116498",
+    "kind": "vulnerability",
+    "title": "CVE-2026-116498: The Popup Builder WordPress plugin before 4.4.8 does not properly sanitize and escape a popup shortcode attribute before storing it and passing it to a client-side script evaluation,…",
+    "summary": "The Popup Builder WordPress plugin before 4.4.8 does not properly sanitize and escape a popup shortcode attribute before storing it and passing it to a client-side script evaluation, allowing unauthenticated users to inject arbitrary JavaScript that executes in the browser session of any visitor, including a logged-in administrator, who views an affected front-end page.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116498",
+    "published": "2026-12-20T20:27:56.870Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
   },
   "CVE-2026-117590": {
     "id": "CVE-2026-117590",
@@ -2175,6 +2355,36 @@
       "new"
     ]
   },
+  "CVE-2026-121726": {
+    "id": "CVE-2026-121726",
+    "kind": "vulnerability",
+    "title": "CVE-2026-121726: In wolfSSL versions 5.6.4 through 5.9.4, PKCS7 SignedData verification of legacy PKCS#7 ANY-typed eContent (a non-OCTET STRING element, as RFC 2315 permits and Authenticode uses) com…",
+    "summary": "In wolfSSL versions 5.6.4 through 5.9.4, PKCS7 SignedData verification of legacy PKCS#7 ANY-typed eContent (a non-OCTET STRING element, as RFC 2315 permits and Authenticode uses) computes the content digest over only the first ASN.1 element's value, but returns the entire eContent region to the caller as verified content. An attacker who holds any validly signed message carrying a messageDigest signed attribute can, without any key material, retag the eContent to a SEQUENCE spanning only the original value and append arbitrary trailing bytes. The signer's messageDigest still matches the first…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121726",
+    "published": "2026-12-20T20:35:21.890Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-122035": {
     "id": "CVE-2026-122035",
     "kind": "vulnerability",
@@ -2353,6 +2563,36 @@
       "new"
     ],
     "affected": []
+  },
+  "CVE-2026-123048": {
+    "id": "CVE-2026-123048",
+    "kind": "vulnerability",
+    "title": "CVE-2026-123048: The Webcake WordPress plugin before 1.3 does not properly restrict access to one of its page-management endpoints, relying only on a loose comparison of an attacker-supplied API key,…",
+    "summary": "The Webcake WordPress plugin before 1.3 does not properly restrict access to one of its page-management endpoints, relying only on a loose comparison of an attacker-supplied API key, allowing unauthenticated users to create, delete and replace published pages and to store arbitrary JavaScript that executes in the sessions of visitors and administrators.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123048",
+    "published": "2026-12-20T20:36:53.910Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.8,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
   },
   "CVE-2026-123275": {
     "id": "CVE-2026-123275",
@@ -5972,6 +6212,36 @@
       "new"
     ],
     "affected": []
+  },
+  "CVE-2026-141560": {
+    "id": "CVE-2026-141560",
+    "kind": "vulnerability",
+    "title": "CVE-2026-141560: LimeSurvey Community Edition versions 7.10.0 through 7.14.0 reflect the surveyid request parameter into the data-params attribute of the administration notification widget without HT…",
+    "summary": "LimeSurvey Community Edition versions 7.10.0 through 7.14.0 reflect the surveyid request parameter into the data-params attribute of the administration notification widget without HTML-attribute encoding. An unauthenticated attacker can induce an authenticated administration user with translations-read access to a survey and an important notification to open a crafted quick-translation URL, causing JavaScript to execute within the victim's browser. The impact is bounded by the victim's permissions; a superadministrator session can be used to create another globally privileged user. Fixed in 7…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141560",
+    "published": "2026-12-20T21:00:46.967Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.4,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
   },
   "CVE-2026-141604": {
     "id": "CVE-2026-141604",
@@ -13169,6 +13439,36 @@
       "new"
     ]
   },
+  "CVE-2026-151203": {
+    "id": "CVE-2026-151203",
+    "kind": "vulnerability",
+    "title": "CVE-2026-151203: Summary Anyone who can get a Livebook user to open a notebook and execute a cell that renders a Kino.JS widget can run script on the Livebook origin as that user: the widget's JavaSc…",
+    "summary": "Summary Anyone who can get a Livebook user to open a notebook and execute a cell that renders a Kino.JS widget can run script on the Livebook origin as that user: the widget's JavaScript runs in a sandboxed iframe that is deliberately loaded from a different origin, but it can navigate its own iframe to an HTML file it ships through the documented asset/2 macro. That file is served by the public asset route on the Livebook origin with an extension-derived content type (text/html) and only the default CSP, and the sandbox carries allow-scripts allow-same-origin, so after the navigation the doc…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151203",
+    "published": "2026-12-20T21:13:05.613Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.9,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-151245": {
     "id": "CVE-2026-151245",
     "kind": "vulnerability",
@@ -13709,6 +14009,36 @@
     "incident": false,
     "firstSeen": "2026-12-16T00:12:31.320Z",
     "changedAt": "2026-12-16T00:12:31.320Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-151685": {
+    "id": "CVE-2026-151685",
+    "kind": "vulnerability",
+    "title": "CVE-2026-151685: In Eclipse Ditto versions 3.1.0 to 3.8.16 and 3.9.0 to 3.9.11, the Ditto Explorer UI inserts untrusted data unescaped into its HTML: in versions 3.5.0 and later, the attribute keys a…",
+    "summary": "In Eclipse Ditto versions 3.1.0 to 3.8.16 and 3.9.0 to 3.9.11, the Ditto Explorer UI inserts untrusted data unescaped into its HTML: in versions 3.5.0 and later, the attribute keys and feature IDs of the selected Thing in a filter dropdown; in versions 3.1.0 and later, the fields of an error response in an error notification, which for a message sent from the UI is the response of the device. A user who may write a single attribute or feature of a Thing, or who controls a device, can execute JavaScript in the Explorer UI of an operator who selects that Thing or sends a message to that device,…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151685",
+    "published": "2026-12-21T09:47:12.783Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.4,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
     "changes": [
       "new"
     ]
@@ -14708,26 +15038,30 @@
     "url": "https://github.com/kubernetes/kubernetes/issues/145135",
     "published": "2026-12-19T00:01:08.000Z",
     "sources": [
-      "k8s"
+      "k8s",
+      "nvd"
     ],
     "areas": [
+      "azure-databricks",
       "k8s-edge-iac"
     ],
     "terms": [
+      "Azure",
       "Kubernetes"
     ],
     "packages": [],
     "aliases": [],
     "affected": [],
-    "cvss": null,
-    "severity": null,
+    "cvss": 9.6,
+    "severity": "critical",
     "kev": false,
     "malware": false,
     "incident": false,
     "firstSeen": "2026-12-20T10:01:27.642Z",
-    "changedAt": "2026-12-20T10:01:27.642Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
     "changes": [
-      "new"
+      "severity",
+      "areas"
     ]
   },
   "CVE-2026-153060": {
@@ -15094,6 +15428,36 @@
       "new"
     ]
   },
+  "CVE-2026-154291": {
+    "id": "CVE-2026-154291",
+    "kind": "vulnerability",
+    "title": "CVE-2026-154291: When verifying a PKCS7 bundle and using NOVERIFY + NOINTERN, wolfSSL will accept a bundle that is signed by an untrusted signer, whereas OpenSSL rejects it. Affected wolfSSL versions…",
+    "summary": "When verifying a PKCS7 bundle and using NOVERIFY + NOINTERN, wolfSSL will accept a bundle that is signed by an untrusted signer, whereas OpenSSL rejects it. Affected wolfSSL versions are 5.9.4 and earlier.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154291",
+    "published": "2026-12-20T21:15:16.293Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.3,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-154293": {
     "id": "CVE-2026-154293",
     "kind": "vulnerability",
@@ -15125,6 +15489,36 @@
       "new"
     ]
   },
+  "CVE-2026-154296": {
+    "id": "CVE-2026-154296",
+    "kind": "vulnerability",
+    "title": "CVE-2026-154296: wolfSSL_X509_check_email() ignores email SANs. The OpenSSL compatibility API checks only the subject DN's emailAddress, never the rfc822Name SANs, diverging from OpenSSL and RFC 5280…",
+    "summary": "wolfSSL_X509_check_email() ignores email SANs. The OpenSSL compatibility API checks only the subject DN's emailAddress, never the rfc822Name SANs, diverging from OpenSSL and RFC 5280/6125, while its siblings check_host()/check_ip_asc() in the same file are SAN-aware. This is in the same invariant family as CVE-2026-89134 and has been present since wolfSSL version 4.8.0.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154296",
+    "published": "2026-12-20T21:15:16.740Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.3,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-154331": {
     "id": "CVE-2026-154331",
     "kind": "vulnerability",
@@ -15151,6 +15545,36 @@
     "incident": false,
     "firstSeen": "2026-12-18T10:18:20.296Z",
     "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-154341": {
+    "id": "CVE-2026-154341",
+    "kind": "vulnerability",
+    "title": "CVE-2026-154341: When processing a cert chain with alt cert chain enabled, ASN_NO_SIGNER_E and ASN_SELF_SIGNED_E were properly ignored but cleared any previous verification errors stored on the ssl o…",
+    "summary": "When processing a cert chain with alt cert chain enabled, ASN_NO_SIGNER_E and ASN_SELF_SIGNED_E were properly ignored but cleared any previous verification errors stored on the ssl object. This caused applications using the OpenSSL pattern of checking the ssl object for errors after verification with SSL_get_verify_result() to get an incorrect X509_V_OK. This affects wolfSSL with --enable-opensslextra + --enable-altcertchains (e.g. nginx and Apple native trust store configurations). Affected wolfSSL versions are 4.1.0 through 5.9.4.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154341",
+    "published": "2026-12-20T21:15:18.083Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
     "changes": [
       "new"
     ]
@@ -15718,15 +16142,15 @@
     "packages": [],
     "aliases": [],
     "affected": [],
-    "cvss": 5.1,
-    "severity": "medium",
+    "cvss": 8.5,
+    "severity": "high",
     "kev": false,
     "malware": false,
     "incident": false,
     "firstSeen": "2026-12-18T10:18:20.296Z",
-    "changedAt": "2026-12-18T10:18:20.296Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
     "changes": [
-      "new"
+      "severity"
     ]
   },
   "CVE-2026-155369": {
@@ -15847,6 +16271,36 @@
     "incident": false,
     "firstSeen": "2026-12-18T10:18:20.296Z",
     "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-155500": {
+    "id": "CVE-2026-155500",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155500: In Eclipse Ditto versions 2.2.0 to 3.8.16 and 3.9.0 to 3.9.11, the CommonJS require() function available to JavaScript payload mapping scripts of the connectivity service loads a mod…",
+    "summary": "In Eclipse Ditto versions 2.2.0 to 3.8.16 and 3.9.0 to 3.9.11, the CommonJS require() function available to JavaScript payload mapping scripts of the connectivity service loads a module before checking whether it is located in the sandboxed module paths. A user who may create or test connections (by default, a user with DevOps credentials) can therefore make the connectivity service read any file it has access to (e.g. require(\"file:///etc/passwd\"), or absolute paths and \"..\" segments relative to a configured CommonJS module path) and send HTTP GET requests to any URL it can reach, including…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155500",
+    "published": "2026-12-21T09:49:43.600Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.2,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
     "changes": [
       "new"
     ]
@@ -16087,6 +16541,431 @@
     "incident": false,
     "firstSeen": "2026-12-19T09:57:39.077Z",
     "changedAt": "2026-12-19T09:57:39.077Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-156000": {
+    "id": "CVE-2026-156000",
+    "kind": "vulnerability",
+    "title": "CVE-2026-156000: Source review identified potential privileged configuration injection in Policy Controller Operator. A PolicyController specification is passed into a Helm installation that can infl…",
+    "summary": "Source review identified potential privileged configuration injection in Policy Controller Operator. A PolicyController specification is passed into a Helm installation that can influence images, RBAC and admission-webhook configuration. A user able to edit an accepted resource may cause actions beyond their own authority, but the reviewed installation has a fail-closed webhook restricting resource creation to a fixed namespace.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156000",
+    "published": "2026-12-20T21:16:32.137Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Helm"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-156004": {
+    "id": "CVE-2026-156004",
+    "kind": "vulnerability",
+    "title": "CVE-2026-156004: PinePods before 0.9.3 contains an improper authentication vulnerability in the OIDC login callback in rust-api/src/handlers/auth.rs that matches accounts by unverified email without…",
+    "summary": "PinePods before 0.9.3 contains an improper authentication vulnerability in the OIDC login callback in rust-api/src/handlers/auth.rs that matches accounts by unverified email without checking email_verified or the OIDC subject. Attackers with an identity provider account can set their email to any PinePods user's address, including the administrator, to obtain the victim's long-lived API key.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156004",
+    "published": "2026-12-20T21:16:32.400Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Rust"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-156005": {
+    "id": "CVE-2026-156005",
+    "kind": "vulnerability",
+    "title": "CVE-2026-156005: Halo before 2.27.0 contains an unrestricted file upload vulnerability that allows authenticated users with attachment upload permission to store cross-site scripting payloads because…",
+    "summary": "Halo before 2.27.0 contains an unrestricted file upload vulnerability that allows authenticated users with attachment upload permission to store cross-site scripting payloads because the default local attachment policy lacks allowedFileTypes. Attackers can upload .html or .svg files with script through the attachments upload endpoint, served inline from the site origin, executing JavaScript in sessions of users including super administrators.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156005",
+    "published": "2026-12-20T21:16:32.590Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-156006": {
+    "id": "CVE-2026-156006",
+    "kind": "vulnerability",
+    "title": "CVE-2026-156006: openGraphScraper through 6.14.1 contains an allocation of resources without limits vulnerability in requestAndResultsFormatter() in lib/request.ts that buffers entire fetched respons…",
+    "summary": "openGraphScraper through 6.14.1 contains an allocation of resources without limits vulnerability in requestAndResultsFormatter() in lib/request.ts that buffers entire fetched response bodies without size checks. Attackers controlling a URL passed to ogs() can serve a response of hundreds of megabytes, exhausting Node.js process memory and crashing the application.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156006",
+    "published": "2026-12-20T21:16:32.793Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-156024": {
+    "id": "CVE-2026-156024",
+    "kind": "vulnerability",
+    "title": "CVE-2026-156024: svgpath before 2.7.3 contains a regular expression denial of service vulnerability in the CMD_SPLIT_RE pattern of lib/transform_parse.js, reached through SvgPath.prototype.transform(…",
+    "summary": "svgpath before 2.7.3 contains a regular expression denial of service vulnerability in the CMD_SPLIT_RE pattern of lib/transform_parse.js, reached through SvgPath.prototype.transform(). Attackers can supply a transform string with a command name and long whitespace run lacking a closing parenthesis to block the Node.js event loop for seconds.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156024",
+    "published": "2026-12-20T21:16:36.463Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-156043": {
+    "id": "CVE-2026-156043",
+    "kind": "vulnerability",
+    "title": "CVE-2026-156043: AVideo before 29.11.0 contains a cross-site scripting vulnerability where socket-callback escaping sanitizers fail to handle arrays and double quotes. Unauthenticated attackers obtai…",
+    "summary": "AVideo before 29.11.0 contains a cross-site scripting vulnerability where socket-callback escaping sanitizers fail to handle arrays and double quotes. Unauthenticated attackers obtain anonymous socket tokens and send forged socketUserNotificationCallback or aiSocketMessage messages to run JavaScript in victims' browsers.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156043",
+    "published": "2026-12-20T21:16:48.990Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.3,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-156054": {
+    "id": "CVE-2026-156054",
+    "kind": "vulnerability",
+    "title": "CVE-2026-156054: WWBN AVideo before 29.11.0 contains a stored cross-site scripting vulnerability in the Live plugin restream-logs admin view that allows authenticated streamers to inject scripts via…",
+    "summary": "WWBN AVideo before 29.11.0 contains a stored cross-site scripting vulnerability in the Live plugin restream-logs admin view that allows authenticated streamers to inject scripts via the unescaped logFile value. Attackers owning a restream destination can submit a crafted logFile through the add.json.php restreamer callback to execute JavaScript in an administrator's session and perform administrative actions.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156054",
+    "published": "2026-12-20T21:16:51.113Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.3,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-156059": {
+    "id": "CVE-2026-156059",
+    "kind": "vulnerability",
+    "title": "CVE-2026-156059: Parse Server from 9.12.0-alpha.9 before 9.12.0-alpha.10 contains an inefficient algorithmic complexity flaw in query condition processing, which records every searched object and arr…",
+    "summary": "Parse Server from 9.12.0-alpha.9 before 9.12.0-alpha.10 contains an inefficient algorithmic complexity flaw in query condition processing, which records every searched object and array and becomes very slow when conditions contain a very large number of nested objects or arrays. Unauthenticated attackers can send a multi-megabyte REST API query below the default request size limit to block the Node.js event loop for over a minute.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156059",
+    "published": "2026-12-20T21:16:52.090Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-156102": {
+    "id": "CVE-2026-156102",
+    "kind": "vulnerability",
+    "title": "CVE-2026-156102: JupyterLab 0.25.0 before 4.6.7 and 4.7.0a0 before 4.7.0rc0, and Jupyter Notebook 7.0.0 before 7.6.6 and 7.7.0a0 before 7.7.0rc0, contain a cross-site scripting vulnerability because…",
+    "summary": "JupyterLab 0.25.0 before 4.6.7 and 4.7.0a0 before 4.7.0rc0, and Jupyter Notebook 7.0.0 before 7.6.6 and 7.7.0a0 before 7.7.0rc0, contain a cross-site scripting vulnerability because the Vega renderer is registered as safe for untrusted content and never checks whether outputs are trusted. An attacker can supply a notebook or Vega/Vega-Lite file whose chart specification runs JavaScript in the JupyterLab origin when opened, enabling use of the Jupyter Server API to read and write files, start kernels or terminals, or exfiltrate the server token.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156102",
+    "published": "2026-12-20T21:17:02.363Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes",
+      "python-ml-agents"
+    ],
+    "terms": [
+      "Java",
+      "Jupyter"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.6,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-156165": {
+    "id": "CVE-2026-156165",
+    "kind": "vulnerability",
+    "title": "CVE-2026-156165: Wasmtime before 36.0.24, 37.0.0 before 48.0.11, 49.0.0 before 50.0.4, and 51.0.0 before 51.0.1 does not charge hostcall fuel when lifting lists of zero-sized Rust types through the t…",
+    "summary": "Wasmtime before 36.0.24, 37.0.0 before 48.0.11, 49.0.0 before 50.0.4, and 51.0.0 before 51.0.1 does not charge hostcall fuel when lifting lists of zero-sized Rust types through the typed component model API. A malicious guest can pass such lists nested within another list to make a host call stall a host thread for a guest-controlled duration that epochs, fuel, and async timeouts cannot interrupt.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156165",
+    "published": "2026-12-20T21:17:14.823Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Rust"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.3,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-156301": {
+    "id": "CVE-2026-156301",
+    "kind": "vulnerability",
+    "title": "CVE-2026-156301: HeadlessX before 2.2.0 contains a default credentials vulnerability where its Docker Compose stack exposes PostgreSQL and Redis on all interfaces with weak or no authentication. Unau…",
+    "summary": "HeadlessX before 2.2.0 contains a default credentials vulnerability where its Docker Compose stack exposes PostgreSQL and Redis on all interfaces with weak or no authentication. Unauthenticated network attackers can log in to PostgreSQL as postgres:postgres or connect to passwordless Redis to read or alter API keys, job results, and job queue state.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156301",
+    "published": "2026-12-21T09:50:51.570Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases",
+      "dev-tooling"
+    ],
+    "terms": [
+      "Docker",
+      "PostgreSQL",
+      "Redis"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.3,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-156309": {
+    "id": "CVE-2026-156309",
+    "kind": "vulnerability",
+    "title": "CVE-2026-156309: OPC UA .NET Standard Stack before 1.5.378.210 contains an allocation of resources without limits vulnerability in SessionManager.CreateSessionAsync that allows unauthenticated attack…",
+    "summary": "OPC UA .NET Standard Stack before 1.5.378.210 contains an allocation of resources without limits vulnerability in SessionManager.CreateSessionAsync that allows unauthenticated attackers to exhaust the session table. Attackers can repeatedly call CreateSession without ActivateSession to fill MaxSessionCount, causing BadTooManySessions errors that block new or reconnecting clients.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156309",
+    "published": "2026-12-21T09:50:53.333Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "ot-ics"
+    ],
+    "terms": [
+      "OPC UA"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-156311": {
+    "id": "CVE-2026-156311",
+    "kind": "vulnerability",
+    "title": "CVE-2026-156311: ProFTPD 1.3.10rc5 before 1.3.10rc7 contains an integer underflow in the mod_sftp OpenSSH certificate parser that allows unauthenticated remote attackers to crash SFTP session process…",
+    "summary": "ProFTPD 1.3.10rc5 before 1.3.10rc7 contains an integer underflow in the mod_sftp OpenSSH certificate parser that allows unauthenticated remote attackers to crash SFTP session processes. Attackers can send a publickey SSH_MSG_USERAUTH_REQUEST naming an existing user with a crafted ssh-ed25519-cert-v01@openssh.com blob, wrapping cert_datalen and triggering a heap out-of-bounds read and segmentation fault before signature checks.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156311",
+    "published": "2026-12-21T09:50:53.797Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-156318": {
+    "id": "CVE-2026-156318",
+    "kind": "vulnerability",
+    "title": "CVE-2026-156318: Chatwoot before 4.20.3 contains a stored cross-site scripting vulnerability that allows attackers to execute JavaScript in agent sessions by storing malicious link custom attribute v…",
+    "summary": "Chatwoot before 4.20.3 contains a stored cross-site scripting vulnerability that allows attackers to execute JavaScript in agent sessions by storing malicious link custom attribute values. Attackers can submit javascript: or data: URIs via the API, CSV import, or widget contact update to run script when agents click the attribute.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156318",
+    "published": "2026-12-21T09:50:55.507Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
     "changes": [
       "new"
     ]
@@ -17544,6 +18423,36 @@
       "new"
     ],
     "affected": []
+  },
+  "CVE-2026-78035": {
+    "id": "CVE-2026-78035",
+    "kind": "vulnerability",
+    "title": "CVE-2026-78035: The Gitea Terraform state registry granted read access to a state to anyone who could see the state's owner. For public users and organizations, which is the default for new organizat…",
+    "summary": "The Gitea Terraform state registry granted read access to a state to anyone who could see the state's owner. For public users and organizations, which is the default for new organizations, anonymous visitors could download the current and earlier Terraform states, which commonly contain credentials such as cloud access keys and database passwords; for owners with limited visibility, any signed-in user could. Writing and deleting states was not affected. Reading Terraform state now requires actual package access to the owner, and neither owner visibility nor `public-only` tokens grant it.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78035",
+    "published": "2026-12-20T22:51:39.457Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Terraform"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
   },
   "CVE-2026-81173": {
     "id": "CVE-2026-81173",
@@ -21805,6 +22714,36 @@
     "incident": false,
     "firstSeen": "2026-12-12T12:24:53.903Z",
     "changedAt": "2026-12-12T12:24:53.903Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:ba368bbeaef8efb2": {
+    "id": "news:ba368bbeaef8efb2",
+    "kind": "incident",
+    "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+    "summary": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek .",
+    "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+    "published": "2026-12-21T11:17:50.000Z",
+    "sources": [
+      "feed:securityweek"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "Anthropic"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-21T11:41:15.982Z",
+    "changedAt": "2026-12-21T11:41:15.982Z",
     "changes": [
       "new"
     ]

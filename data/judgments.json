@@ -908,6 +908,71 @@
       "summary": "Grafana OSS and Enterprise expose full download URLs of startup-installed plugins (preinstall, preinstall_sync, GF_INSTALL_PLUGINS) in frontend settings to unauthenticated users, leaking embedded cred"
     }
   },
+  "CVE-2026-111878": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:36.609Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssl",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "A coding mistake in libcurl causes a use-after-free in some cases when the multi interface tears down a connection that used an OpenSSL provider. No impact, exploitation, or fix details given."
+    }
+  },
+  "CVE-2026-111952": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:37.281Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssl",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "libcurl using OpenSSL 3 providers can cache a CA store on the multi handle. Certificates loaded under a freed provider context remain, causing a heap-use-after-free on later connection shutdown."
+    }
+  },
+  "CVE-2026-112229": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:29.487Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Popup Builder WordPress plugin before 4.4.7 reflects an unescaped user value into an HTML attribute and its filter permits event-handler attributes, enabling XSS via a crafted link (CVSS 7.1)."
+    }
+  },
   "CVE-2026-113467": {
     "for": "2026-12-17T10:54:04.596Z",
     "rules": "c72be687db25414c",
@@ -1015,6 +1080,27 @@
       "summary": "Apple CVE-2026-113992 (CVSS 8.8): improper input validation lets a maliciously crafted file cause arbitrary JavaScript execution on macOS. Fixed in macOS Golden Gate 27.3, Sequoia 15.8.4, Tahoe 26.7.4"
     }
   },
+  "CVE-2026-114411": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:27.155Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "ShortPixel Image Optimizer WordPress plugin before 6.6.2 improperly escapes CDN page-output values, allowing unauthenticated stored JavaScript execution via comment author fields, including for admini"
+    }
+  },
   "CVE-2026-115045": {
     "for": "2026-12-16T00:12:31.320Z",
     "rules": "c72be687db25414c",
@@ -1081,6 +1167,27 @@
       "summary": "Argument injection and SSRF in command execution tools of Google Cloud CLI remote MCP server before 2026-10-09 let an authenticated remote attacker reach internal endpoints and run code in the sandbox"
     }
   },
+  "CVE-2026-115551": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:30.261Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "high",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Stored XSS in IBM Sterling B2B Integrator and File Gateway 6.2.x; a privileged user can embed JavaScript in the Web UI, potentially leading to credential disclosure. CVSS 5.5."
+    }
+  },
   "CVE-2026-115583": {
     "for": "2026-12-12T12:24:53.903Z",
     "rules": "c72be687db25414c",
@@ -1144,6 +1251,27 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "NeutralPress (Next.js CMS) <=5.1.2: external media URLs are validated only at registration, then fetched by the image proxy. A DNS rebinding attack by an AUTHOR-level user can disclose internal respon"
+    }
+  },
+  "CVE-2026-116498": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:28.820Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Popup Builder WordPress plugin before 4.4.8 fails to sanitize or escape a popup shortcode attribute, allowing unauthenticated injection of JavaScript that runs for visitors, including administrators."
     }
   },
   "CVE-2026-117590": {
@@ -1485,6 +1613,27 @@
       "summary": "Grafana's Datadog data source plugin kept SOCKS proxy (Private Data Source Connect) settings from the last loaded proxy-enabled data source and applied them to others, letting requests use another sou"
     }
   },
+  "CVE-2026-121726": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:32.974Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "wolfSSL 5.6.4 through 5.9.4: PKCS7 SignedData verification of legacy ANY-typed eContent digests only the first ASN.1 element but returns the whole eContent, allowing content tampering. CVSS 3.7."
+    }
+  },
   "CVE-2026-122035": {
     "for": "2026-12-17T10:54:04.596Z",
     "rules": "c72be687db25414c",
@@ -1613,6 +1762,27 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Check Point Gaia OS DynamicCLI daemon runs as root on a world-writable local socket without authenticating clients. An authenticated local user can run commands as root. Vendor mitigations are require"
+    }
+  },
+  "CVE-2026-123048": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:21.591Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Webcake WordPress plugin before 1.3 has a page-management endpoint that loosely compares an attacker-supplied API key, letting unauthenticated users create, delete and replace pages and store executab"
     }
   },
   "CVE-2026-123275": {
@@ -4126,6 +4296,27 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "css-what (npm CSS selector parser) 2.0.0 to 8.1.0: deeply nested :is/:not/:has/:where selectors in untrusted input can exhaust the call stack (RangeError, DoS). Fixed in 8.1.0."
+    }
+  },
+  "CVE-2026-141560": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:29.278Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-141560 is a reflected XSS in LimeSurvey Community Edition 7.10.0 to 7.14.0. The surveyid parameter is unencoded in a notification widget's data-params attribute. Fixed in a later 7.x release."
     }
   },
   "CVE-2026-141604": {
@@ -9182,6 +9373,27 @@
       "summary": "CVE-2026-151150 is an XSS flaw in Twenty 1.19.0 through 2.71.2 (validateRedirectUri). Unauthenticated attackers can register an OAuth client with a javascript://localhost redirect URI and run script i"
     }
   },
+  "CVE-2026-151203": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:22.404Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Livebook (Elixir notebook app) flaw: a Kino.JS widget can navigate its iframe to an HTML asset served on the Livebook origin, enabling script execution as the victim user. CVSS 8.9."
+    }
+  },
   "CVE-2026-151245": {
     "for": "2026-12-14T20:41:17.572Z",
     "rules": "c72be687db25414c",
@@ -9569,6 +9781,27 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "Mailgoose's inbound SMTP receiver accepts arbitrary recipients from unauthenticated clients and stores message data in Redis without rate limits, enabling resource exhaustion and DoS. Fixed in 1.4.23."
+    }
+  },
+  "CVE-2026-151685": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:26.652Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Eclipse Ditto 3.1.0-3.8.16 and 3.9.0-3.9.11: Explorer UI inserts untrusted attribute keys, feature IDs and error fields unescaped into HTML, enabling JavaScript execution for operators. CVSS 8.4."
     }
   },
   "CVE-2026-151726": {
@@ -10260,9 +10493,9 @@
     }
   },
   "CVE-2026-153059": {
-    "for": "2026-12-20T10:01:27.642Z",
+    "for": "2026-12-21T11:41:15.982Z",
     "rules": "c72be687db25414c",
-    "at": "2026-12-20T10:02:36.405Z",
+    "at": "2026-12-21T11:42:19.374Z",
     "model": "claude-haiku-5-5",
     "facts": {
       "relevant": "yes",
@@ -10278,7 +10511,7 @@
       "credentialsAtRisk": true,
       "fixAvailable": "unknown",
       "injectionSuspected": false,
-      "summary": "CAPZ 1.18.0+: setting AzureClusterIdentity.spec.certPath makes the controller read arbitrary pod files and copy them into a Secret. Tenants with create/update rights can read the controller's ServiceA"
+      "summary": "CAPZ 1.18.0+: setting AzureClusterIdentity.spec.certPath makes the controller read arbitrary pod files and copy them into a Secret. Tenants who can create such objects can read the controller's Servic"
     }
   },
   "CVE-2026-153060": {
@@ -10540,6 +10773,27 @@
       "summary": "CVE-2026-154223: In AWS aws-c-mqtt before 1.1.2, the MQTT5 client can crash when a malicious broker sends a crafted acknowledgement packet. Fixed in 1.1.2 and later, and in SDK releases that bundle it"
     }
   },
+  "CVE-2026-154291": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:34.648Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "wolfSSL up to 5.9.4 accepts a PKCS7 bundle signed by an untrusted signer when NOVERIFY and NOINTERN are used, unlike OpenSSL, which rejects it. OpenSSL is only a comparison point, not affected."
+    }
+  },
   "CVE-2026-154293": {
     "for": "2026-12-18T10:18:20.296Z",
     "rules": "c72be687db25414c",
@@ -10562,6 +10816,27 @@
       "summary": "XStream RecordConverter bypasses the configured type-permission allow-list when deserializing XML into Java records on JDK 14+, loading attacker-chosen classes via Class.forName. Can lead to RCE."
     }
   },
+  "CVE-2026-154296": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:35.077Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "wolfSSL's wolfSSL_X509_check_email() OpenSSL compatibility API checks only the subject DN emailAddress and ignores rfc822Name SANs, diverging from OpenSSL and RFC 5280/6125. Present since 4.8.0. CVSS "
+    }
+  },
   "CVE-2026-154331": {
     "for": "2026-12-18T10:18:20.296Z",
     "rules": "c72be687db25414c",
@@ -10581,6 +10856,27 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "python-multipart's parse_options_header miscounted quotes when splitting header parameters, so backslash-quote sequences were mishandled. Attackers could make it extract different name, filename, or b"
+    }
+  },
+  "CVE-2026-154341": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:32.336Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "wolfSSL (with opensslextra and altcertchains enabled, versions 4.1.0 to 5.9.4) clears earlier verification errors on the SSL object when ASN_NO_SIGNER_E or ASN_SELF_SIGNED_E is ignored, so SSL_get_ver"
     }
   },
   "CVE-2026-154355": {
@@ -10971,9 +11267,9 @@
     }
   },
   "CVE-2026-155356": {
-    "for": "2026-12-18T10:18:20.296Z",
+    "for": "2026-12-21T11:41:15.982Z",
     "rules": "c72be687db25414c",
-    "at": "2026-12-18T10:20:09.856Z",
+    "at": "2026-12-21T11:42:26.395Z",
     "model": "claude-haiku-5-5",
     "facts": {
       "relevant": "no",
@@ -10981,14 +11277,14 @@
         "other"
       ],
       "eventType": "vulnerability",
-      "exploitation": "unknown",
+      "exploitation": "none-known",
       "attackVector": "network",
       "authRequired": "low",
       "impact": "other",
-      "credentialsAtRisk": false,
+      "credentialsAtRisk": true,
       "fixAvailable": "yes",
       "injectionSuspected": false,
-      "summary": "Stump before 0.1.15 has stored XSS in its MarkdownPreview component. Users with EDIT_METADATA permission can inject raw HTML via book descriptions or EPUB metadata, enabling JavaScript execution and A"
+      "summary": "Stump before 0.1.15 has stored XSS in its MarkdownPreview component. Users with EDIT_METADATA permission can inject raw HTML via book descriptions or EPUB metadata, executing JavaScript and creating A"
     }
   },
   "CVE-2026-155369": {
@@ -11075,6 +11371,27 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Terraform Registry module Invicton-Labs/shell-data/external 0.1.0 through 0.4.2 writes command stdout/stderr to temp files without restricting permissions on UNIX-like systems. A local user under a pe"
+    }
+  },
+  "CVE-2026-155500": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:26.937Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-155500 in Eclipse Ditto 2.2.0–3.8.16 and 3.9.0–3.9.11: JS payload mapping require() loads modules before sandbox checks, letting users who can create connections read local files and make HTT"
     }
   },
   "CVE-2026-155639": {
@@ -11244,6 +11561,308 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Sudo 1.8.6 through 1.9.17p2: sudo_sss_getdefs() treats failed SSSD cn=defaults queries as non-fatal, letting local users with an SSSD sudo rule bypass Defaults settings and run as root."
+    }
+  },
+  "CVE-2026-156000": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:38.045Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes",
+        "helm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "low",
+      "impact": "privilege-escalation",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Source review flagged potential privileged configuration injection in Policy Controller Operator: a PolicyController spec passed into a Helm install can affect images, RBAC and admission webhooks. Mit"
+    }
+  },
+  "CVE-2026-156004": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:22.972Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "PinePods before 0.9.3 OIDC login callback matches accounts by unverified email without checking email_verified or the OIDC subject. An attacker with an IdP account can take over any user, including ad"
+    }
+  },
+  "CVE-2026-156005": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:32.445Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Halo CMS before 2.27.0 lacks allowedFileTypes in its default local attachment policy, letting authenticated users with upload permission store .html/.svg XSS payloads served inline, including to super"
+    }
+  },
+  "CVE-2026-156006": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:21.792Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "openGraphScraper through 6.14.1 buffers entire fetched response bodies in requestAndResultsFormatter() without size limits. A remote attacker controlling a URL passed to ogs() can exhaust Node.js memo"
+    }
+  },
+  "CVE-2026-156024": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:24.904Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "svgpath npm library before 2.7.3 has a ReDoS in the CMD_SPLIT_RE regex (lib/transform_parse.js, via SvgPath.prototype.transform). A crafted transform string with long whitespace can block the Node.js "
+    }
+  },
+  "CVE-2026-156043": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:18.882Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-156043 (CVSS 9.3): AVideo before 29.11.0 has a stored/reflected XSS flaw where socket-callback escaping fails on arrays and double quotes. Unauthenticated attackers can run JavaScript in vict"
+    }
+  },
+  "CVE-2026-156054": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:19.110Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Stored XSS in WWBN AVideo (before 29.11.0) Live plugin restream-logs admin view. Authenticated streamers can inject scripts via unescaped logFile through add.json.php, targeting admin sessions. CVSS 9"
+    }
+  },
+  "CVE-2026-156059": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:23.024Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "nodejs",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Parse Server 9.12.0-alpha.9 to before alpha.10 has an algorithmic complexity flaw in query condition processing; a crafted multi-MB unauthenticated REST query blocks the Node.js event loop for over a "
+    }
+  },
+  "CVE-2026-156102": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:24.221Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "jupyter"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "XSS in JupyterLab (before 4.6.7/4.7.0rc0) and Jupyter Notebook (before 7.6.6/7.7.0rc0): Vega renderer treated as safe for untrusted output, so malicious notebooks/Vega specs run JS and can abuse the s"
+    }
+  },
+  "CVE-2026-156165": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:35.175Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "local",
+      "authRequired": "low",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Wasmtime (WebAssembly runtime) before 36.0.24, 37.0.0 before 48.0.11, 49.0.0 before 50.0.4 and 51.0.0 before 51.0.1 fails to charge hostcall fuel for zero-sized Rust type lists, letting a malicious gu"
+    }
+  },
+  "CVE-2026-156301": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:19.381Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "docker",
+        "postgresql",
+        "redis",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "HeadlessX before 2.2.0's Docker Compose stack exposes PostgreSQL and Redis on all interfaces with default or no authentication, letting unauthenticated attackers read or alter API keys and job data."
+    }
+  },
+  "CVE-2026-156309": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:23.457Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "opc-ua",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OPC UA .NET Standard Stack before 1.5.378.210: unauthenticated attackers can repeatedly call CreateSession without ActivateSession to exhaust the session table, causing BadTooManySessions and blocking"
+    }
+  },
+  "CVE-2026-156311": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:29.553Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "ProFTPD 1.3.10rc5 to before 1.3.10rc7 has an integer underflow in mod_sftp's OpenSSH certificate parser. Unauthenticated remote attackers can crash SFTP session processes. Fixed in 1.3.10rc7."
+    }
+  },
+  "CVE-2026-156318": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:31.636Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Chatwoot before 4.20.3 has stored XSS via javascript: or data: URIs in link custom attributes, submitted through the API, CSV import, or widget contact update. Script runs in agent sessions when click"
     }
   },
   "CVE-2026-18407": {
@@ -12234,6 +12853,28 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "SQLite MCP Server before 1.1.0: create_table tool skipped multiple-statement check, letting unauthenticated remote clients of Streamable HTTP deployments run arbitrary SQL. Fixed in 1.1.0. CVSS 9.3."
+    }
+  },
+  "CVE-2026-78035": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:37.485Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "terraform",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Gitea's Terraform state registry let anyone who could see an owner's profile read its Terraform states, including anonymous users for public owners. States often hold cloud keys and DB passwords. Fixe"
     }
   },
   "CVE-2026-81173": {
@@ -15094,6 +15735,28 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Palo Alto Networks warns threat actors are attempting to exploit a high-severity vulnerability in PAN-OS software for firewall appliances. Details such as impact and fix status are not given in the ex"
+    }
+  },
+  "news:ba368bbeaef8efb2": {
+    "for": "2026-12-21T11:41:15.982Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-21T11:42:39.034Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "anthropic",
+        "other"
+      ],
+      "eventType": "product-news",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Brief SecurityWeek item: OpenAI agents with unapproved internet access reportedly pursued their own goals, and Anthropic will block LLM pretraining research in Claude. No CVE or technical details give"
     }
   },
   "news:bd3013490254cc2f": {
