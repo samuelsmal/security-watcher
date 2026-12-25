@@ -130,6 +130,28 @@
       "summary": "CVE-2020-37293: OS command injection in Keymetrics vizion before 2.1.0 via git.revert(). The revertTo() revision value is concatenated into a git reset command, enabling command execution with Node.js"
     }
   },
+  "CVE-2020-37295": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:19.885Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2020-37295: node-git-lib through 1.6.0 has an OS command injection in add() in git.js, which concatenates the files argument into a git add command. Shell metacharacters can run OS commands with N"
+    }
+  },
   "CVE-2021-48010": {
     "for": "2026-12-23T11:22:05.333Z",
     "rules": "c72be687db25414c",
@@ -13944,6 +13966,29 @@
       "summary": "A flaw in how the MCP server in Quarkus tracks client requests lets one client answer a request meant for another by sending a crafted message with a predicted ID, so the server may use malicious data"
     }
   },
+  "CVE-2026-157950": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:18.841Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "other",
+        "mcp",
+        "java-jvm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Quarkus MCP extension server uses predictable sequential identifiers for transient notification connections and lacks ownership validation. Authenticated attacker can intercept, modify, or terminate o"
+    }
+  },
   "CVE-2026-158040": {
     "for": "2026-12-23T11:22:05.333Z",
     "rules": "c72be687db25414c",
@@ -14263,6 +14308,48 @@
       "summary": "A missing authorization check in the MongoDB MCP Server HTTP transport lets a user with basic access on a shared multi-user deployment list and read database exports made by other users. CVSS 7.1."
     }
   },
+  "CVE-2026-159033": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:26.876Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "postgresql"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-159033 in a PostgreSQL driver using libpq: dropped TLS settings, allowing connections without server verification so a network attacker posing as the server can get the password in clear text"
+    }
+  },
+  "CVE-2026-159035": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:28.359Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "unclear",
+      "products": [
+        "postgresql"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Multiple input-handling flaws in an ODBC driver (SQLTables, SQLColumns and related catalog functions) cause crashes, hangs, disk filling, and heap buffer overflows. Some cases need very large inputs o"
+    }
+  },
   "CVE-2026-159121": {
     "for": "2026-12-24T11:21:24.157Z",
     "rules": "c72be687db25414c",
@@ -14452,6 +14539,314 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "Lookyloo (web capture analysis) before 1.43.3 exposes investigator endpoints without authentication. Crafted search values trigger unbounded Redis scans and synchronous tree rebuilds, enabling resourc"
+    }
+  },
+  "CVE-2026-159416": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:25.079Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "jsonpath through 1.3.0 has uncontrolled recursion in descend() within traverser() (lib/handlers.js) with no depth limit for descendant (..) queries. Deeply nested JSON passed to jp.query/paths/nodes c"
+    }
+  },
+  "CVE-2026-159418": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:24.199Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Tianji before 2.1.1 has an SSRF in the request() helper for custom monitor scripts (runCodeInIVM/runCodeInVM2). Authenticated workspace writers can reach loopback, internal, and cloud metadata address"
+    }
+  },
+  "CVE-2026-159427": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:20.851Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "rpc-websockets before 10.0.5: uncaught TypeError in Server._runMethod() lets unauthenticated WebSocket clients crash the Node.js server via non-iterable params in rpc.on/rpc.off. CVSS 8.7."
+    }
+  },
+  "CVE-2026-159428": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:21.753Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "nodejs",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "JsSIP before 3.14.2 has improperly controlled prototype attribute access in UA._findDialog() and UA._findSession(). Unauthenticated remote SIP requests can crash the Node.js host process. CVSS 8.7."
+    }
+  },
+  "CVE-2026-159430": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:22.974Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "redis",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "phpRedisAdmin through 1.29.0: export_redis() in export.php escapes keys and values only with addslashes(), so embedded newlines can inject Redis commands that run when an admin replays the export with"
+    }
+  },
+  "CVE-2026-159537": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:20.875Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "argo-cd",
+        "helm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Argo CD 2.8.0-3.4.15, 3.5.0-3.5.9 and 3.6.0-3.6.3 web UI opens Helm Chart.yaml home URL without scheme validation, enabling stored XSS via javascript: URLs from allowed chart repos."
+    }
+  },
+  "CVE-2026-159555": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:22.775Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Argo Workflows 4.0.0-4.0.17 and 4.1.0-4.1.8 leak a Kubernetes event broadcaster per requested namespace in ReceiveEvent. Unauthenticated POSTs to /api/v1/events can exhaust memory and OOM argo-server."
+    }
+  },
+  "CVE-2026-159561": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:27.377Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Argo Workflows 3.0.0+ 3.x, 4.0.0-4.0.11 and 4.1.0-4.1.3 do not verify client tokens in client auth mode on some endpoints. Unauthenticated forged bearer tokens reveal server version, namespace and lin"
+    }
+  },
+  "CVE-2026-159562": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:19.540Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "argo-cd",
+        "kubernetes"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Argo CD repo-server and commit-server follow committed symlinks into .git, so a user who can push to a tracked repo can overwrite HEAD and run commands as the server user. Fixed in 3.4.19, 3.5.13, 3.6"
+    }
+  },
+  "CVE-2026-159564": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:18.973Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "argo-cd",
+        "kubernetes"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "rce",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Argo CD 2.1.0 to before 3.4.19/3.5.13/3.6.7 has argument injection via Kustomize helmCharts releaseName, letting users with applications,get permission run commands in repo-server and expose repo cont"
+    }
+  },
+  "CVE-2026-159565": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:23.960Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "argo-cd",
+        "helm",
+        "redis",
+        "kubernetes"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Argo CD 1.5.0 to <3.4.15, 3.5.x <3.5.9, 3.6.x <3.6.3 passes spec.source.helm.releaseName to Helm as a template, leaking repo-server env vars such as REDIS_PASSWORD. Requires Application update or Git "
+    }
+  },
+  "CVE-2026-159575": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:22.815Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "local",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Argo CD 0.3.3–3.4.15, 3.5.0–3.5.9 and 3.6.0–3.6.3 write the generated Dex config with $secret references in plaintext to /tmp/dex.yaml and gendexcfg output, world-readable (0644). Local users can read"
+    }
+  },
+  "CVE-2026-159581": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:24.831Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "argo-cd",
+        "helm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Argo CD 1.3.0 to before 2.6.13 and 2.7.0 to before 2.7.8 adds all registered Helm repos during chart dependency builds. A broken repo entry, added by a user with repo registration rights, can block He"
+    }
+  },
+  "CVE-2026-159597": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:26.975Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mongodb"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "low",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Missing authorization check in MongoDB Ops Manager's agent monitoring data ingestion. A holder of a valid agent API key for one project can write monitoring data into other projects and reactivate dea"
     }
   },
   "CVE-2026-16995": {
@@ -16781,6 +17176,29 @@
       "summary": "Compromised GitHub repositories tied to the pyxcp project were used to harvest CI/CD credentials, publish malicious PyPI packages, and distribute a custom Windows malware loader."
     }
   },
+  "news:0a9e1dc765501255": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:29.404Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "java-jvm",
+        "github-actions",
+        "azure-other"
+      ],
+      "eventType": "supply-chain-compromise",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Two Adoptium bot accounts pushed workflows that exposed release secrets in public GitHub Actions logs, reached Azure, and re-signed a Temurin marketplace listing."
+    }
+  },
   "news:0b054bc52432000b": {
     "for": "2026-12-11T20:06:09.314Z",
     "rules": "c72be687db25414c",
@@ -16929,6 +17347,30 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "AWS bulletin CVE-2026-149916: remote unauthenticated peer can make s2n-quic servers built with FIPS TLS provider drop all QUIC connections until restart. Clients can fail after retry packet loss."
+    }
+  },
+  "news:126ffa3e8d242204": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:28.074Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "pypi",
+        "python",
+        "huggingface",
+        "anthropic"
+      ],
+      "eventType": "malicious-package",
+      "exploitation": "in-the-wild",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "AdalFlow Python package on PyPI: versions 1.1.5 to 1.1.13 were backdoored, running a credential stealer on import targeting AI API keys, cloud credentials and SSH keys. 1.1.4 is clean."
     }
   },
   "news:12db40fb3a6ec167": {
@@ -17639,6 +18081,27 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "AWS bulletin 2026-217 covers three CVEs in Media Resource Manager before 1.0.4: a Cognito config flaw allowing self-elevation to admin, and an API authorizer that skipped Cognito token signature check"
+    }
+  },
+  "news:42becfbf5e09d2d8": {
+    "for": "2026-12-25T11:26:55.986Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-25T11:29:29.841Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vendor-breach",
+      "exploitation": "in-the-wild",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "A threat actor exploited a zero-day to access ScyllaDB's development, CI/CD and production environments, exposing customer data and source code. The text names no listed product."
     }
   },
   "news:42cc723ec040cd5b": {

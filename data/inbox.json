@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T11:22:48.469Z",
+  "generatedAt": "2026-12-25T11:29:17.678Z",
   "collector": {
-    "lastRun": "2026-12-24T11:21:24.157Z",
+    "lastRun": "2026-12-25T11:26:55.986Z",
     "failingSources": []
   },
   "policy": {
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "items": null,
-      "kept": 28,
+      "kept": 27,
       "error": null
     },
     {
@@ -53,7 +53,7 @@
       "enabled": true,
       "ok": true,
       "items": null,
-      "kept": 226,
+      "kept": 200,
       "error": null
     },
     {
@@ -75,7 +75,7 @@
       "enabled": true,
       "ok": true,
       "items": 15,
-      "kept": 4,
+      "kept": 2,
       "error": null
     },
     {
@@ -97,7 +97,7 @@
       "enabled": true,
       "ok": true,
       "items": 10,
-      "kept": 2,
+      "kept": 3,
       "error": null
     },
     {
@@ -119,7 +119,7 @@
       "enabled": true,
       "ok": true,
       "items": 100,
-      "kept": 3,
+      "kept": 4,
       "error": null
     },
     {
@@ -130,7 +130,7 @@
       "enabled": true,
       "ok": true,
       "items": 10,
-      "kept": 6,
+      "kept": 5,
       "error": null
     },
     {
@@ -185,7 +185,7 @@
       "enabled": true,
       "ok": true,
       "items": 50,
-      "kept": 5,
+      "kept": 4,
       "error": null
     },
     {
@@ -196,7 +196,7 @@
       "enabled": true,
       "ok": true,
       "items": 10,
-      "kept": 1,
+      "kept": 0,
       "error": null
     },
     {
@@ -262,7 +262,7 @@
       "enabled": true,
       "ok": true,
       "items": 30,
-      "kept": 9,
+      "kept": 0,
       "error": null
     },
     {
@@ -273,7 +273,7 @@
       "enabled": true,
       "ok": true,
       "items": 26,
-      "kept": 14,
+      "kept": 6,
       "error": null
     },
     {
@@ -289,12 +289,48 @@
     }
   ],
   "counts": {
-    "alert": 78,
-    "watch": 232,
-    "ignore": 632,
+    "alert": 83,
+    "watch": 243,
+    "ignore": 637,
     "pending": 0
   },
   "alert": [
+    {
+      "id": "news:126ffa3e8d242204",
+      "kind": "incident",
+      "title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-25T00:26:55.000Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "alert",
+      "score": 26,
+      "reasons": [
+        "affects pypi, python, huggingface, anthropic",
+        "exploited in the wild",
+        "malicious package release",
+        "credentials or secrets at risk",
+        "network, no authentication"
+      ],
+      "eventType": "malicious-package",
+      "products": [
+        "pypi",
+        "python",
+        "huggingface",
+        "anthropic"
+      ],
+      "summary": "AdalFlow Python package on PyPI: versions 1.1.5 to 1.1.13 were backdoored, running a credential stealer on import targeting AI API keys, cloud credentials and SSH keys. 1.1.4 is clean.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:28.074Z"
+    },
     {
       "id": "news:b468e6c102325652",
       "kind": "incident",
@@ -1040,6 +1076,39 @@
       "judgedAt": "2026-12-18T10:19:51.609Z"
     },
     {
+      "id": "CVE-2026-159564",
+      "kind": "vulnerability",
+      "title": "CVE-2026-159564: Argo CD from 2.1.0 before 3.4.19, 3.5.13, and 3.6.7 contains an argument injection vulnerability that allows authenticated users with applications,get permission to execute commands…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159564",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 9.4,
+      "severity": "critical",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T21:18:05.987Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "alert",
+      "score": 12,
+      "reasons": [
+        "affects argo-cd, kubernetes",
+        "CVSS 9.4",
+        "credentials or secrets at risk",
+        "remote code execution"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "argo-cd",
+        "kubernetes"
+      ],
+      "summary": "Argo CD 2.1.0 to before 3.4.19/3.5.13/3.6.7 has argument injection via Kustomize helmCharts releaseName, letting users with applications,get permission run commands in repo-server and expose repo cont",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:18.973Z"
+    },
+    {
       "id": "CVE-2025-4123",
       "kind": "vulnerability",
       "title": "Grafana Grafana: Grafana Cross-Site Scripting and Open Redirect Vulnerability",
@@ -1207,6 +1276,40 @@
       "summary": "CVE-2026-120017, a max-severity missing-authentication flaw in SAP NetWeaver, reportedly lets unauthenticated attackers fully compromise vulnerable systems; it is being exploited in attacks.",
       "injectionSuspected": false,
       "judgedAt": "2026-12-18T10:20:30.883Z"
+    },
+    {
+      "id": "news:0a9e1dc765501255",
+      "kind": "incident",
+      "title": "Adoptium CI Incident: Two Bot Accounts Exposed Release Secrets, Reached Azure, and Re-Signed a Temurin Marketplace Listing",
+      "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
+      "areas": [
+        "azure-databricks",
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T17:33:41.000Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "alert",
+      "score": 11,
+      "reasons": [
+        "affects java-jvm, github-actions, azure-other",
+        "supply-chain compromise",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "supply-chain-compromise",
+      "products": [
+        "java-jvm",
+        "github-actions",
+        "azure-other"
+      ],
+      "summary": "Two Adoptium bot accounts pushed workflows that exposed release secrets in public GitHub Actions logs, reached Azure, and re-signed a Temurin marketplace listing.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:29.404Z"
     },
     {
       "id": "CVE-2026-107876",
@@ -2356,6 +2459,70 @@
       "judgedAt": "2026-12-18T10:20:27.860Z"
     },
     {
+      "id": "CVE-2020-37295",
+      "kind": "vulnerability",
+      "title": "CVE-2020-37295: node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function in git.js that concatenates the files argument into a git add command. Attackers who co…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-37295",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 9.3,
+      "severity": "critical",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T14:19:32.363Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "alert",
+      "score": 9,
+      "reasons": [
+        "affects npm, nodejs",
+        "CVSS 9.3",
+        "remote code execution"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "summary": "CVE-2020-37295: node-git-lib through 1.6.0 has an OS command injection in add() in git.js, which concatenates the files argument into a git add command. Shell metacharacters can run OS commands with N",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:19.885Z"
+    },
+    {
+      "id": "CVE-2026-159562",
+      "kind": "vulnerability",
+      "title": "CVE-2026-159562: Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled, follow committed symbolic li…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159562",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 9.4,
+      "severity": "critical",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T21:18:05.800Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "alert",
+      "score": 9,
+      "reasons": [
+        "affects argo-cd, kubernetes",
+        "CVSS 9.4",
+        "remote code execution"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "argo-cd",
+        "kubernetes"
+      ],
+      "summary": "Argo CD repo-server and commit-server follow committed symlinks into .git, so a user who can push to a tracked repo can overwrite HEAD and run commands as the server user. Fixed in 3.4.19, 3.5.13, 3.6",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:19.540Z"
+    },
+    {
       "id": "CVE-2026-16995",
       "kind": "vulnerability",
       "title": "CVE-2026-16995: IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to execut…",
@@ -3186,6 +3353,102 @@
       "summary": "Attackers are exploiting a maximum-severity SAP NetWeaver vulnerability that allows authentication bypass and user impersonation. Source text is truncated; no patch details given.",
       "injectionSuspected": false,
       "judgedAt": "2026-12-18T10:20:14.006Z"
+    },
+    {
+      "id": "CVE-2026-159555",
+      "kind": "vulnerability",
+      "title": "CVE-2026-159555: Argo Workflows 4.0.0 before 4.0.17 and 4.1.0 before 4.1.8 contains a resource exhaustion vulnerability in ReceiveEvent, which creates a never-released Kubernetes event broadcaster fo…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159555",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 7.1,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T21:18:04.490Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "watch",
+      "score": 8,
+      "reasons": [
+        "affects kubernetes",
+        "CVSS 7.1",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "summary": "Argo Workflows 4.0.0-4.0.17 and 4.1.0-4.1.8 leak a Kubernetes event broadcaster per requested namespace in ReceiveEvent. Unauthenticated POSTs to /api/v1/events can exhaust memory and OOM argo-server.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:22.775Z"
+    },
+    {
+      "id": "CVE-2026-159428",
+      "kind": "vulnerability",
+      "title": "CVE-2026-159428: JsSIP before 3.14.2 contains an improperly controlled prototype attribute modification vulnerability in UA._findDialog() and UA._findSession() that allows remote unauthenticated atta…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159428",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T14:19:38.200Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "watch",
+      "score": 8,
+      "reasons": [
+        "affects nodejs",
+        "CVSS 8.7",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "nodejs",
+        "other"
+      ],
+      "summary": "JsSIP before 3.14.2 has improperly controlled prototype attribute access in UA._findDialog() and UA._findSession(). Unauthenticated remote SIP requests can crash the Node.js host process. CVSS 8.7.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:21.753Z"
+    },
+    {
+      "id": "CVE-2026-159427",
+      "kind": "vulnerability",
+      "title": "CVE-2026-159427: rpc-websockets before 10.0.5 contains an uncaught exception vulnerability in Server._runMethod() that allows unauthenticated WebSocket clients to crash the server via non-iterable pa…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159427",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T14:19:38.003Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "watch",
+      "score": 8,
+      "reasons": [
+        "affects npm, nodejs",
+        "CVSS 8.7",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "summary": "rpc-websockets before 10.0.5: uncaught TypeError in Server._runMethod() lets unauthenticated WebSocket clients crash the Node.js server via non-iterable params in rpc.on/rpc.off. CVSS 8.7.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:20.851Z"
     },
     {
       "id": "CVE-2026-108393",
@@ -4355,6 +4618,74 @@
       "summary": "Sleede Fab-manager 5.5.0 to before 6.6.0 has an unauthenticated SQL injection via the sort parameter of GET /api/products. Blind injection can read the PostgreSQL DB, including bcrypt hashes and Strip",
       "injectionSuspected": false,
       "judgedAt": "2026-12-18T10:30:34.549Z"
+    },
+    {
+      "id": "CVE-2026-159565",
+      "kind": "vulnerability",
+      "title": "CVE-2026-159565: Argo CD from 1.5.0 before 3.4.15, 3.5.x before 3.5.9, and 3.6.x before 3.6.3 passes spec.source.helm.releaseName to Helm as a template, disclosing repo-server environment variables s…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159565",
+      "areas": [
+        "databases",
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 7.1,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T21:18:06.177Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "watch",
+      "score": 7,
+      "reasons": [
+        "affects argo-cd, helm, redis, kubernetes",
+        "CVSS 7.1",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "argo-cd",
+        "helm",
+        "redis",
+        "kubernetes"
+      ],
+      "summary": "Argo CD 1.5.0 to <3.4.15, 3.5.x <3.5.9, 3.6.x <3.6.3 passes spec.source.helm.releaseName to Helm as a template, leaking repo-server env vars such as REDIS_PASSWORD. Requires Application update or Git ",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:23.960Z"
+    },
+    {
+      "id": "CVE-2026-159575",
+      "kind": "vulnerability",
+      "title": "CVE-2026-159575: Argo CD 0.3.3 before 3.4.15, 3.5.0 before 3.5.9, and 3.6.0 before 3.6.3 writes the generated Dex configuration, with all $secret references resolved to plaintext, to /tmp/dex.yaml an…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159575",
+      "areas": [
+        "dev-tooling",
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.2,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T21:18:08.087Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "watch",
+      "score": 7,
+      "reasons": [
+        "affects kubernetes",
+        "CVSS 8.2",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "summary": "Argo CD 0.3.3–3.4.15, 3.5.0–3.5.9 and 3.6.0–3.6.3 write the generated Dex config with $secret references in plaintext to /tmp/dex.yaml and gendexcfg output, world-readable (0644). Local users can read",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:22.815Z"
     },
     {
       "id": "CVE-2026-141359",
@@ -6947,6 +7278,69 @@
       "judgedAt": "2026-12-18T10:19:55.092Z"
     },
     {
+      "id": "CVE-2026-159033",
+      "kind": "vulnerability",
+      "title": "CVE-2026-159033: In the cases below the driver dropped or cut a connection setting without an error, or wrote a secret into its debug log. A connection that was meant to verify the server could be ma…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159033",
+      "areas": [
+        "databases"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 6.8,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T15:18:07.017Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "watch",
+      "score": 4.7,
+      "reasons": [
+        "affects postgresql",
+        "credentials or secrets at risk",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "postgresql"
+      ],
+      "summary": "CVE-2026-159033 in a PostgreSQL driver using libpq: dropped TLS settings, allowing connections without server verification so a network attacker posing as the server can get the password in clear text",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:26.876Z"
+    },
+    {
+      "id": "CVE-2026-159430",
+      "kind": "vulnerability",
+      "title": "CVE-2026-159430: phpRedisAdmin through 1.29.0 contains a command injection vulnerability in export_redis() in export.php that escapes exported keys and values only with addslashes(), leaving newline…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159430",
+      "areas": [
+        "databases"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.6,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T14:19:38.567Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "watch",
+      "score": 4.7,
+      "reasons": [
+        "affects redis",
+        "CVSS 8.6",
+        "remote code execution"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "redis",
+        "other"
+      ],
+      "summary": "phpRedisAdmin through 1.29.0: export_redis() in export.php escapes keys and values only with addslashes(), so embedded newlines can inject Redis commands that run when an admin replays the export with",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:22.974Z"
+    },
+    {
       "id": "CVE-2026-159121",
       "kind": "vulnerability",
       "title": "CVE-2026-159121: An exposure of sensitive information in the audit log of MongoDB Ops Manager allows a user who holds a global read-only or other limited global role to obtain password reset credenti…",
@@ -7532,6 +7926,132 @@
       "summary": "Argo CD's /api/v1/settings endpoint can be accessed without authentication, disclosing settings. Only passwordPattern is meant to be visible. Patches are in v2.11.3, v2.10.12 and v2.9.17.",
       "injectionSuspected": false,
       "judgedAt": "2026-12-18T10:19:47.263Z"
+    },
+    {
+      "id": "CVE-2026-159561",
+      "kind": "vulnerability",
+      "title": "CVE-2026-159561: Argo Workflows 3.0.0 and later 3.x, 4.0.0 before 4.0.12, and 4.1.0 before 4.1.4 do not verify client tokens in --auth-mode=client on Server endpoints that return before calling the K…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159561",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 6.9,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T21:18:05.620Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "watch",
+      "score": 4,
+      "reasons": [
+        "affects kubernetes",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "kubernetes",
+        "other"
+      ],
+      "summary": "Argo Workflows 3.0.0+ 3.x, 4.0.0-4.0.11 and 4.1.0-4.1.3 do not verify client tokens in client auth mode on some endpoints. Unauthenticated forged bearer tokens reveal server version, namespace and lin",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:27.377Z"
+    },
+    {
+      "id": "CVE-2026-159581",
+      "kind": "vulnerability",
+      "title": "CVE-2026-159581: Argo CD from 1.3.0 before 2.6.13 and 2.7.0 before 2.7.8 adds every registered Helm repository to the Helm configuration when building chart dependencies, so a single broken repositor…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159581",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 7.1,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T21:18:09.197Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "watch",
+      "score": 4,
+      "reasons": [
+        "affects argo-cd, helm",
+        "CVSS 7.1"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "argo-cd",
+        "helm"
+      ],
+      "summary": "Argo CD 1.3.0 to before 2.6.13 and 2.7.0 to before 2.7.8 adds all registered Helm repos during chart dependency builds. A broken repo entry, added by a user with repo registration rights, can block He",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:24.831Z"
+    },
+    {
+      "id": "CVE-2026-159537",
+      "kind": "vulnerability",
+      "title": "CVE-2026-159537: Argo CD 2.8.0 before 3.4.15, 3.5.0 before 3.5.9 and 3.6.0 before 3.6.3 contains a stored cross-site scripting vulnerability because the web UI opens the Chart.yaml home URL without s…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159537",
+      "areas": [
+        "k8s-edge-iac",
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.5,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T17:18:06.523Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "watch",
+      "score": 4,
+      "reasons": [
+        "affects argo-cd, helm",
+        "CVSS 8.5"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "argo-cd",
+        "helm"
+      ],
+      "summary": "Argo CD 2.8.0-3.4.15, 3.5.0-3.5.9 and 3.6.0-3.6.3 web UI opens Helm Chart.yaml home URL without scheme validation, enabling stored XSS via javascript: URLs from allowed chart repos.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:20.875Z"
+    },
+    {
+      "id": "CVE-2026-157950",
+      "kind": "vulnerability",
+      "title": "CVE-2026-157950: A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension. The issue occurs because transient notification connections use predictab…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157950",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.8,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T15:18:06.620Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "watch",
+      "score": 4,
+      "reasons": [
+        "affects mcp, java-jvm",
+        "CVSS 8.8"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other",
+        "mcp",
+        "java-jvm"
+      ],
+      "summary": "Quarkus MCP extension server uses predictable sequential identifiers for transient notification connections and lacks ownership validation. Authenticated attacker can intercept, modify, or terminate o",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:18.841Z"
     },
     {
       "id": "CVE-2026-158838",
@@ -10555,6 +11075,153 @@
     }
   ],
   "ignore": [
+    {
+      "id": "news:42becfbf5e09d2d8",
+      "kind": "incident",
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T12:19:04.000Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vendor-breach",
+      "products": [
+        "other"
+      ],
+      "summary": "A threat actor exploited a zero-day to access ScyllaDB's development, CI/CD and production environments, exposing customer data and source code. The text names no listed product.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:29.841Z"
+    },
+    {
+      "id": "CVE-2026-159035",
+      "kind": "vulnerability",
+      "title": "CVE-2026-159035: In the cases below a very long or an unexpected input crashed the application, made it hang, filled the disk that holds the debug log, or made the driver read or write outside a buff…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159035",
+      "areas": [
+        "databases"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 6.4,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T15:18:07.433Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "affects postgresql",
+        "relevance unclear"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "postgresql"
+      ],
+      "summary": "Multiple input-handling flaws in an ODBC driver (SQLTables, SQLColumns and related catalog functions) cause crashes, hangs, disk filling, and heap buffer overflows. Some cases need very large inputs o",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:28.359Z"
+    },
+    {
+      "id": "CVE-2026-159597",
+      "kind": "vulnerability",
+      "title": "CVE-2026-159597: A missing authorization check in the agent monitoring data ingestion component of MongoDB Ops Manager allows a party holding a valid agent API key for any single project to write mon…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159597",
+      "areas": [
+        "databases"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 5.3,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T19:18:31.600Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "affects mongodb"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mongodb"
+      ],
+      "summary": "Missing authorization check in MongoDB Ops Manager's agent monitoring data ingestion. A holder of a valid agent API key for one project can write monitoring data into other projects and reactivate dea",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:26.975Z"
+    },
+    {
+      "id": "CVE-2026-159416",
+      "kind": "vulnerability",
+      "title": "CVE-2026-159416: jsonpath through 1.3.0 contains an uncontrolled recursion vulnerability in the descend() function inside traverser() in lib/handlers.js that lacks any depth limit for descendant (..)…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159416",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 6.9,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T14:19:35.883Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "affects npm, nodejs"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "summary": "jsonpath through 1.3.0 has uncontrolled recursion in descend() within traverser() (lib/handlers.js) with no depth limit for descendant (..) queries. Deeply nested JSON passed to jp.query/paths/nodes c",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:25.079Z"
+    },
+    {
+      "id": "CVE-2026-159418",
+      "kind": "vulnerability",
+      "title": "CVE-2026-159418: Tianji before 2.1.1 contains a server-side request forgery vulnerability in the request() helper exposed to custom monitor scripts by runCodeInIVM() and runCodeInVM2(). Authenticated…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159418",
+      "areas": [
+        "k8s-edge-iac"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.3,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-24T14:19:36.260Z",
+      "changedAt": "2026-12-25T11:26:55.986Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Tianji before 2.1.1 has an SSRF in the request() helper for custom monitor scripts (runCodeInIVM/runCodeInVM2). Authenticated workspace writers can reach loopback, internal, and cloud metadata address",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-25T11:29:24.199Z"
+    },
     {
       "id": "news:d7ca17fffe094edf",
       "kind": "incident",
@@ -22353,160 +23020,12 @@
       "summary": "Incomplete fix for CVE-2025-67735 in Netty netty-codec-http. isEncodingSafeStartLineToken rejects only CR, LF and SP, so other control characters and DEL pass into request-targets and method names. CV",
       "injectionSuspected": false,
       "judgedAt": "2026-12-18T10:31:12.448Z"
-    },
-    {
-      "id": "CVE-2026-146568",
-      "kind": "vulnerability",
-      "title": "CVE-2026-146568: A flaw was found in Envoy when built with OpenSSL. The network external authorization filter can be configured to send a TLS alert when a connection is denied. In the OpenSSL compati…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146568",
-      "areas": [
-        "linux-edge"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 7.5,
-      "severity": "high",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-10T07:18:04.270Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 2.7,
-      "reasons": [
-        "affects istio",
-        "CVSS 7.5",
-        "network, no authentication"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "istio",
-        "other"
-      ],
-      "summary": "Envoy built with OpenSSL: when the network ext_authz filter sends a TLS alert on denied connections, the OpenSSL compat path exits the process, dropping served connections. Off by default. CVSS 7.5.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-18T10:31:10.655Z"
-    },
-    {
-      "id": "CVE-2026-144689",
-      "kind": "vulnerability",
-      "title": "CVE-2026-144689: A heap-based buffer overflow exists in the DSA signature verification of RNP when it is built with the OpenSSL backend (`pgp::dsa::Key::verify()` in `src/lib/crypto/dsa_ossl.cpp`). T…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144689",
-      "areas": [
-        "linux-edge"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 7.5,
-      "severity": "high",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-08T11:17:35.927Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "not about the watched stack"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "other"
-      ],
-      "summary": "Heap-based buffer overflow in RNP's DSA signature verification when built with the OpenSSL backend. r and s are not range-checked against q, so crafted signatures overflow the heap buffer. CVSS 7.5.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-18T10:31:09.911Z"
-    },
-    {
-      "id": "CVE-2026-135624",
-      "kind": "vulnerability",
-      "title": "CVE-2026-135624: The GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135624",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 7.5,
-      "severity": "high",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-10T05:19:39.970Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "not about the watched stack"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "other"
-      ],
-      "summary": "GamiPress WordPress gamification plugin (all versions up to 8.1.8) exposes complete user earnings history via the user_id parameter to unauthenticated attackers. CVSS 7.5. Not a listed watchlist produ",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-18T10:31:06.526Z"
-    },
-    {
-      "id": "CVE-2026-102287",
-      "kind": "vulnerability",
-      "title": "CVE-2026-102287: Apollo Router is a configurable graph router written in Rust to run a federated supergraph using Apollo Federation 2. From 1.8.0 until 2.10.5 and 2.16.1, the Apollo Router query plan…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102287",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 7.5,
-      "severity": "high",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-08T17:17:21.710Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "not about the watched stack"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "other"
-      ],
-      "summary": "Apollo Router (Rust GraphQL router) versions 1.8.0 to 2.10.5 and 2.16.1 have unbounded recursion in the query planner when nested @defer fragments share a label, causing a stack overflow crash. Fixed ",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-18T10:31:05.428Z"
-    },
-    {
-      "id": "CVE-2026-102285",
-      "kind": "vulnerability",
-      "title": "CVE-2026-102285: Apollo Router Core is a configurable graph router written in Rust to run a federated supergraph using Apollo Federation 2. From 2.0.0 until 2.10.5 and 2.16.1, demand control in Apoll…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102285",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 7.5,
-      "severity": "high",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-08T17:17:21.337Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "not about the watched stack"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "other"
-      ],
-      "summary": "CVE-2026-102285 in Apollo Router Core (2.0.0 to 2.10.5 and 2.16.1): negative @listSize slicing values bypass demand control cost estimation in enforce mode. Fixed in later releases.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-18T10:31:04.615Z"
     }
   ],
   "pending": [],
   "judge": {
-    "queued": 63,
-    "judged": 63,
+    "queued": 21,
+    "judged": 21,
     "failed": 0,
     "model": "claude-haiku-5-5"
   }

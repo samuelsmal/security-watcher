@@ -1,27 +1,27 @@
 {
-  "lastRun": "2026-12-24T11:21:24.157Z",
+  "lastRun": "2026-12-25T11:26:55.986Z",
   "counts": {
-    "new": 60,
-    "changed": 3,
+    "new": 21,
+    "changed": 0,
     "escalatedKev": 0,
     "pruned": 0,
-    "total": 942
+    "total": 963
   },
   "sources": {
     "feed:aws-security-bulletins": {
       "ok": true,
       "items": 26,
-      "count": 14
+      "count": 6
     },
     "feed:bleepingcomputer": {
       "ok": true,
       "items": 15,
-      "count": 4
+      "count": 2
     },
     "feed:cisa-ics-advisories": {
       "ok": true,
       "items": 30,
-      "count": 9
+      "count": 0
     },
     "feed:cisco-talos": {
       "ok": true,
@@ -46,7 +46,7 @@
     "feed:google-project-zero": {
       "ok": true,
       "items": 10,
-      "count": 1
+      "count": 0
     },
     "feed:hashicorp-security": {
       "ok": true,
@@ -61,7 +61,7 @@
     "feed:kubernetes-blog": {
       "ok": true,
       "items": 50,
-      "count": 5
+      "count": 4
     },
     "feed:microsoft-threat-intelligence": {
       "ok": true,
@@ -76,17 +76,17 @@
     "feed:securityweek": {
       "ok": true,
       "items": 10,
-      "count": 2
+      "count": 3
     },
     "feed:socket": {
       "ok": true,
       "items": 10,
-      "count": 6
+      "count": 5
     },
     "feed:stepsecurity": {
       "ok": true,
       "items": 100,
-      "count": 3
+      "count": 4
     },
     "feed:thehackernews": {
       "ok": true,
@@ -115,33 +115,33 @@
     },
     "feeds": {
       "ok": true,
-      "count": 77,
-      "new": 11,
-      "ms": 731
+      "count": 57,
+      "new": 3,
+      "ms": 861
     },
     "ghsa": {
       "ok": true,
-      "count": 28,
-      "new": 7,
-      "ms": 3923
+      "count": 27,
+      "new": 0,
+      "ms": 4170
     },
     "k8s": {
       "ok": true,
       "count": 4,
       "new": 0,
-      "ms": 41
+      "ms": 290
     },
     "kev": {
       "ok": true,
       "count": 12,
       "new": 0,
-      "ms": 313
+      "ms": 263
     },
     "nvd": {
       "ok": true,
-      "count": 226,
-      "new": 42,
-      "ms": 79116
+      "count": 200,
+      "new": 18,
+      "ms": 135883
     }
   }
 }
