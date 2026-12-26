@@ -299,6 +299,36 @@
       "new"
     ]
   },
+  "CVE-2022-51037": {
+    "id": "CVE-2022-51037",
+    "kind": "vulnerability",
+    "title": "CVE-2022-51037: node-fetch 3.0.0 through 3.3.2 and 4.0.0-beta.1 through 4.0.0-beta.4 contains an uncaught exception vulnerability in the fetch() redirect response listener in src/index.js. Attackers…",
+    "summary": "node-fetch 3.0.0 through 3.3.2 and 4.0.0-beta.1 through 4.0.0-beta.4 contains an uncaught exception vulnerability in the fetch() redirect response listener in src/index.js. Attackers controlling a server or redirect target can send a redirect with credentials in the Location URL, or chain redirects, to crash the Node.js process.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-51037",
+    "published": "2026-12-25T11:17:59.223Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-26T10:54:15.673Z",
+    "changedAt": "2026-12-26T10:54:15.673Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2023-45648": {
     "id": "CVE-2023-45648",
     "kind": "vulnerability",
@@ -323,6 +353,36 @@
     "incident": false,
     "firstSeen": "2026-12-17T10:54:04.596Z",
     "changedAt": "2026-12-17T10:54:04.596Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2023-54429": {
+    "id": "CVE-2023-54429",
+    "kind": "vulnerability",
+    "title": "CVE-2023-54429: http-proxy 0.5.10 through 1.18.1 contains an uncaught exception vulnerability in setupOutgoing() in lib/http-proxy/common.js that copies the Trailer header into non-chunked outgoing r…",
+    "summary": "http-proxy 0.5.10 through 1.18.1 contains an uncaught exception vulnerability in setupOutgoing() in lib/http-proxy/common.js that copies the Trailer header into non-chunked outgoing requests. Remote unauthenticated attackers can send one HTTP request with a Trailer header to trigger ERR_HTTP_TRAILER_INVALID and crash the proxying Node.js process.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54429",
+    "published": "2026-12-25T11:18:00.973Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-26T10:54:15.673Z",
+    "changedAt": "2026-12-26T10:54:15.673Z",
     "changes": [
       "new"
     ]
@@ -2158,6 +2218,36 @@
     "incident": false,
     "firstSeen": "2026-12-23T11:22:05.333Z",
     "changedAt": "2026-12-23T11:22:05.333Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-111796": {
+    "id": "CVE-2026-111796",
+    "kind": "vulnerability",
+    "title": "CVE-2026-111796: SPIP 4.4.25 contains an unauthenticated stored (persistent) cross-site scripting (XSS) vulnerability in its forum component. The forum message \"site reference URL\" field (url_site) i…",
+    "summary": "SPIP 4.4.25 contains an unauthenticated stored (persistent) cross-site scripting (XSS) vulnerability in its forum component. The forum message \"site reference URL\" field (url_site) is not validated against a URL-scheme allowlist, so an anonymous visitor can submit a public forum post whose reference link uses the javascript: scheme. The stored value is rendered inside an HTML anchor href both on the public forum thread and in the private administration/moderation interface; when a visitor or an administrator clicks the link, attacker-controlled JavaScript executes in their browser session, en…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111796",
+    "published": "2026-12-26T01:18:00.840Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.9,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-26T10:54:15.673Z",
+    "changedAt": "2026-12-26T10:54:15.673Z",
     "changes": [
       "new"
     ]
@@ -21422,6 +21512,186 @@
     "incident": false,
     "firstSeen": "2026-12-25T11:26:55.986Z",
     "changedAt": "2026-12-25T11:26:55.986Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-160039": {
+    "id": "CVE-2026-160039",
+    "kind": "vulnerability",
+    "title": "CVE-2026-160039: The HexaCluster pg_dbms_job extension 2.x before 2.2 for PostgreSQL executes jobs under an unintended identity because, for example, a RESET ROLE within a job can cause superuser exe…",
+    "summary": "The HexaCluster pg_dbms_job extension 2.x before 2.2 for PostgreSQL executes jobs under an unintended identity because, for example, a RESET ROLE within a job can cause superuser execution of SQL.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160039",
+    "published": "2026-12-25T18:18:59.153Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "PostgreSQL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.8,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-26T10:54:15.673Z",
+    "changedAt": "2026-12-26T10:54:15.673Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-160082": {
+    "id": "CVE-2026-160082",
+    "kind": "vulnerability",
+    "title": "CVE-2026-160082: jackc pgx 5.0.0 before 5.14.0 contains an improper certificate host validation vulnerability in configTLS() in pgconn/config.go when sslmode=verify-ca is used without a root certific…",
+    "summary": "jackc pgx 5.0.0 before 5.14.0 contains an improper certificate host validation vulnerability in configTLS() in pgconn/config.go when sslmode=verify-ca is used without a root certificate. Network attackers holding any publicly trusted certificate can impersonate the PostgreSQL server to capture client passwords and read or alter query traffic.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160082",
+    "published": "2026-12-26T02:18:53.427Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "PostgreSQL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.1,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-26T10:54:15.673Z",
+    "changedAt": "2026-12-26T10:54:15.673Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-160125": {
+    "id": "CVE-2026-160125",
+    "kind": "vulnerability",
+    "title": "CVE-2026-160125: @inverz/shield 0.2.0 before 0.4.1 contains an inefficient regular expression complexity vulnerability in the CRLF header injection signature in src/detectors/payload.js. Remote unaut…",
+    "summary": "@inverz/shield 0.2.0 before 0.4.1 contains an inefficient regular expression complexity vulnerability in the CRLF header injection signature in src/detectors/payload.js. Remote unauthenticated attackers can send a large body of CRLF pairs to any route behind shield.middleware() to cause quadratic backtracking that blocks the Node.js event loop.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160125",
+    "published": "2026-12-26T02:19:02.380Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-26T10:54:15.673Z",
+    "changedAt": "2026-12-26T10:54:15.673Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-160126": {
+    "id": "CVE-2026-160126",
+    "kind": "vulnerability",
+    "title": "CVE-2026-160126: @inverz/shield 0.2.0 before 0.4.1 contains an inefficient regular expression complexity vulnerability in the ENTITY check of the libxmljs hook in src/hooks/xml.js. Remote unauthentic…",
+    "summary": "@inverz/shield 0.2.0 before 0.4.1 contains an inefficient regular expression complexity vulnerability in the ENTITY check of the libxmljs hook in src/hooks/xml.js. Remote unauthenticated attackers can submit XML containing \"<!ENTITY\" followed by many spaces to cause cubic backtracking, blocking the Node.js event loop.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160126",
+    "published": "2026-12-26T02:19:02.563Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-26T10:54:15.673Z",
+    "changedAt": "2026-12-26T10:54:15.673Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-160131": {
+    "id": "CVE-2026-160131",
+    "kind": "vulnerability",
+    "title": "CVE-2026-160131: @smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands via unquoted outputDir and…",
+    "summary": "@smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands via unquoted outputDir and weakly validated extOutput arguments. Attackers who influence the output directory or format can inject shell metacharacters such as semicolons into the soffice command run by execSync(), executing commands as the Node.js process.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160131",
+    "published": "2026-12-26T04:18:14.210Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.3,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-26T10:54:15.673Z",
+    "changedAt": "2026-12-26T10:54:15.673Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-160132": {
+    "id": "CVE-2026-160132",
+    "kind": "vulnerability",
+    "title": "CVE-2026-160132: css-select through 7.0.0 contains an inefficient algorithmic complexity vulnerability in the sibling() matcher in src/general.ts that re-evaluates preceding siblings without caching…",
+    "summary": "css-select through 7.0.0 contains an inefficient algorithmic complexity vulnerability in the sibling() matcher in src/general.ts that re-evaluates preceding siblings without caching results. Attackers supplying HTML to applications using selectAll or selectOne with chained general sibling selectors can send flat element lists, causing cubic matching work that blocks the Node.js event loop.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160132",
+    "published": "2026-12-26T04:18:14.387Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-26T10:54:15.673Z",
+    "changedAt": "2026-12-26T10:54:15.673Z",
     "changes": [
       "new"
     ]

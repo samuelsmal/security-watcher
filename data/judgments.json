@@ -217,6 +217,28 @@
       "summary": "Landray OA unauthenticated RCE via the /data/sys-common/treexml.tmpl endpoint: the s_bean=ruleFormulaValidate script parameter is evaluated as Java. CVSS 9.3. Exploitation observed by Shadowserver."
     }
   },
+  "CVE-2022-51037": {
+    "for": "2026-12-26T10:54:15.673Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-26T10:55:24.170Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2022-51037: node-fetch 3.0.0–3.3.2 and 4.0.0-beta.1–4.0.0-beta.4 has an uncaught exception in the fetch() redirect listener. A malicious server or redirect target can crash the Node.js process."
+    }
+  },
   "CVE-2023-45648": {
     "for": "2026-12-17T10:54:04.596Z",
     "rules": "c72be687db25414c",
@@ -237,6 +259,28 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Apache Tomcat improper input validation in HTTP trailer header parsing lets an unauthenticated remote attacker craft requests treated as multiple, enabling HTTP request smuggling behind reverse proxie"
+    }
+  },
+  "CVE-2023-54429": {
+    "for": "2026-12-26T10:54:15.673Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-26T10:55:24.070Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "http-proxy npm package (0.5.10 through 1.18.1) has an uncaught exception in setupOutgoing() when a Trailer header is copied into non-chunked requests. One unauthenticated request can crash the Node.js"
     }
   },
   "CVE-2024-37152": {
@@ -1405,6 +1449,27 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "CVE-2026-111193: open redirect vulnerability in TIBCO Spotfire Enterprise, Enterprise with External Consumers, and Spotfire on Kubernetes. Fixed versions are listed per branch. CVSS 5.3."
+    }
+  },
+  "CVE-2026-111796": {
+    "for": "2026-12-26T10:54:15.673Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-26T10:55:21.742Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-111796: SPIP 4.4.25 forum's unvalidated url_site field allows unauthenticated stored XSS via javascript: links, executing in visitors' and admins' browser sessions. CVSS 8.9."
     }
   },
   "CVE-2026-111878": {
@@ -14847,6 +14912,136 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Missing authorization check in MongoDB Ops Manager's agent monitoring data ingestion. A holder of a valid agent API key for one project can write monitoring data into other projects and reactivate dea"
+    }
+  },
+  "CVE-2026-160039": {
+    "for": "2026-12-26T10:54:15.673Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-26T10:55:21.804Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "postgresql"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "privilege-escalation",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "HexaCluster pg_dbms_job extension 2.x before 2.2 for PostgreSQL runs jobs under an unintended identity; e.g., RESET ROLE within a job can cause SQL to execute as superuser. CVSS 8.8."
+    }
+  },
+  "CVE-2026-160082": {
+    "for": "2026-12-26T10:54:15.673Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-26T10:55:22.573Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "postgresql"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "jackc pgx (Go PostgreSQL driver) 5.0.0 before 5.14.0 improperly validates certificate hosts in configTLS() when sslmode=verify-ca is used without a root certificate. Network attackers with any publicl"
+    }
+  },
+  "CVE-2026-160125": {
+    "for": "2026-12-26T10:54:15.673Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-26T10:55:24.245Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "@inverz/shield 0.2.0 to before 0.4.1 has inefficient regex backtracking in the CRLF header injection signature (src/detectors/payload.js). Unauthenticated remote attackers can send many CRLF pairs to "
+    }
+  },
+  "CVE-2026-160126": {
+    "for": "2026-12-26T10:54:15.673Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-26T10:55:24.564Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "@inverz/shield 0.2.0 to before 0.4.1 has a ReDoS flaw in the ENTITY check of its libxmljs XML hook. Unauthenticated XML containing '<!ENTITY' plus many spaces causes cubic backtracking that blocks the"
+    }
+  },
+  "CVE-2026-160131": {
+    "for": "2026-12-26T10:54:15.673Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-26T10:55:21.890Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "@smenikdov/libreoffice-convert before 1.0.6 has OS command injection in convertWordFiles() via unquoted outputDir and weakly validated extOutput, enabling shell command execution. CVSS 9.3. Fixed in 1"
+    }
+  },
+  "CVE-2026-160132": {
+    "for": "2026-12-26T10:54:15.673Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-26T10:55:25.989Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "css-select through 7.0.0 has an algorithmic complexity flaw in the sibling() matcher (src/general.ts) that re-evaluates siblings without caching. Crafted HTML with chained sibling selectors can cause "
     }
   },
   "CVE-2026-16995": {

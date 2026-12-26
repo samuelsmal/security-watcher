@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T11:29:17.678Z",
+  "generatedAt": "2026-12-26T10:55:19.235Z",
   "collector": {
-    "lastRun": "2026-12-25T11:26:55.986Z",
+    "lastRun": "2026-12-26T10:54:15.673Z",
     "failingSources": []
   },
   "policy": {
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "items": null,
-      "kept": 27,
+      "kept": 24,
       "error": null
     },
     {
@@ -42,7 +42,7 @@
       "enabled": true,
       "ok": true,
       "items": null,
-      "kept": 4,
+      "kept": 0,
       "error": null
     },
     {
@@ -53,7 +53,7 @@
       "enabled": true,
       "ok": true,
       "items": null,
-      "kept": 200,
+      "kept": 189,
       "error": null
     },
     {
@@ -130,7 +130,7 @@
       "enabled": true,
       "ok": true,
       "items": 10,
-      "kept": 5,
+      "kept": 4,
       "error": null
     },
     {
@@ -185,7 +185,7 @@
       "enabled": true,
       "ok": true,
       "items": 50,
-      "kept": 4,
+      "kept": 3,
       "error": null
     },
     {
@@ -273,7 +273,7 @@
       "enabled": true,
       "ok": true,
       "items": 26,
-      "kept": 6,
+      "kept": 2,
       "error": null
     },
     {
@@ -289,9 +289,9 @@
     }
   ],
   "counts": {
-    "alert": 83,
-    "watch": 243,
-    "ignore": 637,
+    "alert": 84,
+    "watch": 249,
+    "ignore": 639,
     "pending": 0
   },
   "alert": [
@@ -2459,6 +2459,38 @@
       "judgedAt": "2026-12-18T10:20:27.860Z"
     },
     {
+      "id": "CVE-2026-160131",
+      "kind": "vulnerability",
+      "title": "CVE-2026-160131: @smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands via unquoted outputDir and…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160131",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 9.3,
+      "severity": "critical",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-26T04:18:14.210Z",
+      "changedAt": "2026-12-26T10:54:15.673Z",
+      "verdict": "alert",
+      "score": 9,
+      "reasons": [
+        "affects npm, nodejs",
+        "CVSS 9.3",
+        "remote code execution"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "summary": "@smenikdov/libreoffice-convert before 1.0.6 has OS command injection in convertWordFiles() via unquoted outputDir and weakly validated extOutput, enabling shell command execution. CVSS 9.3. Fixed in 1",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-26T10:55:21.890Z"
+    },
+    {
       "id": "CVE-2020-37295",
       "kind": "vulnerability",
       "title": "CVE-2020-37295: node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function in git.js that concatenates the files argument into a git add command. Attackers who co…",
@@ -3192,6 +3224,38 @@
       "judgedAt": "2026-12-18T10:30:15.094Z"
     },
     {
+      "id": "CVE-2026-160082",
+      "kind": "vulnerability",
+      "title": "CVE-2026-160082: jackc pgx 5.0.0 before 5.14.0 contains an improper certificate host validation vulnerability in configTLS() in pgconn/config.go when sslmode=verify-ca is used without a root certific…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160082",
+      "areas": [
+        "databases"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 9.1,
+      "severity": "critical",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-26T02:18:53.427Z",
+      "changedAt": "2026-12-26T10:54:15.673Z",
+      "verdict": "watch",
+      "score": 8.7,
+      "reasons": [
+        "affects postgresql",
+        "CVSS 9.1",
+        "credentials or secrets at risk",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "postgresql"
+      ],
+      "summary": "jackc pgx (Go PostgreSQL driver) 5.0.0 before 5.14.0 improperly validates certificate hosts in configTLS() when sslmode=verify-ca is used without a root certificate. Network attackers with any publicl",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-26T10:55:22.573Z"
+    },
+    {
       "id": "CVE-2026-155101",
       "kind": "vulnerability",
       "title": "CVE-2026-155101: A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated party, on installations where self-registration is enabled (the default)…",
@@ -3353,6 +3417,166 @@
       "summary": "Attackers are exploiting a maximum-severity SAP NetWeaver vulnerability that allows authentication bypass and user impersonation. Source text is truncated; no patch details given.",
       "injectionSuspected": false,
       "judgedAt": "2026-12-18T10:20:14.006Z"
+    },
+    {
+      "id": "CVE-2026-160132",
+      "kind": "vulnerability",
+      "title": "CVE-2026-160132: css-select through 7.0.0 contains an inefficient algorithmic complexity vulnerability in the sibling() matcher in src/general.ts that re-evaluates preceding siblings without caching…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160132",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-26T04:18:14.387Z",
+      "changedAt": "2026-12-26T10:54:15.673Z",
+      "verdict": "watch",
+      "score": 8,
+      "reasons": [
+        "affects npm, nodejs",
+        "CVSS 8.7",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "summary": "css-select through 7.0.0 has an algorithmic complexity flaw in the sibling() matcher (src/general.ts) that re-evaluates siblings without caching. Crafted HTML with chained sibling selectors can cause ",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-26T10:55:25.989Z"
+    },
+    {
+      "id": "CVE-2026-160126",
+      "kind": "vulnerability",
+      "title": "CVE-2026-160126: @inverz/shield 0.2.0 before 0.4.1 contains an inefficient regular expression complexity vulnerability in the ENTITY check of the libxmljs hook in src/hooks/xml.js. Remote unauthentic…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160126",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-26T02:19:02.563Z",
+      "changedAt": "2026-12-26T10:54:15.673Z",
+      "verdict": "watch",
+      "score": 8,
+      "reasons": [
+        "affects npm, nodejs",
+        "CVSS 8.7",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "summary": "@inverz/shield 0.2.0 to before 0.4.1 has a ReDoS flaw in the ENTITY check of its libxmljs XML hook. Unauthenticated XML containing '<!ENTITY' plus many spaces causes cubic backtracking that blocks the",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-26T10:55:24.564Z"
+    },
+    {
+      "id": "CVE-2026-160125",
+      "kind": "vulnerability",
+      "title": "CVE-2026-160125: @inverz/shield 0.2.0 before 0.4.1 contains an inefficient regular expression complexity vulnerability in the CRLF header injection signature in src/detectors/payload.js. Remote unaut…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160125",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-26T02:19:02.380Z",
+      "changedAt": "2026-12-26T10:54:15.673Z",
+      "verdict": "watch",
+      "score": 8,
+      "reasons": [
+        "affects npm, nodejs",
+        "CVSS 8.7",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "summary": "@inverz/shield 0.2.0 to before 0.4.1 has inefficient regex backtracking in the CRLF header injection signature (src/detectors/payload.js). Unauthenticated remote attackers can send many CRLF pairs to ",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-26T10:55:24.245Z"
+    },
+    {
+      "id": "CVE-2022-51037",
+      "kind": "vulnerability",
+      "title": "CVE-2022-51037: node-fetch 3.0.0 through 3.3.2 and 4.0.0-beta.1 through 4.0.0-beta.4 contains an uncaught exception vulnerability in the fetch() redirect response listener in src/index.js. Attackers…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-51037",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-25T11:17:59.223Z",
+      "changedAt": "2026-12-26T10:54:15.673Z",
+      "verdict": "watch",
+      "score": 8,
+      "reasons": [
+        "affects npm, nodejs",
+        "CVSS 8.7",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "summary": "CVE-2022-51037: node-fetch 3.0.0–3.3.2 and 4.0.0-beta.1–4.0.0-beta.4 has an uncaught exception in the fetch() redirect listener. A malicious server or redirect target can crash the Node.js process.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-26T10:55:24.170Z"
+    },
+    {
+      "id": "CVE-2023-54429",
+      "kind": "vulnerability",
+      "title": "CVE-2023-54429: http-proxy 0.5.10 through 1.18.1 contains an uncaught exception vulnerability in setupOutgoing() in lib/http-proxy/common.js that copies the Trailer header into non-chunked outgoing r…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54429",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-25T11:18:00.973Z",
+      "changedAt": "2026-12-26T10:54:15.673Z",
+      "verdict": "watch",
+      "score": 8,
+      "reasons": [
+        "affects npm, nodejs",
+        "CVSS 8.7",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "summary": "http-proxy npm package (0.5.10 through 1.18.1) has an uncaught exception in setupOutgoing() when a Trailer header is copied into non-chunked requests. One unauthenticated request can crash the Node.js",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-26T10:55:24.070Z"
     },
     {
       "id": "CVE-2026-159555",
@@ -11075,6 +11299,65 @@
     }
   ],
   "ignore": [
+    {
+      "id": "CVE-2026-160039",
+      "kind": "vulnerability",
+      "title": "CVE-2026-160039: The HexaCluster pg_dbms_job extension 2.x before 2.2 for PostgreSQL executes jobs under an unintended identity because, for example, a RESET ROLE within a job can cause superuser exe…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160039",
+      "areas": [
+        "databases"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.8,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-25T18:18:59.153Z",
+      "changedAt": "2026-12-26T10:54:15.673Z",
+      "verdict": "ignore",
+      "score": 2.7,
+      "reasons": [
+        "affects postgresql",
+        "CVSS 8.8"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "postgresql"
+      ],
+      "summary": "HexaCluster pg_dbms_job extension 2.x before 2.2 for PostgreSQL runs jobs under an unintended identity; e.g., RESET ROLE within a job can cause SQL to execute as superuser. CVSS 8.8.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-26T10:55:21.804Z"
+    },
+    {
+      "id": "CVE-2026-111796",
+      "kind": "vulnerability",
+      "title": "CVE-2026-111796: SPIP 4.4.25 contains an unauthenticated stored (persistent) cross-site scripting (XSS) vulnerability in its forum component. The forum message \"site reference URL\" field (url_site) i…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111796",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.9,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-26T01:18:00.840Z",
+      "changedAt": "2026-12-26T10:54:15.673Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "CVE-2026-111796: SPIP 4.4.25 forum's unvalidated url_site field allows unauthenticated stored XSS via javascript: links, executing in visitors' and admins' browser sessions. CVSS 8.9.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-26T10:55:21.742Z"
+    },
     {
       "id": "news:42becfbf5e09d2d8",
       "kind": "incident",
@@ -22960,72 +23243,12 @@
       "summary": "ElyraSQL (Rust, MySQL-compatible) before 1.1.3 can crash its single-process server via deeply nested SQL expressions or JSON input to JSON functions. Exploitable without auth in default open-auth mode",
       "injectionSuspected": false,
       "judgedAt": "2026-12-18T10:31:17.512Z"
-    },
-    {
-      "id": "CVE-2026-147430",
-      "kind": "vulnerability",
-      "title": "CVE-2026-147430: Netty's HTTP/3-to-HTTP/1 conversion in `netty-codec-http3` maps the HTTP/3 `:authority` pseudo-header directly to an HTTP/1 `Host` header without validating it. For `http` and `https…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147430",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 7.5,
-      "severity": "high",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T09:18:17.563Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 2.7,
-      "reasons": [
-        "affects netty",
-        "CVSS 7.5"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "netty"
-      ],
-      "summary": "Netty's netty-codec-http3 converts HTTP/3 :authority directly to HTTP/1 Host without validation, accepting userinfo for http/https and forwarding values like user@host unchanged. CVSS 7.5.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-18T10:31:13.780Z"
-    },
-    {
-      "id": "CVE-2026-147419",
-      "kind": "vulnerability",
-      "title": "CVE-2026-147419: The fix for CVE-2025-67735 in `netty-codec-http` is incomplete. `HttpUtil.isEncodingSafeStartLineToken` rejects only CR, LF and SP in the request-target and in custom method names. I…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147419",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 7.5,
-      "severity": "high",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T09:18:16.273Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 2.7,
-      "reasons": [
-        "affects netty",
-        "CVSS 7.5"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "netty"
-      ],
-      "summary": "Incomplete fix for CVE-2025-67735 in Netty netty-codec-http. isEncodingSafeStartLineToken rejects only CR, LF and SP, so other control characters and DEL pass into request-targets and method names. CV",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-18T10:31:12.448Z"
     }
   ],
   "pending": [],
   "judge": {
-    "queued": 21,
-    "judged": 21,
+    "queued": 9,
+    "judged": 9,
     "failed": 0,
     "model": "claude-haiku-5-5"
   }

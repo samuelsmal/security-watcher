@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-12-25T11:26:55.986Z",
+  "lastRun": "2026-12-26T10:54:15.673Z",
   "counts": {
-    "new": 21,
+    "new": 9,
     "changed": 0,
     "escalatedKev": 0,
     "pruned": 0,
-    "total": 963
+    "total": 972
   },
   "sources": {
     "feed:aws-security-bulletins": {
       "ok": true,
       "items": 26,
-      "count": 6
+      "count": 2
     },
     "feed:bleepingcomputer": {
       "ok": true,
@@ -61,7 +61,7 @@
     "feed:kubernetes-blog": {
       "ok": true,
       "items": 50,
-      "count": 4
+      "count": 3
     },
     "feed:microsoft-threat-intelligence": {
       "ok": true,
@@ -81,7 +81,7 @@
     "feed:socket": {
       "ok": true,
       "items": 10,
-      "count": 5
+      "count": 4
     },
     "feed:stepsecurity": {
       "ok": true,
@@ -115,33 +115,33 @@
     },
     "feeds": {
       "ok": true,
-      "count": 57,
-      "new": 3,
-      "ms": 861
+      "count": 51,
+      "new": 0,
+      "ms": 1044
     },
     "ghsa": {
       "ok": true,
-      "count": 27,
+      "count": 24,
       "new": 0,
-      "ms": 4170
+      "ms": 4052
     },
     "k8s": {
       "ok": true,
-      "count": 4,
+      "count": 0,
       "new": 0,
-      "ms": 290
+      "ms": 149
     },
     "kev": {
       "ok": true,
       "count": 12,
       "new": 0,
-      "ms": 263
+      "ms": 249
     },
     "nvd": {
       "ok": true,
-      "count": 200,
-      "new": 18,
-      "ms": 135883
+      "count": 189,
+      "new": 9,
+      "ms": 57851
     }
   }
 }
