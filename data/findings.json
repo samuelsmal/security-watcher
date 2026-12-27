@@ -2797,6 +2797,36 @@
     ],
     "affected": []
   },
+  "CVE-2026-117595": {
+    "id": "CVE-2026-117595",
+    "kind": "vulnerability",
+    "title": "CVE-2026-117595: The Elementor Agent Ready Website Builder WordPress plugin before 4.4.1 does not validate the scheme of a link URL set on an Atomic element before outputting it into an anchor href,…",
+    "summary": "The Elementor Agent Ready Website Builder WordPress plugin before 4.4.1 does not validate the scheme of a link URL set on an Atomic element before outputting it into an anchor href, allowing users with the Contributor role and above to store a link that runs arbitrary JavaScript in the session of any higher-privileged user, such as an administrator, who previews the content and clicks the link.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-117595",
+    "published": "2026-12-27T06:18:03.307Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-27T11:04:01.238Z",
+    "changedAt": "2026-12-27T11:04:01.238Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-118028": {
     "id": "CVE-2026-118028",
     "kind": "vulnerability",
@@ -18204,6 +18234,36 @@
       "new"
     ]
   },
+  "CVE-2026-155234": {
+    "id": "CVE-2026-155234",
+    "kind": "vulnerability",
+    "title": "CVE-2026-155234: The SSO for Entra ID WordPress plugin before 4.0.0 does not verify that the email address returned by Microsoft Graph for the signed-in Entra ID user belongs to a domain verified in…",
+    "summary": "The SSO for Entra ID WordPress plugin before 4.0.0 does not verify that the email address returned by Microsoft Graph for the signed-in Entra ID user belongs to a domain verified in that user's tenant before matching it to a WordPress account and logging the visitor in. On sites configured with a multi-tenant directory value (common or organizations), this could allow unauthenticated attackers controlling any Entra ID tenant to log in as any user, including administrators, by setting the mail attribute of a user in their own tenant to the victim's email address.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155234",
+    "published": "2026-12-27T06:18:06.810Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "azure-databricks"
+    ],
+    "terms": [
+      "Entra"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-27T11:04:01.238Z",
+    "changedAt": "2026-12-27T11:04:01.238Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-155240": {
     "id": "CVE-2026-155240",
     "kind": "vulnerability",
@@ -21692,6 +21752,216 @@
     "incident": false,
     "firstSeen": "2026-12-26T10:54:15.673Z",
     "changedAt": "2026-12-26T10:54:15.673Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-160211": {
+    "id": "CVE-2026-160211",
+    "kind": "vulnerability",
+    "title": "CVE-2026-160211: Engine.IO before 3.6.3 and 4.0.0 through 6.6.13 contains an uncaught exception vulnerability in Server.handleUpgrade() because no error listener is attached during asynchronous upgra…",
+    "summary": "Engine.IO before 3.6.3 and 4.0.0 through 6.6.13 contains an uncaught exception vulnerability in Server.handleUpgrade() because no error listener is attached during asynchronous upgrade verification. Remote unauthenticated attackers can send a WebSocket upgrade request and reset the connection during asynchronous middlewares or allowRequest to crash the Node.js process for all clients.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160211",
+    "published": "2026-12-26T14:19:07.883Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-27T11:04:01.238Z",
+    "changedAt": "2026-12-27T11:04:01.238Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-160214": {
+    "id": "CVE-2026-160214",
+    "kind": "vulnerability",
+    "title": "CVE-2026-160214: @inverz/shield 0.3.0 before 0.4.2 contains an inefficient algorithmic complexity vulnerability in setNested() in src/body.js that allows remote unauthenticated attackers to cause den…",
+    "summary": "@inverz/shield 0.3.0 before 0.4.2 contains an inefficient algorithmic complexity vulnerability in setNested() in src/body.js that allows remote unauthenticated attackers to cause denial of service via repeated array keys. Attackers can send an application/x-www-form-urlencoded body of about 200 KB with repeated a[]= pairs to block the Node.js event loop for seconds per request.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160214",
+    "published": "2026-12-26T14:19:08.603Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-27T11:04:01.238Z",
+    "changedAt": "2026-12-27T11:04:01.238Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-160217": {
+    "id": "CVE-2026-160217",
+    "kind": "vulnerability",
+    "title": "CVE-2026-160217: django-helpdesk before 2.4.2 contains a stored cross-site scripting vulnerability in raw_details() that returns PreSetReply bodies as text/html without queue permission checks. Staff…",
+    "summary": "django-helpdesk before 2.4.2 contains a stored cross-site scripting vulnerability in raw_details() that returns PreSetReply bodies as text/html without queue permission checks. Staff users able to edit pre-set replies can store JavaScript that executes in other staff sessions loading the raw preset endpoint, and any staff can read replies from unauthorized queues.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160217",
+    "published": "2026-12-26T14:19:09.223Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-27T11:04:01.238Z",
+    "changedAt": "2026-12-27T11:04:01.238Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-160239": {
+    "id": "CVE-2026-160239",
+    "kind": "vulnerability",
+    "title": "CVE-2026-160239: rustguac 0.2.0 before 1.15.5 contains a privilege escalation vulnerability in the create_my_token handler that lets capped API token holders bypass max_role limits. Attackers can omi…",
+    "summary": "rustguac 0.2.0 before 1.15.5 contains a privilege escalation vulnerability in the create_my_token handler that lets capped API token holders bypass max_role limits. Attackers can omit max_role and expires_at to mint a non-expiring token with the owner's full permissions, gaining full gateway control when the owner is an administrator.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160239",
+    "published": "2026-12-26T14:19:13.840Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Rust"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-27T11:04:01.238Z",
+    "changedAt": "2026-12-27T11:04:01.238Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-160240": {
+    "id": "CVE-2026-160240",
+    "kind": "vulnerability",
+    "title": "CVE-2026-160240: rustguac 1.14.0 before 1.15.5 contains an incorrect authorization vulnerability in the admin_create_user_token handler that allows users with admin.users permission to mint administr…",
+    "summary": "rustguac 1.14.0 before 1.15.5 contains an incorrect authorization vulnerability in the admin_create_user_token handler that allows users with admin.users permission to mint administrator tokens. Attackers can create an uncapped API token for an administrator account and assign themselves the admin role, with audit logs attributing the change to the administrator.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160240",
+    "published": "2026-12-26T14:19:14.430Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Rust"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.6,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-27T11:04:01.238Z",
+    "changedAt": "2026-12-27T11:04:01.238Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-160387": {
+    "id": "CVE-2026-160387",
+    "kind": "vulnerability",
+    "title": "CVE-2026-160387: The Pandora web application's analysis page constructs URLs using a 'seed' value that is interpolated directly into URL path segments without server-side format validation. The seed…",
+    "summary": "The Pandora web application's analysis page constructs URLs using a 'seed' value that is interpolated directly into URL path segments without server-side format validation. The seed is expected to originate from Python's secrets.token_urlsafe, producing only base64url characters ([A-Za-z0-9_-]), but the application did not enforce this constraint on the seed value received in request view arguments. Additionally, the client-side JavaScript in analysis.js built URLs (for previews, observables, extracted data, and worker results) by directly concatenating this.seed without percent-encoding. An…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160387",
+    "published": "2026-12-26T21:18:31.453Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-27T11:04:01.238Z",
+    "changedAt": "2026-12-27T11:04:01.238Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-160453": {
+    "id": "CVE-2026-160453",
+    "kind": "vulnerability",
+    "title": "CVE-2026-160453: LibreNMS before 26.10.0 contains a stored cross-site scripting vulnerability in Url::overlibContent() and Url::overlibLink() that allows authenticated users with device update permis…",
+    "summary": "LibreNMS before 26.10.0 contains a stored cross-site scripting vulnerability in Url::overlibContent() and Url::overlibLink() that allows authenticated users with device update permission to inject script via unescaped tooltip text in onmouseover attributes. Attackers can set a crafted device display_template that breaks out of the JavaScript string, executing script in the browser of users who hover storage entries in the top-devices dashboard widget.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160453",
+    "published": "2026-12-27T04:18:07.217Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.8,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-27T11:04:01.238Z",
+    "changedAt": "2026-12-27T11:04:01.238Z",
     "changes": [
       "new"
     ]
@@ -27953,6 +28223,37 @@
       "kev"
     ],
     "affected": []
+  },
+  "news:8515156cf3de259f": {
+    "id": "news:8515156cf3de259f",
+    "kind": "incident",
+    "title": "Open Mercato CI Incident: A Compromised Maintainer Account Targeted Six Repositories and Exposed 32 Stored CI Secrets, Including npm and Signing Keys",
+    "summary": "Short-lived pull requests in six Open Mercato repositories printed 32 stored CI secrets, including npm tokens and signing keys, into public GitHub Actions logs. Who is exposed and what to do.",
+    "url": "https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm",
+    "published": "2026-12-27T01:22:41.000Z",
+    "sources": [
+      "feed:stepsecurity"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "GitHub Actions",
+      "npm"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-27T11:04:01.238Z",
+    "changedAt": "2026-12-27T11:04:01.238Z",
+    "changes": [
+      "new"
+    ]
   },
   "news:875c13621de8152d": {
     "id": "news:875c13621de8152d",

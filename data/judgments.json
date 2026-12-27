@@ -1858,6 +1858,27 @@
       "summary": "CVE-2026-117590: stored XSS in The Flying Scripts WordPress plugin before 1.2.7. An admin can inject JavaScript via an unescaped setting, affecting visitors. Exploitable mainly on multisite or where u"
     }
   },
+  "CVE-2026-117595": {
+    "for": "2026-12-27T11:04:01.238Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-27T11:05:14.521Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-117595: Elementor Agent Ready Website Builder WordPress plugin before 4.4.1 does not validate link URL schemes on Atomic elements. Contributor-role users can store JavaScript links that run f"
+    }
+  },
   "CVE-2026-118028": {
     "for": "2026-12-22T11:21:02.461Z",
     "rules": "c72be687db25414c",
@@ -12576,6 +12597,28 @@
       "summary": "SSRF in remote URL loading in Amazon Deep Java Library before 0.37.0 lets an actor controlling an artifact URL reach non-public destinations, including cloud metadata. Fixed in 0.37.0."
     }
   },
+  "CVE-2026-155234": {
+    "for": "2026-12-27T11:04:01.238Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-27T11:05:16.327Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "entra-id",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-155234: the SSO for Entra ID WordPress plugin before 4.0.0 does not verify that the Microsoft Graph email belongs to a verified tenant domain. With multi-tenant settings, unauthenticated atta"
+    }
+  },
   "CVE-2026-155240": {
     "for": "2026-12-19T09:57:39.077Z",
     "rules": "c72be687db25414c",
@@ -15042,6 +15085,154 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "css-select through 7.0.0 has an algorithmic complexity flaw in the sibling() matcher (src/general.ts) that re-evaluates siblings without caching. Crafted HTML with chained sibling selectors can cause "
+    }
+  },
+  "CVE-2026-160211": {
+    "for": "2026-12-27T11:04:01.238Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-27T11:05:11.352Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "nodejs",
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Engine.IO (Node.js) before 3.6.3 and 4.0.0 through 6.6.13 has an uncaught exception in Server.handleUpgrade(). Unauthenticated remote attackers can crash the Node.js process via a reset WebSocket upgr"
+    }
+  },
+  "CVE-2026-160214": {
+    "for": "2026-12-27T11:04:01.238Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-27T11:05:11.330Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "@inverz/shield 0.3.0 to before 0.4.2: setNested() in src/body.js has inefficient algorithmic complexity. A ~200 KB urlencoded body with repeated a[] keys blocks the Node.js event loop for seconds per "
+    }
+  },
+  "CVE-2026-160217": {
+    "for": "2026-12-27T11:04:01.238Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-27T11:05:15.559Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "unclear",
+      "products": [
+        "python",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "django-helpdesk before 2.4.2 has stored XSS in raw_details(), which serves PreSetReply bodies as text/html without queue permission checks. Staff who can edit replies can run script in other staff ses"
+    }
+  },
+  "CVE-2026-160239": {
+    "for": "2026-12-27T11:04:01.238Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-27T11:05:11.634Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "low",
+      "impact": "privilege-escalation",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "rustguac 0.2.0 before 1.15.5: create_my_token handler lets capped API token holders bypass max_role by omitting max_role and expires_at, minting non-expiring tokens with the owner's full permissions."
+    }
+  },
+  "CVE-2026-160240": {
+    "for": "2026-12-27T11:04:01.238Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-27T11:05:12.185Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "unclear",
+      "products": [
+        "rust"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "low",
+      "impact": "privilege-escalation",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "rustguac 1.14.0 to before 1.15.5 has an incorrect authorization flaw in admin_create_user_token. Users with admin.users permission can mint uncapped admin tokens and grant themselves the admin role. F"
+    }
+  },
+  "CVE-2026-160387": {
+    "for": "2026-12-27T11:04:01.238Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-27T11:05:14.815Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-160387 in the Pandora web application: the analysis page interpolates a 'seed' value into URL path segments without server-side format validation or client-side percent-encoding. CVSS 6.9."
+    }
+  },
+  "CVE-2026-160453": {
+    "for": "2026-12-27T11:04:01.238Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-27T11:05:13.822Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "LibreNMS before 26.10.0 has a stored XSS in Url::overlibContent() and Url::overlibLink(). Authenticated users with device update permission can inject script via a crafted display_template, affecting "
     }
   },
   "CVE-2026-16995": {
@@ -19176,6 +19367,29 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "GCP bulletin GCP-2026-097 (High): privilege escalation in Google Kubernetes Engine lets a principal with limited permissions obtain permissions of a more privileged IAM service account in the same pro"
+    }
+  },
+  "news:8515156cf3de259f": {
+    "for": "2026-12-27T11:04:01.238Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-27T11:05:17.788Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "github-actions",
+        "github",
+        "npm"
+      ],
+      "eventType": "supply-chain-compromise",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Short-lived PRs in six Open Mercato repos, tied to a compromised maintainer account, printed 32 stored CI secrets (npm tokens, signing keys) into public GitHub Actions logs."
     }
   },
   "news:875c13621de8152d": {
