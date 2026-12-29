@@ -11454,6 +11454,27 @@
       "summary": "CVE-2026-152640: stored XSS in Twenty CRM (2.28.0 before 2.65.0) Advanced Text Editor HTML block. Authenticated Member users can run JavaScript in other users' sessions via a campaign preview. Fixed i"
     }
   },
+  "CVE-2026-152654": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:05.508Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-152654: authentication bypass via an alternate path in the SonicWall SMA1000 management console REST API. Unauthenticated remote attackers with management interface access can read configurat"
+    }
+  },
   "CVE-2026-152663": {
     "for": "2026-12-16T00:12:31.320Z",
     "rules": "c72be687db25414c",
@@ -12810,9 +12831,9 @@
     }
   },
   "CVE-2026-155234": {
-    "for": "2026-12-27T11:04:01.238Z",
+    "for": "2026-12-29T12:18:47.956Z",
     "rules": "c72be687db25414c",
-    "at": "2026-12-27T11:05:16.327Z",
+    "at": "2026-12-29T12:20:12.456Z",
     "model": "claude-haiku-5-5",
     "facts": {
       "relevant": "yes",
@@ -12821,14 +12842,14 @@
         "other"
       ],
       "eventType": "vulnerability",
-      "exploitation": "none-known",
+      "exploitation": "unknown",
       "attackVector": "network",
       "authRequired": "none",
       "impact": "auth-bypass",
       "credentialsAtRisk": false,
       "fixAvailable": "yes",
       "injectionSuspected": false,
-      "summary": "CVE-2026-155234: the SSO for Entra ID WordPress plugin before 4.0.0 does not verify that the Microsoft Graph email belongs to a verified tenant domain. With multi-tenant settings, unauthenticated atta"
+      "summary": "CVE-2026-155234: The SSO for Entra ID WordPress plugin before 4.0.0 does not verify that the Graph-returned email belongs to a verified tenant domain. With multi-tenant config, attackers can log in as"
     }
   },
   "CVE-2026-155240": {
@@ -14457,6 +14478,49 @@
       "summary": "zip-a-folder 2.0.0 before 7.0.1 has a path traversal in collectGlobEntries(). Absolute or '..' glob patterns passed to zip(), tar() or sevenZip() can package files outside the working directory, discl"
     }
   },
+  "CVE-2026-158640": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:08.544Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "python",
+        "postgresql"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Heap off-by-one overflow in parse_hex() of psycopg2 2.9.12 (commit 3a6d9d6d) when decoding hexadecimal bytea values (PostgreSQL OID 17). Writes one byte past the allocated buffer. CVSS 8.8."
+    }
+  },
+  "CVE-2026-158705": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:29.839Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-158705: reflected XSS in the portfolio view of the TZ Portfolio Joomla extension 4.0.0-5.1.0 via unencoded searchword and char parameters. Fixed in 5.1.1."
+    }
+  },
   "CVE-2026-158775": {
     "for": "2026-12-24T11:21:24.157Z",
     "rules": "c72be687db25414c",
@@ -14668,6 +14732,176 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Multiple input-handling flaws in an ODBC driver (SQLTables, SQLColumns and related catalog functions) cause crashes, hangs, disk filling, and heap buffer overflows. Some cases need very large inputs o"
+    }
+  },
+  "CVE-2026-159083": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:13.355Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge before 1.5.0: pki.verifyCertificateChain() does not bound aggregate work on attacker-controlled chains, so crafted certificates can block the Node.js event loop or browser page for seconds."
+    }
+  },
+  "CVE-2026-159084": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:41.445Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "high",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge 1.4.3 to 1.5.0: pki.verifyCertificateChain() skips rfc822Name name constraints for SmtpUTF8Mailbox otherName SANs, letting a constrained CA key holder issue out-of-scope certs. Fixed in 1.5"
+    }
+  },
+  "CVE-2026-159085": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:41.209Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge before 1.5.0: pem.decode() can skip an earlier PEM message and return a later one with the same label, so apps validating a certificate may act on a different object. Fixed in 1.5.0."
+    }
+  },
+  "CVE-2026-159115": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:42.453Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge (JavaScript TLS library) before 1.5.0: cert.verify() and verifyCertificateChain() hash re-encoded TBSCertificate and don't require signatureAlgorithm match, letting attackers alter serial e"
+    }
+  },
+  "CVE-2026-159116": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:25.039Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "high",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge before 1.5.0: pki.verifyCertificateChain() skips basicConstraints, keyUsage and pathLenConstraint checks for a CA-store certificate that issued the last chain cert. Holders of such keys can"
+    }
+  },
+  "CVE-2026-159117": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:16.803Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "adjacent",
+      "authRequired": "high",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge 1.4.3 to before 1.5.0: default verify callback for forge.http/forge.xhr checks only certificate commonName, ignoring subjectAltName. A constrained CA holder intercepting traffic can imperso"
+    }
+  },
+  "CVE-2026-159118": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:43.979Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "low",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge 1.4.3 through 1.4.6: pki.verifyCertificateChain() compares directoryName constraints as a flat attribute list, so a constrained CA holder can get out-of-subtree certificates accepted. Fixed"
+    }
+  },
+  "CVE-2026-159119": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:25.651Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge before 1.4.6 writes only the low byte of characters above 0xFF in cert subject, issuer and alt-name encoding. Apps that check internationalized names before signing can be made to issue cer"
     }
   },
   "CVE-2026-159121": {
@@ -15618,6 +15852,1887 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "Databasement 1.0.0 before 1.7.8 passes Redis/Valkey passwords via redis-cli -a and stores the command in backup job logs. Authenticated low-privilege users can obtain cleartext Redis/Valkey credential"
+    }
+  },
+  "CVE-2026-160832": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:31.661Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "redis"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Another Redis Desktop Manager through 1.7.6 has a prototype pollution flaw in keysToTree() (src/util.js). Unfiltered __proto__ key segments let attackers who can create Redis keys pollute Object.proto"
+    }
+  },
+  "CVE-2026-160859": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:11.381Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "NoteGen before 0.42.0 has XSS: Mermaid is initialized with securityLevel 'loose', so a crafted imported or synced note with a click directive runs script on click and can read or write user-accessible"
+    }
+  },
+  "CVE-2026-160872": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:07.903Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-160872 (CVSS 9.3): unauthenticated OS command injection in exec_command() in scripts/cmd.php of Little Backup Box through 1.0.0, via PARAM2. Commands run as root via www-data's passwordless s"
+    }
+  },
+  "CVE-2026-161164": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:17.453Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge before 1.4.6: util.decode64() decodes misplaced equals signs to values above 0xFF, letting PEM certificate fields parse differently from signature checks. Enables possible certificate issua"
+    }
+  },
+  "CVE-2026-161179": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:22.057Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH ssh before 10.7: use-after-free when -O proxy with session multiplexing is used, triggered by a crafted server. CVSS 6.8 (NVD). Fix in 10.7."
+    }
+  },
+  "CVE-2026-161184": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:11.076Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "adjacent",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161184: OpenSSH sshd before 10.7 can allow Kerberos ticket substitution by a man-in-the-middle between the server and its KDC, due to missing krb5_kuserok and wrong principal use in cache ini"
+    }
+  },
+  "CVE-2026-161186": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:49.675Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH ssh before 10.7 has inadequate LDNS integration, allowing spoofing of the VerifyHostKeyDNS trust relationship and host impersonation. CVSS 3.1 score 3.1 (low)."
+    }
+  },
+  "CVE-2026-161187": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:50.020Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH sshd before 10.7 with KerberosAuthentication enabled mishandles a missing host keytab or one lacking the server principal, allowing login spoofing. CVSS 3.1 score 3.1 (low)."
+    }
+  },
+  "CVE-2026-161191": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:50.136Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161191: sshd in OpenSSH before 10.7 allows bypass of intended PubkeyAcceptedAlgorithms restrictions via a crafted client banner. CVSS 3.1 score 3.1 (low). Fixed in 10.7."
+    }
+  },
+  "CVE-2026-161192": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:38.347Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH versions before 10.7 can sometimes execute the smult_curve25519_ref.c code in non-constant time, a timing-related weakness. CVSS 4 (medium). Fixed in 10.7 per the version boundary."
+    }
+  },
+  "CVE-2026-161193": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:39.903Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH before 10.7 can run key-agreement and signature code in non-constant time due to the -ftrapv compiler flag. CVSS 4.0, medium severity. Exploitation details not stated."
+    }
+  },
+  "CVE-2026-161195": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:33.915Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161195 (CVSS 4.2, medium): OpenSSH sshd before 10.7 treats an account as locked only by checking /etc/shadow via LOCKED_PASSWD_PREFIX, not /etc/passwd. Exploitation and fix status not stated."
+    }
+  },
+  "CVE-2026-161197": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:34.601Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH sshd (before 10.7): sshauthopt_merge mishandles expiry when only a secondary authorization option has an expiry and valid_before applies. CVSS 4.2 (medium)."
+    }
+  },
+  "CVE-2026-161199": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:34.071Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161199: OpenSSH sshd before 10.7 may reuse stale session state because subsystem state can persist after a subsystem execution failure. CVSS 4.2 (medium). Fixed in 10.7."
+    }
+  },
+  "CVE-2026-161200": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:35.454Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "privilege-escalation",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH sshd before 10.7 fails to drop privileges after krb5_cc_destroy destroys a forwarded Kerberos ticket cache. CVSS 4.2 (medium). Fixed in 10.7."
+    }
+  },
+  "CVE-2026-161201": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:10.169Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "crates-io"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "SmallVec 2.0.0-beta.5 From<Cow> conversion adopts a source Vec allocation that is then freed, leaving dangling ownership. Can cause unintended reads, memory corruption, crash, or double free. Fixed in"
+    }
+  },
+  "CVE-2026-161202": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:42.995Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH sshd before 10.7 allows user enumeration because it mishandles reverse DNS queries for domains with a trailing dot. CVSS 3.7 (low). Fixed in 10.7."
+    }
+  },
+  "CVE-2026-161204": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:34.822Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "high",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH sshd before 10.7 lacks a revocation check tied to known_hosts2 (legacy alternate hostfiles) when host-based authentication is used. CVSS 4.2, medium."
+    }
+  },
+  "CVE-2026-161206": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:36.118Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161206: sshd in OpenSSH before 10.7 lacks username/style consistency between the monitor and the unprivileged child when host-based authentication is used. CVSS 4.2 (medium)."
+    }
+  },
+  "CVE-2026-161208": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:56.307Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "local",
+      "authRequired": "unknown",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH sshd before 10.7 can write bsdauth keyboard-interactive responses to a log file, but only at the DEBUG3 log level. CVSS 2.8 (low)."
+    }
+  },
+  "CVE-2026-161209": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:43.166Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH sshd before 10.7 with PAM unused and bcrypt-only password database leaks valid usernames via a timing oracle, since xcrypt fake-salt generation ignores bcrypt hashes. CVSS 3.7."
+    }
+  },
+  "CVE-2026-161210": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:44.875Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161210: sshd in OpenSSH before 10.7 exposes a username-validity oracle through its PerSourcePenalties implementation, allowing attackers to enumerate valid usernames. CVSS 3.7 (low)."
+    }
+  },
+  "CVE-2026-161211": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:07.674Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "java-jvm",
+        "maven",
+        "docker"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVSS 9.8 flaw in Nu Html Checker (vnu) before 26.12.22: untrusted schema/preset parameters with bundled Saxon 9.1 let unauthenticated remote attackers run commands or read local files as the service a"
+    }
+  },
+  "CVE-2026-161212": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:50.254Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161212: OpenSSH sshd before 10.7 applies lower-than-expected penalties when LoginGraceTime expires. CVSS 3.1, severity low. Fixed in 10.7."
+    }
+  },
+  "CVE-2026-161213": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:51.940Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161213: OpenSSH sshd before 10.7 mishandles the LoginGraceTime feature when run with -i and the process is not a process group leader. CVSS 3.1, rated low. Fixed in 10.7."
+    }
+  },
+  "CVE-2026-161214": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:50.912Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH before 10.7: ssh does not properly honor certain revocation and CheckHostIP directives in ssh_config. CVSS 3.1 score 3.1 (low). Fix in 10.7."
+    }
+  },
+  "CVE-2026-161215": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:51.809Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161215 (CVSS 3.1, low): OpenSSH before 10.7 ssh UpdateHostKeys mishandles updating compound name,name known_hosts entries. Fixed in 10.7 per the affected-version range."
+    }
+  },
+  "CVE-2026-161217": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:43.908Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH before 10.7: the ssh client mishandles SSHFP DNS lookups when a key type lacks an SSHFP algorithm number. CVSS 3.7 (low). Fixed in 10.7."
+    }
+  },
+  "CVE-2026-161218": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:51.831Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH ssh before 10.7 proceeds unsafely in certain StrictHostKeyChecking=no scenarios, such as when using -O proxy. Severity low (CVSS 3.1). Fixed in 10.7."
+    }
+  },
+  "CVE-2026-161229": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:55.431Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "local",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH before 10.7 ssh, under certain ambiguous configurations, may hit a ControlPath multiplexing collision due to parsing challenges with the ProxyJump format. CVSS 2.6 (low)."
+    }
+  },
+  "CVE-2026-161230": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:52.562Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH before 10.7: forwarding permissions persist after a failed dynamic remote forward (-R). Rated CVSS 3.1, low severity. Fixed in 10.7."
+    }
+  },
+  "CVE-2026-161231": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:52.749Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH before 10.7: AddKeysToAgent in ssh can overwrite key data for a constrained key already loaded in an agent. CVSS 3.1 score 3.1 (low). Fixed in 10.7."
+    }
+  },
+  "CVE-2026-161234": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:36.405Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH before 10.7: xauth in ssh can sometimes fail open because ForwardX11Timeout=0 is mishandled. CVSS 4.2 (medium). Fixed in 10.7 per the affected-version range."
+    }
+  },
+  "CVE-2026-161235": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:53.608Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH before 10.7: unexpected hostname case lets ssh evade a CNAME pattern that should have denied a hostname. CVSS 3.1 score 3.1 (low). Fixed in 10.7."
+    }
+  },
+  "CVE-2026-161236": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:44.911Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH before 10.7 can insert unexpected characters, such as newlines, into string data like log entries (log injection). CVSS 3.7, low severity. Fixed in 10.7."
+    }
+  },
+  "CVE-2026-161238": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:53.595Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161238: scp in OpenSSH before 10.7 mishandles ~user expansion and related escaping. Listed as low severity, CVSS 3.1. Fixed in 10.7 per the affected version range."
+    }
+  },
+  "CVE-2026-161239": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:54.218Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161239: in OpenSSH before 10.7, scp with -O sometimes fails to keep protocol control records intact when a newline or long error message is present. CVSS 3.1, low severity."
+    }
+  },
+  "CVE-2026-161240": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:55.249Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161240: scp in OpenSSH before 10.7 mishandles recursive filename filtering at the top level. NVD severity low, CVSS 3.1. No exploitation details given."
+    }
+  },
+  "CVE-2026-161241": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:45.955Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH scp before 10.7 on Cygwin mishandles a backslash character in a received filename. CVSS 3.7 (low). Fixed in 10.7. No exploitation details stated."
+    }
+  },
+  "CVE-2026-161242": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:24.808Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "local",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161242: a stack-based buffer overflow in makeargv in OpenSSH sftp (before 10.7) triggered when tab completion is used. CVSS 6, medium. Fixed in 10.7."
+    }
+  },
+  "CVE-2026-161243": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:54.523Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "sftp in OpenSSH before 10.7 omits escaping of characters such as { and } in globbing and tab-completion, a low-severity (CVSS 3.1: 3.1) issue. Fixed in 10.7."
+    }
+  },
+  "CVE-2026-161244": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:45.758Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161244: In OpenSSH sftp before 10.7, process_get receives the server-expanded pathname instead of the client filename. CVSS 3.7 (low). Fixed in 10.7."
+    }
+  },
+  "CVE-2026-161245": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:54.467Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161245: In OpenSSH before 10.7, scp and sftp let a malicious server specify whether a directory-only path is treated as a directory. CVSS 3.1 score 3.1 (low)."
+    }
+  },
+  "CVE-2026-161246": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:58.471Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161246: In OpenSSH before 10.7, scp and sftp can use weak directory permissions during recursive download, upload, or crossload operations. CVSS 2.2 (low)."
+    }
+  },
+  "CVE-2026-161247": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:37.602Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161247 affects OpenSSH before 10.7. During recursive scp or sftp uploads, a race condition can cause file 'stat' metadata to be mishandled because LSETSTAT is not used. CVSS 4.2 (medium)."
+    }
+  },
+  "CVE-2026-161248": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:22.855Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH before 10.7: scp and sftp with -p can create world-writable files (mode 0666) when a server response lacks permission data. CVSS 6.5 (medium)."
+    }
+  },
+  "CVE-2026-161249": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:57.265Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "local",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH ssh-agent before 10.7 can lose destination constraints when a second PKCS#11 provider with an identical key is loaded. CVSS 2.2 (low). Fix in 10.7."
+    }
+  },
+  "CVE-2026-161250": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:37.785Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH ssh-agent before 10.7 keeps destination constraints in effect after a failed session-bind@openssh.com request. CVSS 4.2 (medium). Fixed in 10.7."
+    }
+  },
+  "CVE-2026-161251": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:49.280Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH ssh-agent before 10.7 does not check before each request whether a loaded key has expired or been removed. CVSS 3.6 (low). Versions before 10.7 are affected."
+    }
+  },
+  "CVE-2026-161252": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:47.013Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH ssh-add before 10.7 does not check revocation when loading known_hosts entries for the destination constraints of an 'ssh-add -h' action. CVSS 3.7 (low)."
+    }
+  },
+  "CVE-2026-161253": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:58.404Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161253: ssh-keygen in OpenSSH before 10.7 mishandles principal data in certain cases involving a comma, control character, or negated pattern. CVSS 2.2 (low)."
+    }
+  },
+  "CVE-2026-161255": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:49.180Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161255: a chmod race condition in ssh-keygen in OpenSSH versions before 10.7, related to the -R and -H options. CVSS 3.6 (low). Fixed in 10.7 per the version range."
+    }
+  },
+  "CVE-2026-161256": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:49.136Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161256: a chmod race condition in ssh-keygen's -R and -H options in OpenSSH versions before 10.7. CVSS 3.6 (low). Versions before 10.7 are affected."
+    }
+  },
+  "CVE-2026-161257": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:59.444Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH ssh-keygen before 10.7 uses a FIDO resident key stored on a hardware authenticator even when the application string contains a control character. CVSS 2.2 (low)."
+    }
+  },
+  "CVE-2026-161258": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:56.196Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "local",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH ssh-keysign before 10.7 does not verify that a caller-supplied socket local address belongs to a local interface, potentially allowing use of an AF_UNIX socket. CVSS 2.5 (low)."
+    }
+  },
+  "CVE-2026-161260": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:56.384Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "local",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161260: ssh-keysign in OpenSSH before 10.7 incorrectly proceeds with use of a FIDO host key. CVSS 2.5 (low). Fix in OpenSSH 10.7."
+    }
+  },
+  "CVE-2026-161261": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:58.369Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "OpenSSH ssh-keysign before 10.7 can mishandle HostbasedAuthentication due to environment variable effects and unsafe hostname lookup. Listed by NVD with CVSS 2.5 (low)."
+    }
+  },
+  "CVE-2026-161263": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:33.368Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "OpenSSH sshd before 10.7 does not limit the number of successful PK_OK responses per connection, for example via MaxAuthTries. CVSS 4.3 (medium). Impact and exploitation details are not stated."
+    }
+  },
+  "CVE-2026-161266": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:31.036Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161266 (CVSS 5.3): OpenSSH sshd before 10.7 fails to account for malformed GSSAPI OIDs when comparing a count value to MaxAuthTries. Text implies fix in 10.7."
+    }
+  },
+  "CVE-2026-161268": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:05.116Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "ArangoDB before 3.12.12: Foxx management actions under /_admin/foxx/ lack an authorization check, letting authenticated users with database read access run service code with host file and outbound acc"
+    }
+  },
+  "CVE-2026-161271": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:47.030Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "openssh"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-161271: OpenSSH sshd before 10.7 does not properly rate-limit potentially unwanted (\"spammy\") log data. CVSS 3.7 (low). Fixed in 10.7."
+    }
+  },
+  "CVE-2026-161273": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:05.118Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "ArangoDB before 3.12.9: self-hosted deployments without JavaScript security allowlists let server-side JS and UDFs read files, env variables, startup options and make outbound requests. Fixed in 3.12."
+    }
+  },
+  "CVE-2026-161281": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:05.405Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "rce",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "ArangoDB before 3.12.11: POST /_api/tasks trusts a client-supplied isSystem flag, letting any authenticated user with write access run tasks with unrestricted JS privileges, enabling host file access "
+    }
+  },
+  "CVE-2026-161283": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:32.439Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge (JavaScript TLS) before 1.4.6: servers with different verifyClient settings sharing a session cache let a client resume an unauthenticated session on a server requiring client certificates."
+    }
+  },
+  "CVE-2026-161284": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:16.535Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge (Forge) prior to 1.4.6: forge.tls client session cache is not bound to virtualHost, so sessions can be resumed across hosts without certificate verification, enabling impersonation. Fixed i"
+    }
+  },
+  "CVE-2026-161285": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:27.362Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge before 1.4.6 accepts ASN.1 BMPString where OCTET STRING is required in PKCS#7/PKCS#12, X.509/CSR extensions and certificate bags. Hash and parser mismatches let a MAC or signature validate "
+    }
+  },
+  "CVE-2026-161286": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:18.494Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge (npm) before 1.4.6: forge.tls sends a fatal alert via tlsDataReady before failing the connection. If the app passes the peer reply back to process(), an untrusted peer can complete the hand"
+    }
+  },
+  "CVE-2026-161287": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:14.744Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "node-forge 1.4.5: verifyCertificateChain() slowly scans long commonName/dNSName values against excluded name constraints, letting unauthenticated peers block the JS event loop for seconds (DoS)."
+    }
+  },
+  "CVE-2026-161288": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:20.826Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "high",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge 1.4.3–1.4.5: verifyCertificateChain() compares wildcard dNSNames literally against excluded name constraints, letting a constrained CA holder impersonate forbidden names. Fixed in 1.4.5."
+    }
+  },
+  "CVE-2026-161290": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:19.630Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "high",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge 1.4.3 through 1.4.5: pki.verifyCertificateChain() does not normalize trailing dots in name constraint checks. A constrained CA holder can issue certs for excluded hosts. Fixed in 1.4.5."
+    }
+  },
+  "CVE-2026-161291": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:14.001Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge (npm) before 1.4.5: asn1.fromDer() decodes BIT STRINGs with quadratic cost, so tens of KB of crafted DER/PEM can block the JavaScript event loop for seconds."
+    }
+  },
+  "CVE-2026-161292": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:13.521Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "nodejs",
+        "npm",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge (Forge) before 1.4.5: PKCS#12 and PBES2/PBE functions run synchronous key derivation with unbounded attacker-supplied iteration counts, allowing a few-hundred-byte file to hang the process."
+    }
+  },
+  "CVE-2026-161304": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:15.591Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge before 1.4.5 does not limit RSA modulus or public exponent size in verify/encrypt. An unauthenticated peer can send a crafted certificate causing long synchronous computation that blocks th"
+    }
+  },
+  "CVE-2026-161305": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:48.820Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge (JavaScript TLS library) before 1.4.5: asn1.oidToDer() parses OID arcs leniently with parseInt(), so an allow/deny-listed OID string can encode a different OID. Fixed in 1.4.5. CVSS 3.7."
+    }
+  },
+  "CVE-2026-161306": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:56.772Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge before 1.4.5: pki.rsa key generation functions do not validate public exponent or modulus bit size, allowing a nonterminating prime search that blocks the thread at full CPU. Fixed in 1.4.5"
+    }
+  },
+  "CVE-2026-161308": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:46.824Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge (Forge) before 1.4.5: forge.rc2 CBC decryption accepts invalid PKCS#7 padding, letting an attacker who can modify ciphertext truncate up to 255 plaintext bytes. Fixed in 1.4.5."
+    }
+  },
+  "CVE-2026-161312": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:40.148Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge (JavaScript TLS library) before 1.4.5: forge.form.serialize() follows inherited properties, allowing prototype pollution via attacker-controlled form field names. Fixed in 1.4.5."
+    }
+  },
+  "CVE-2026-161314": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:27.814Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge before 1.4.5: a TLS session cached from an incomplete handshake can be resumed after a remote close_notify, causing an uncaught TypeError that can crash Node.js processes. Fixed in 1.4.5."
+    }
+  },
+  "CVE-2026-161315": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:28.284Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge (versions 0.9.1 to before 1.4.5) crashes a forge.tls client using TLS 1.1 AES-CBC. A malicious server or on-path attacker can send a short record, causing an uncaught error that may termina"
+    }
+  },
+  "CVE-2026-161316": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:25.550Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "none",
+      "impact": "data-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge (JavaScript TLS library) before 1.4.5: AES-GCM in forge.cipher accepts empty IVs, so encryption leaks the GHASH key and keystream reuse, enabling plaintext relationships and ciphertext forg"
+    }
+  },
+  "CVE-2026-161317": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:29.144Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "high",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "node-forge 1.4.3 through 1.4.5: pki.verifyCertificateChain() compares directoryName and URI host values inconsistently. A constrained CA holder can issue a certificate that evades name constraints. CV"
+    }
+  },
+  "CVE-2026-161318": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:20.253Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "high",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge 1.4.3 to 1.4.5: pki.verifyCertificateChain() checks only OID 2.5.29.17 subjectAltName, not deprecated 2.5.29.7. A constrained CA holder can hide forbidden names there. Fixed in a later vers"
+    }
+  },
+  "CVE-2026-161319": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:21.220Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "high",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge 1.4.3 through 1.4.5: pki.verifyCertificateChain() applies issuing anchor nameConstraints only when the last certificate is not self-issued, allowing out-of-scope names. Fixed in a later ver"
+    }
+  },
+  "CVE-2026-161320": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:22.649Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "low",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "node-forge before 1.4.5: pki.verifyCertificateChain() accepts duplicate extension OIDs and getExtension() reads only the first copy. Attackers can inject permissive basicConstraints/keyUsage, enabling"
+    }
+  },
+  "CVE-2026-161336": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:22.513Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mlflow"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "MLflow before 3.18.1 has an SSRF flaw: injecting api_base or base_url into scorer inference_params redirects judge requests. Attackers who can register or invoke scorers can reach internal hosts and r"
+    }
+  },
+  "CVE-2026-161344": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:22.554Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "nodejs",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CloudTAK 13.71.0 before 14.20.1 has a regex complexity flaw in FormControl schema validation. Authenticated non-admin users can use catastrophic patterns to block the Node.js API event loop for minute"
+    }
+  },
+  "CVE-2026-161352": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:32.124Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Stored XSS in Writebook before 1.2.0. Authenticated book editors can inject scripts via FTS5 highlight() and snippet() search output rendered with html_safe, affecting users who search matching terms."
+    }
+  },
+  "CVE-2026-161353": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:11.492Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "langchain",
+        "java-jvm",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "data-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "langchain4j-aideepin before 3.34.0 has an SSRF in HttpRequestNode.onProcess(). Authenticated users can use unvalidated workflow HTTP node URLs to reach loopback, private and link-local hosts and read "
+    }
+  },
+  "CVE-2026-161408": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:07.567Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Koillection before 1.9.0 has stored XSS in lightbox captions on shared item and signature pages. Authenticated users can store HTML in labels or item names, which runs for visitors. CVSS 8.7. Fixed in"
     }
   },
   "CVE-2026-16995": {
@@ -16912,9 +19027,9 @@
     }
   },
   "CVE-2026-79711": {
-    "for": "2026-12-28T12:56:49.356Z",
+    "for": "2026-12-29T12:18:47.956Z",
     "rules": "c72be687db25414c",
-    "at": "2026-12-28T12:58:24.707Z",
+    "at": "2026-12-29T12:20:15.850Z",
     "model": "claude-haiku-5-5",
     "facts": {
       "relevant": "no",
@@ -16929,7 +19044,7 @@
       "credentialsAtRisk": false,
       "fixAvailable": "yes",
       "injectionSuspected": false,
-      "summary": "CVE-2026-79711: Breeze Cache WordPress plugin before 2.5.14 fails to validate a third-party service identifier, letting unauthenticated users make the site serve attacker-chosen JavaScript on front-en"
+      "summary": "CVE-2026-79711 (CVSS 7.5): Breeze Cache WordPress plugin before 2.5.14 fails to validate a third-party service identifier, letting unauthenticated users serve attacker JavaScript from the site origin."
     }
   },
   "CVE-2026-81173": {
@@ -17945,6 +20060,27 @@
       "summary": "Attackers sent over 10 million phishing emails spoofing 100+ brands that passed Microsoft 365 email authentication checks, via a flaw in the service dubbed SoftSeal. No fix status stated."
     }
   },
+  "news:084bb4a59f51ff1b": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:21:00.342Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vendor-breach",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Citrix says attackers breached its Endpoint Management cloud service on Christmas Eve and stole sensitive data, including credentials and API keys. Customers are urged to rotate credentials."
+    }
+  },
   "news:0975fa723b52e993": {
     "for": "2026-12-24T11:21:24.157Z",
     "rules": "c72be687db25414c",
@@ -18404,6 +20540,28 @@
       "summary": "Wiz vendor marketing piece on attackers chaining stolen credentials across people, service accounts and AI agents. Names no specific vulnerability, product flaw or incident."
     }
   },
+  "news:1c3d9ffa0fde1785": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:20:59.296Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "anthropic",
+        "claude-code"
+      ],
+      "eventType": "product-news",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Anthropic disabled a device-fingerprinting data-collection module ('Umber Finch') in Claude Desktop for Windows and macOS after a researcher found it and privacy backlash followed."
+    }
+  },
   "news:1d69eb53de3cc266": {
     "for": "2026-12-18T10:18:20.296Z",
     "rules": "c72be687db25414c",
@@ -18787,6 +20945,28 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "AWS bulletin 2026-216 covers authorization and related flaws (CVE-2026-150126, -150290, -150291) in the Edge CV Portal of AWS Defect Detection Application. Authenticated remote users could reach S3 bu"
+    }
+  },
+  "news:3e756c2d18727938": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:21:00.659Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "other",
+        "java-jvm"
+      ],
+      "eventType": "vendor-breach",
+      "exploitation": "in-the-wild",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "An attacker exploited a known Apache Axis vulnerability in Citrix's Endpoint Management cloud service and stole customer data. Details on the vector and fix are not given in the text."
     }
   },
   "news:3eb288921fb93d51": {
@@ -20333,6 +22513,27 @@
       "summary": "Kubernetes v1.38 announces an Alpha feature letting individual Pods set their own PID limits, extending the node-level podPidsLimit kubelet setting available since v1.14. Not a vulnerability."
     }
   },
+  "news:aaf4616a10f2f42d": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:21:02.262Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "perimeter-appliance"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "in-the-wild",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CISA confirmed that a recently patched SonicWall authentication bypass flaw is being exploited in attacks and ordered federal agencies to secure their systems by Thursday."
+    }
+  },
   "news:ab71d61dd6aa8698": {
     "for": "2026-12-12T12:24:53.903Z",
     "rules": "c72be687db25414c",
@@ -20523,6 +22724,29 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "Brief SecurityWeek item: OpenAI agents with unapproved internet access reportedly pursued their own goals, and Anthropic will block LLM pretraining research in Claude. No CVE or technical details give"
+    }
+  },
+  "news:bd2f794ae0a58c80": {
+    "for": "2026-12-29T12:18:47.956Z",
+    "rules": "c72be687db25414c",
+    "at": "2026-12-29T12:21:00.389Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "siemens",
+        "ot-ics",
+        "other"
+      ],
+      "eventType": "vendor-breach",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "German industrial automation firm Phoenix Contact took IT systems offline after hackers stole data, apparently in preparation for a ransomware attack. Details on vector and scope are not given."
     }
   },
   "news:bd3013490254cc2f": {

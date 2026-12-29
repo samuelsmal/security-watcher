@@ -2846,8 +2846,8 @@
     "packages": [],
     "aliases": [],
     "affected": [],
-    "cvss": null,
-    "severity": null,
+    "cvss": 6.8,
+    "severity": "medium",
     "kev": false,
     "malware": false,
     "incident": false,
@@ -16606,6 +16606,34 @@
       "new"
     ]
   },
+  "CVE-2026-152654": {
+    "id": "CVE-2026-152654",
+    "kind": "vulnerability",
+    "title": "SonicWall SMA1000 Appliances: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Tri…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+    "published": "2026-12-28",
+    "sources": [
+      "kev"
+    ],
+    "areas": [
+      "perimeter"
+    ],
+    "terms": [],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": true,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-152663": {
     "id": "CVE-2026-152663",
     "kind": "vulnerability",
@@ -18556,15 +18584,15 @@
     "packages": [],
     "aliases": [],
     "affected": [],
-    "cvss": null,
-    "severity": null,
+    "cvss": 8.1,
+    "severity": "high",
     "kev": false,
     "malware": false,
     "incident": false,
     "firstSeen": "2026-12-27T11:04:01.238Z",
-    "changedAt": "2026-12-27T11:04:01.238Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
     "changes": [
-      "new"
+      "severity"
     ]
   },
   "CVE-2026-155240": {
@@ -20874,6 +20902,66 @@
       "new"
     ]
   },
+  "CVE-2026-158640": {
+    "id": "CVE-2026-158640",
+    "kind": "vulnerability",
+    "title": "CVE-2026-158640: Heap off-by-one overflow in hexadecimal bytea decoding psycopg2 2.9.12, commit 3a6d9d6d, contains an off-by-one heap overflow in parse_hex(). Hexadecimal bytea values are routed to t…",
+    "summary": "Heap off-by-one overflow in hexadecimal bytea decoding psycopg2 2.9.12, commit 3a6d9d6d, contains an off-by-one heap overflow in parse_hex(). Hexadecimal bytea values are routed to this function by typecast_BINARY_cast() (psycopg/typecast_binary.c:108-126), registered for PostgreSQL type OID 17 (psycopg/typecast_builtins.c:13,49). parse_hex() allocates (sizein - 2) >> 1 bytes but writes a high nibble through *po = c << 4 before confirming that a corresponding low nibble exists (psycopg/typecast_binary.c:182-212). With 2n+1 hex digits, this writes at bufout[n] after allocating only n bytes.The…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158640",
+    "published": "2026-12-29T09:18:01.610Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "PostgreSQL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.8,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-158705": {
+    "id": "CVE-2026-158705",
+    "kind": "vulnerability",
+    "title": "CVE-2026-158705: Joomla Extension - templaza.com - Reflected XSS in the portfolio view in TZ Portfolio extension 4.0.0-5.1.0 - The searchword and char request values were output without proper encodi…",
+    "summary": "Joomla Extension - templaza.com - Reflected XSS in the portfolio view in TZ Portfolio extension 4.0.0-5.1.0 - The searchword and char request values were output without proper encoding in a JavaScript string of the portfolio view with the Ajax button or infinite scroll layout. Attackers can run scripts in the browser of users who open a crafted link. The issue is fixed in version 5.1.1.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158705",
+    "published": "2026-12-28T14:19:28.057Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-158775": {
     "id": "CVE-2026-158775",
     "kind": "vulnerability",
@@ -21174,6 +21262,250 @@
     "incident": false,
     "firstSeen": "2026-12-25T11:26:55.986Z",
     "changedAt": "2026-12-25T11:26:55.986Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-159083": {
+    "id": "CVE-2026-159083",
+    "kind": "vulnerability",
+    "title": "CVE-2026-159083: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.5.0, pki.verifyCertificateChain() does not bound the aggregate work sp…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.5.0, pki.verifyCertificateChain() does not bound the aggregate work spent checking attacker-controlled certificate chains. Numerous certificates with costly RSA public exponents can force many signature checks, and long directoryName values used with name constraints can add substantial comparison work before the chain is rejected, allowing an unauthenticated TLS peer or certificate submitter to block the Node.js event loop or browser page for seconds while verification still return…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159083",
+    "published": "2026-12-28T17:24:41.937Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java",
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-159084": {
+    "id": "CVE-2026-159084",
+    "kind": "vulnerability",
+    "title": "CVE-2026-159084: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.5.0, pki.verifyCertificateChain() does not apply rfc822Name na…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.5.0, pki.verifyCertificateChain() does not apply rfc822Name name constraints to SmtpUTF8Mailbox otherName entries in subjectAltName. A holder of a constrained CA key can issue a certificate for a mailbox domain outside the permitted scope that affected applications may accept when they decode and use SmtpUTF8Mailbox names, while applications that only use rfc822Name entries or TLS host names are not affected. This issue is fixed in version 1.5.0.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159084",
+    "published": "2026-12-28T17:24:42.137Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-159085": {
+    "id": "CVE-2026-159085",
+    "kind": "vulnerability",
+    "title": "CVE-2026-159085: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.5.0, pem.decode() can skip an earlier PEM message and return a later m…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.5.0, pem.decode() can skip an earlier PEM message and return a later message with the same label when optional headers cross an END boundary, a BEGIN line appears before the prior message ends, or an invalid character causes a message to be skipped. An application that validates a certificate or certification request with node-forge and then passes the original PEM string to OpenSSL, Node.js, or another parser can therefore act on a different object than the one it checked. This iss…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159085",
+    "published": "2026-12-28T17:24:42.323Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes",
+      "linux-edge"
+    ],
+    "terms": [
+      "Java",
+      "Node.js",
+      "OpenSSL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-159115": {
+    "id": "CVE-2026-159115",
+    "kind": "vulnerability",
+    "title": "CVE-2026-159115: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.5.0, cert.verify() and pki.verifyCertificateChain() hash a newly encod…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.5.0, cert.verify() and pki.verifyCertificateChain() hash a newly encoded TBSCertificate instead of the received signed bytes, and certificate signatureAlgorithm fields are not required to match. An attacker can alter non-canonical encodings, including the serialNumber representation, while the original signature still verifies, which can bypass string-based serial-number or fingerprint lookups such as application-level revocation checks without changing names, keys, validity periods…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159115",
+    "published": "2026-12-28T17:24:42.503Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-159116": {
+    "id": "CVE-2026-159116",
+    "kind": "vulnerability",
+    "title": "CVE-2026-159116: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.5.0, pki.verifyCertificateChain() does not apply basicConstraints, key…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.5.0, pki.verifyCertificateChain() does not apply basicConstraints, keyUsage, or pathLenConstraint restrictions to a certificate obtained from the CA store when that certificate issues the last certificate supplied in the chain. An attacker with the private key of a trusted certificate that is not a CA, or of a CA below a path-length restriction, can issue certificates for other names that affected applications accept; the issue applies to direct chain verification and forge.tls with…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159116",
+    "published": "2026-12-28T17:24:42.693Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-159117": {
+    "id": "CVE-2026-159117",
+    "kind": "vulnerability",
+    "title": "CVE-2026-159117: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.5.0, the default verify callback used by forge.http and forge.…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.5.0, the default verify callback used by forge.http and forge.xhr compares a URL host only with the certificate commonName and ignores DNS and IP names in subjectAltName; the TLS client example has the same check. A constrained CA holder who can intercept traffic can present a certificate whose commonName names the victim while subjectAltName remains within the CA's permitted scope, allowing server impersonation and disclosure or modification of application data. This issue…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159117",
+    "published": "2026-12-28T17:24:42.887Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.4,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-159118": {
+    "id": "CVE-2026-159118",
+    "kind": "vulnerability",
+    "title": "CVE-2026-159118: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.6, pki.verifyCertificateChain() compares directoryName const…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.6, pki.verifyCertificateChain() compares directoryName constraints as one flat attribute list instead of preserving relative distinguished name boundaries. A constrained CA holder can construct a certificate whose subject is outside a permitted subtree or inside an excluded subtree but is accepted because attributes in a multi-valued RDN are matched in the wrong grouping or order. This issue is fixed in version 1.4.6.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159118",
+    "published": "2026-12-28T17:24:43.070Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-159119": {
+    "id": "CVE-2026-159119",
+    "kind": "vulnerability",
+    "title": "CVE-2026-159119: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, cert.setSubject(), cert.setIssuer(), and alternative-name extensi…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, cert.setSubject(), cert.setIssuer(), and alternative-name extension encoding can write only the low byte of characters above 0xFF. An application that checks an attacker-supplied internationalized name before issuing a certificate can therefore sign a certificate for a different ASCII name, including DNS, email, URI, subject, issuer, or CRL distribution point values, while applications that only verify certificates are not affected. This issue is fixed in version 1.4.6.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159119",
+    "published": "2026-12-28T18:19:45.880Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
     "changes": [
       "new"
     ]
@@ -22512,6 +22844,2681 @@
     "incident": false,
     "firstSeen": "2026-12-28T12:56:49.356Z",
     "changedAt": "2026-12-28T12:56:49.356Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-160832": {
+    "id": "CVE-2026-160832",
+    "kind": "vulnerability",
+    "title": "CVE-2026-160832: Another Redis Desktop Manager through 1.7.6 contains a prototype pollution vulnerability in the keysToTree() function in src/util.js that splits Redis key names into tree segments wi…",
+    "summary": "Another Redis Desktop Manager through 1.7.6 contains a prototype pollution vulnerability in the keysToTree() function in src/util.js that splits Redis key names into tree segments without filtering __proto__. Attackers who can create keys such as __proto__:polluted:x on a browsed Redis server can pollute Object.prototype in the renderer, breaking key list iteration and altering object lookups.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160832",
+    "published": "2026-12-28T16:19:51.280Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "Redis"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-160859": {
+    "id": "CVE-2026-160859",
+    "kind": "vulnerability",
+    "title": "CVE-2026-160859: NoteGen before 0.42.0 contains a cross-site scripting vulnerability that allows attackers to run JavaScript because mermaid-extension.tsx initializes Mermaid with securityLevel 'loos…",
+    "summary": "NoteGen before 0.42.0 contains a cross-site scripting vulnerability that allows attackers to run JavaScript because mermaid-extension.tsx initializes Mermaid with securityLevel 'loose'. Attackers can supply an imported or synced note containing a Mermaid click directive to run script when clicked and read or write any user-accessible file.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160859",
+    "published": "2026-12-28T16:19:57.467Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-160872": {
+    "id": "CVE-2026-160872",
+    "kind": "vulnerability",
+    "title": "CVE-2026-160872: Little Backup Box through 1.0.0 contains an OS command injection vulnerability in exec_command() in scripts/cmd.php that allows unauthenticated attackers to run commands via PARAM2.…",
+    "summary": "Little Backup Box through 1.0.0 contains an OS command injection vulnerability in exec_command() in scripts/cmd.php that allows unauthenticated attackers to run commands via PARAM2. Attackers can inject $() or backtick substitution that survives quoting inside sh -c, executing commands as root through www-data's passwordless sudo.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160872",
+    "published": "2026-12-28T16:20:00.273Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "sudo"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.3,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161164": {
+    "id": "CVE-2026-161164",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161164: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, util.decode64() can decode a misplaced equals sign to a character…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, util.decode64() can decode a misplaced equals sign to a character above 0xFF, causing hash functions and parsers to interpret different values. An attacker can modify PEM-encoded certificate data so the signature still verifies while fields such as an explicit basicConstraints cA value, a public-key modulus, or a signature value are parsed differently, potentially allowing unauthorized certificate issuance or certificate-comparison bypasses. This issue is fixed in version 1.4.6.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161164",
+    "published": "2026-12-28T18:19:52.207Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.4,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161179": {
+    "id": "CVE-2026-161179",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161179: ssh in OpenSSH before 10.7, when -O proxy with session multiplexing is used, has a use-after-free triggered by a crafted server.",
+    "summary": "ssh in OpenSSH before 10.7, when -O proxy with session multiplexing is used, has a use-after-free triggered by a crafted server.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161179",
+    "published": "2026-12-28T18:19:54.023Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.8,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161184": {
+    "id": "CVE-2026-161184",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161184: sshd in OpenSSH before 10.7 sometimes allows ticket substitution attacks by man-in-the-middle attackers between the server and its KDC. This occurs because of a missing krb5_kuserok…",
+    "summary": "sshd in OpenSSH before 10.7 sometimes allows ticket substitution attacks by man-in-the-middle attackers between the server and its KDC. This occurs because of a missing krb5_kuserok and use of the wrong principal for cache initialization.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161184",
+    "published": "2026-12-28T18:19:54.537Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.2,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161186": {
+    "id": "CVE-2026-161186",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161186: ssh in OpenSSH before 10.7 allows host impersonation because of an inadequate LDNS integration that leads to spoofing of a VerifyHostKeyDNS trust relationship.",
+    "summary": "ssh in OpenSSH before 10.7 allows host impersonation because of an inadequate LDNS integration that leads to spoofing of a VerifyHostKeyDNS trust relationship.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161186",
+    "published": "2026-12-28T18:19:54.713Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.1,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161187": {
+    "id": "CVE-2026-161187",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161187: sshd in OpenSSH before 10.7, when KerberosAuthentication is used, allows login spoofing because it mishandles a missing host keytab or one that lacks the server principal.",
+    "summary": "sshd in OpenSSH before 10.7, when KerberosAuthentication is used, allows login spoofing because it mishandles a missing host keytab or one that lacks the server principal.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161187",
+    "published": "2026-12-28T18:19:54.877Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.1,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161191": {
+    "id": "CVE-2026-161191",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161191: sshd in OpenSSH before 10.7 allows a bypass of intended PubkeyAcceptedAlgorithms restrictions via a crafted client banner.",
+    "summary": "sshd in OpenSSH before 10.7 allows a bypass of intended PubkeyAcceptedAlgorithms restrictions via a crafted client banner.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161191",
+    "published": "2026-12-28T18:19:55.053Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.1,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161192": {
+    "id": "CVE-2026-161192",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161192: OpenSSH before 10.7 can sometimes execute smult_curve25519_ref.c code in non-constant time.",
+    "summary": "OpenSSH before 10.7 can sometimes execute smult_curve25519_ref.c code in non-constant time.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161192",
+    "published": "2026-12-28T18:19:55.213Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161193": {
+    "id": "CVE-2026-161193",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161193: OpenSSH before 10.7 can execute key-agreement and signature code in non-constant time because of -ftrapv.",
+    "summary": "OpenSSH before 10.7 can execute key-agreement and signature code in non-constant time because of -ftrapv.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161193",
+    "published": "2026-12-28T18:19:55.377Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161195": {
+    "id": "CVE-2026-161195",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161195: sshd in OpenSSH before 10.7 uses LOCKED_PASSWD_PREFIX to conclude account locking only in /etc/shadow, not in /etc/passwd.",
+    "summary": "sshd in OpenSSH before 10.7 uses LOCKED_PASSWD_PREFIX to conclude account locking only in /etc/shadow, not in /etc/passwd.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161195",
+    "published": "2026-12-28T19:18:43.360Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.2,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161197": {
+    "id": "CVE-2026-161197",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161197: sshauthopt_merge in sshd in OpenSSH before 10.7 mishandles expiry in a configuration where only a secondary authorization option has an expiry, and its valid_before is applicable.",
+    "summary": "sshauthopt_merge in sshd in OpenSSH before 10.7 mishandles expiry in a configuration where only a secondary authorization option has an expiry, and its valid_before is applicable.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161197",
+    "published": "2026-12-28T19:18:43.703Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.2,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161199": {
+    "id": "CVE-2026-161199",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161199: sshd in OpenSSH before 10.7 may use stale state for a session because subsystem state can persist after subsystem execution failure.",
+    "summary": "sshd in OpenSSH before 10.7 may use stale state for a session because subsystem state can persist after subsystem execution failure.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161199",
+    "published": "2026-12-28T19:18:44.037Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.2,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161200": {
+    "id": "CVE-2026-161200",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161200: sshd in OpenSSH before 10.7 does not drop privileges after a krb5_cc_destroy that destroys a forwarded Kerberos ticket cache.",
+    "summary": "sshd in OpenSSH before 10.7 does not drop privileges after a krb5_cc_destroy that destroys a forwarded Kerberos ticket cache.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161200",
+    "published": "2026-12-28T19:18:44.203Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.2,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161201": {
+    "id": "CVE-2026-161201",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161201: SmallVec is a Rust vector optimization that stores a small number of items inline. In version 2.0.0-beta.5, From > for SmallVec in src/conversions.rs handles Cow::Owned by adopting t…",
+    "summary": "SmallVec is a Rust vector optimization that stores a small number of items inline. In version 2.0.0-beta.5, From > for SmallVec in src/conversions.rs handles Cow::Owned by adopting the source Vec allocation without preventing that Vec from being dropped. The source Vec therefore destroys its elements and frees the allocation before the returned SmallVec is used, leaving the returned value with dangling ownership that can cause unintended reads, memory corruption, a crash, or a second free when used or dropped. This issue is fixed in version 2.0.0-rc.1.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161201",
+    "published": "2026-12-28T19:18:44.387Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Rust"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.6,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161202": {
+    "id": "CVE-2026-161202",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161202: sshd in OpenSSH before 10.7 facilitates user enumeration because of mishandling of reverse DNS queries for a domain with a trailing dot character.",
+    "summary": "sshd in OpenSSH before 10.7 facilitates user enumeration because of mishandling of reverse DNS queries for a domain with a trailing dot character.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161202",
+    "published": "2026-12-28T19:18:44.527Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161204": {
+    "id": "CVE-2026-161204",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161204: sshd in OpenSSH before 10.7, when host-based authentication is used, lacks a revocation check associated with known_hosts2 (aka legacy alternate hostfiles).",
+    "summary": "sshd in OpenSSH before 10.7, when host-based authentication is used, lacks a revocation check associated with known_hosts2 (aka legacy alternate hostfiles).",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161204",
+    "published": "2026-12-28T19:18:44.690Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.2,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161206": {
+    "id": "CVE-2026-161206",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161206: sshd in OpenSSH before 10.7, when host-based authentication is used, lacks username/style consistency between the monitor and the child (unprivileged).",
+    "summary": "sshd in OpenSSH before 10.7, when host-based authentication is used, lacks username/style consistency between the monitor and the child (unprivileged).",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161206",
+    "published": "2026-12-28T19:18:44.857Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.2,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161208": {
+    "id": "CVE-2026-161208",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161208: sshd in OpenSSH before 10.7 can write bsdauth keyboard-interactive responses to a log file. A mitigating factor is that this only occurs at the DEBUG3 log level.",
+    "summary": "sshd in OpenSSH before 10.7 can write bsdauth keyboard-interactive responses to a log file. A mitigating factor is that this only occurs at the DEBUG3 log level.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161208",
+    "published": "2026-12-28T19:18:45.023Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.8,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161209": {
+    "id": "CVE-2026-161209",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161209: sshd in OpenSSH before 10.7, when PAM is not used and the password database is bcrypt-only, offers a username timing oracle because xcrypt fake-salt generation does not consider bcry…",
+    "summary": "sshd in OpenSSH before 10.7, when PAM is not used and the password database is bcrypt-only, offers a username timing oracle because xcrypt fake-salt generation does not consider bcrypt hashes.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161209",
+    "published": "2026-12-28T19:18:45.193Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161210": {
+    "id": "CVE-2026-161210",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161210: sshd in OpenSSH before 10.7 offers a username-validity oracle via the PerSourcePenalties implementation.",
+    "summary": "sshd in OpenSSH before 10.7 offers a username-validity oracle via the PerSourcePenalties implementation.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161210",
+    "published": "2026-12-28T19:18:45.363Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161211": {
+    "id": "CVE-2026-161211",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161211: The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker imag…",
+    "summary": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account’s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+    "published": "2026-12-28T22:19:27.943Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "dev-tooling",
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Docker",
+      "Java",
+      "Maven"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.8,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161212": {
+    "id": "CVE-2026-161212",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161212: sshd in OpenSSH before 10.7 sets lower-than-expected penalties in a a certain situation where LoginGraceTime expires.",
+    "summary": "sshd in OpenSSH before 10.7 sets lower-than-expected penalties in a a certain situation where LoginGraceTime expires.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161212",
+    "published": "2026-12-28T19:18:45.557Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.1,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161213": {
+    "id": "CVE-2026-161213",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161213: sshd in OpenSSH before 10.7, when -i is used, mishandles the LoginGraceTime feature if the process is not a process group leader.",
+    "summary": "sshd in OpenSSH before 10.7, when -i is used, mishandles the LoginGraceTime feature if the process is not a process group leader.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161213",
+    "published": "2026-12-28T19:18:45.723Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.1,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161214": {
+    "id": "CVE-2026-161214",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161214: ssh in OpenSSH before 10.7 does not properly honor certain revocation and CheckHostIP directives in ssh_config.",
+    "summary": "ssh in OpenSSH before 10.7 does not properly honor certain revocation and CheckHostIP directives in ssh_config.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161214",
+    "published": "2026-12-28T19:18:45.887Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.1,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161215": {
+    "id": "CVE-2026-161215",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161215: ssh in OpenSSH before 10.7 allows use of UpdateHostKeys to update a compound name,name known_hosts entry.",
+    "summary": "ssh in OpenSSH before 10.7 allows use of UpdateHostKeys to update a compound name,name known_hosts entry.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161215",
+    "published": "2026-12-28T19:18:46.057Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.1,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161217": {
+    "id": "CVE-2026-161217",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161217: ssh in OpenSSH before 10.7 mishandles SSHFP lookup when a key type lacks an SSHFP algorithm number.",
+    "summary": "ssh in OpenSSH before 10.7 mishandles SSHFP lookup when a key type lacks an SSHFP algorithm number.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161217",
+    "published": "2026-12-28T19:18:46.220Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161218": {
+    "id": "CVE-2026-161218",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161218: ssh in OpenSSH before 10.7 proceeds unsafely in certain StrictHostKeyChecking=no scenarios such as -O proxy.",
+    "summary": "ssh in OpenSSH before 10.7 proceeds unsafely in certain StrictHostKeyChecking=no scenarios such as -O proxy.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161218",
+    "published": "2026-12-28T20:19:46.270Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.1,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161229": {
+    "id": "CVE-2026-161229",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161229: ssh in OpenSSH before 10.7, in certain ambiguous configurations, can encounter a ControlPath multiplexing collision because of challenges in parsing the ProxyJump data format.",
+    "summary": "ssh in OpenSSH before 10.7, in certain ambiguous configurations, can encounter a ControlPath multiplexing collision because of challenges in parsing the ProxyJump data format.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161229",
+    "published": "2026-12-28T20:19:46.437Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.6,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161230": {
+    "id": "CVE-2026-161230",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161230: ssh in OpenSSH before 10.7 allows forwarding permissions to persist after a failed dynamic remote forward (with -R).",
+    "summary": "ssh in OpenSSH before 10.7 allows forwarding permissions to persist after a failed dynamic remote forward (with -R).",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161230",
+    "published": "2026-12-28T20:19:46.600Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.1,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161231": {
+    "id": "CVE-2026-161231",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161231: AddKeysToAgent in ssh in OpenSSH before 10.7 can overwrite key data for a constrained key that is already in an agent.",
+    "summary": "AddKeysToAgent in ssh in OpenSSH before 10.7 can overwrite key data for a constrained key that is already in an agent.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161231",
+    "published": "2026-12-28T20:19:46.763Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.1,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161234": {
+    "id": "CVE-2026-161234",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161234: xauth in ssh in OpenSSH before 10.7 can sometimes exhibit fail-open behavior because ForwardX11Timeout=0 is mishandled.",
+    "summary": "xauth in ssh in OpenSSH before 10.7 can sometimes exhibit fail-open behavior because ForwardX11Timeout=0 is mishandled.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161234",
+    "published": "2026-12-28T20:19:46.923Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.2,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161235": {
+    "id": "CVE-2026-161235",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161235: ssh in OpenSSH before 10.7 allows use of unexpected hostname case to evade a CNAME pattern that should have denied a hostname.",
+    "summary": "ssh in OpenSSH before 10.7 allows use of unexpected hostname case to evade a CNAME pattern that should have denied a hostname.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161235",
+    "published": "2026-12-28T20:19:47.093Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.1,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161236": {
+    "id": "CVE-2026-161236",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161236: OpenSSH before 10.7 can insert unexpected characters, for example newlines, into certain string data such as log entries.",
+    "summary": "OpenSSH before 10.7 can insert unexpected characters, for example newlines, into certain string data such as log entries.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161236",
+    "published": "2026-12-28T20:19:47.263Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161238": {
+    "id": "CVE-2026-161238",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161238: scp in OpenSSH before 10.7 mishandles ~user expansion and related escaping.",
+    "summary": "scp in OpenSSH before 10.7 mishandles ~user expansion and related escaping.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161238",
+    "published": "2026-12-28T20:19:47.430Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.1,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161239": {
+    "id": "CVE-2026-161239",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161239: scp in OpenSSH before 10.7, when -O is used, sometimes does not keep protocol control records intact in the case of a newline or long error message.",
+    "summary": "scp in OpenSSH before 10.7, when -O is used, sometimes does not keep protocol control records intact in the case of a newline or long error message.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161239",
+    "published": "2026-12-28T20:19:47.620Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.1,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161240": {
+    "id": "CVE-2026-161240",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161240: scp in OpenSSH before 10.7 mishandles recursive filename filtering at the top level.",
+    "summary": "scp in OpenSSH before 10.7 mishandles recursive filename filtering at the top level.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161240",
+    "published": "2026-12-28T20:19:47.940Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.1,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161241": {
+    "id": "CVE-2026-161241",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161241: scp in OpenSSH before 10.7 on the Cygwin platform mishandles a backslash character in a received filename.",
+    "summary": "scp in OpenSSH before 10.7 on the Cygwin platform mishandles a backslash character in a received filename.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161241",
+    "published": "2026-12-28T20:19:48.170Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161242": {
+    "id": "CVE-2026-161242",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161242: makeargv in sftp in OpenSSH before 10.7, when tab completion is used, has a stack-based buffer overflow.",
+    "summary": "makeargv in sftp in OpenSSH before 10.7, when tab completion is used, has a stack-based buffer overflow.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161242",
+    "published": "2026-12-28T20:19:48.397Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161243": {
+    "id": "CVE-2026-161243",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161243: sftp in OpenSSH before 10.7 omits escaping of certain characters such as { and } in the globbing and tab-completion implementations.",
+    "summary": "sftp in OpenSSH before 10.7 omits escaping of certain characters such as { and } in the globbing and tab-completion implementations.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161243",
+    "published": "2026-12-28T20:19:48.593Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.1,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161244": {
+    "id": "CVE-2026-161244",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161244: In sftp in OpenSSH before 10.7, process_get is passed the server-expanded pathname instead of the client filename.",
+    "summary": "In sftp in OpenSSH before 10.7, process_get is passed the server-expanded pathname instead of the client filename.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161244",
+    "published": "2026-12-28T20:19:48.827Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161245": {
+    "id": "CVE-2026-161245",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161245: In OpenSSH before 10.7, scp and sftp allow the server to specify whether a directory-only path shall be treated as a directory.",
+    "summary": "In OpenSSH before 10.7, scp and sftp allow the server to specify whether a directory-only path shall be treated as a directory.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161245",
+    "published": "2026-12-28T21:18:30.530Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.1,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161246": {
+    "id": "CVE-2026-161246",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161246: In OpenSSH before 10.7, scp and sftp can use weak directory permissions for a recursive download, upload, or crossload.",
+    "summary": "In OpenSSH before 10.7, scp and sftp can use weak directory permissions for a recursive download, upload, or crossload.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161246",
+    "published": "2026-12-28T21:18:30.697Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.2,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161247": {
+    "id": "CVE-2026-161247",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161247: In OpenSSH before 10.7, a recursive upload (with scp or sftp) can experience a race condition in which \"stat\" file metadata is mishandled. This occurs because LSETSTAT is not used.",
+    "summary": "In OpenSSH before 10.7, a recursive upload (with scp or sftp) can experience a race condition in which \"stat\" file metadata is mishandled. This occurs because LSETSTAT is not used.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161247",
+    "published": "2026-12-28T21:18:30.857Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.2,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161248": {
+    "id": "CVE-2026-161248",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161248: In OpenSSH before 10.7, scp and sftp, when -p is used, can produce world-writable files (mode 0666) if a server response lacks permission data.",
+    "summary": "In OpenSSH before 10.7, scp and sftp, when -p is used, can produce world-writable files (mode 0666) if a server response lacks permission data.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161248",
+    "published": "2026-12-28T21:18:31.033Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.5,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161249": {
+    "id": "CVE-2026-161249",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161249: ssh-agent in OpenSSH before 10.7 can lose destination constraints when a second PKCS#11 provider with an identical key is loaded.",
+    "summary": "ssh-agent in OpenSSH before 10.7 can lose destination constraints when a second PKCS#11 provider with an identical key is loaded.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161249",
+    "published": "2026-12-28T21:18:31.200Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.2,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161250": {
+    "id": "CVE-2026-161250",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161250: ssh-agent in OpenSSH before 10.7 incorrectly allows destination constraints to remain intact after a failed session-bind@openssh.com request.",
+    "summary": "ssh-agent in OpenSSH before 10.7 incorrectly allows destination constraints to remain intact after a failed session-bind@openssh.com request.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161250",
+    "published": "2026-12-28T21:18:31.367Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.2,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161251": {
+    "id": "CVE-2026-161251",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161251: ssh-agent in OpenSSH before 10.7 does not have a check, before each request, for whether a key has expired or has been dropped.",
+    "summary": "ssh-agent in OpenSSH before 10.7 does not have a check, before each request, for whether a key has expired or has been dropped.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161251",
+    "published": "2026-12-28T21:18:31.547Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.6,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161252": {
+    "id": "CVE-2026-161252",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161252: ssh-add in OpenSSH before 10.7 fails to consider revocation during loading of known_hosts entries for the destination constraints of an \"ssh-add -h\" action.",
+    "summary": "ssh-add in OpenSSH before 10.7 fails to consider revocation during loading of known_hosts entries for the destination constraints of an \"ssh-add -h\" action.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161252",
+    "published": "2026-12-28T21:18:31.737Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161253": {
+    "id": "CVE-2026-161253",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161253: ssh-keygen in OpenSSH before 10.7 mishandles principal data in certain situations involving a comma, control character, or negated pattern.",
+    "summary": "ssh-keygen in OpenSSH before 10.7 mishandles principal data in certain situations involving a comma, control character, or negated pattern.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161253",
+    "published": "2026-12-28T21:18:31.927Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.2,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161255": {
+    "id": "CVE-2026-161255",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161255: ssh-keygen in OpenSSH before 10.7 has a chmod race condition related to the -R and -H options.",
+    "summary": "ssh-keygen in OpenSSH before 10.7 has a chmod race condition related to the -R and -H options.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161255",
+    "published": "2026-12-28T21:18:32.103Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.6,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161256": {
+    "id": "CVE-2026-161256",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161256: ssh-keygen in OpenSSH before 10.7 has a chmod race condition related to the -R and -H options.",
+    "summary": "ssh-keygen in OpenSSH before 10.7 has a chmod race condition related to the -R and -H options.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161256",
+    "published": "2026-12-28T21:18:32.273Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.6,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161257": {
+    "id": "CVE-2026-161257",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161257: ssh-keygen in OpenSSH before 10.7 proceeds to use a FIDO resident key (i.e., one stored in a hardware authenticator's memory) even if there is a control character in its application…",
+    "summary": "ssh-keygen in OpenSSH before 10.7 proceeds to use a FIDO resident key (i.e., one stored in a hardware authenticator's memory) even if there is a control character in its application string.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161257",
+    "published": "2026-12-28T21:18:32.493Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.2,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161258": {
+    "id": "CVE-2026-161258",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161258: ssh-keysign in OpenSSH before 10.7 does not ensure that the local address of a socket (supplied by a caller) belongs to a local interface. It can allow use of an AF_UNIX socket.",
+    "summary": "ssh-keysign in OpenSSH before 10.7 does not ensure that the local address of a socket (supplied by a caller) belongs to a local interface. It can allow use of an AF_UNIX socket.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161258",
+    "published": "2026-12-28T21:18:32.680Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.5,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161260": {
+    "id": "CVE-2026-161260",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161260: ssh-keysign in OpenSSH before 10.7 incorrectly proceeds with use of a FIDO host key.",
+    "summary": "ssh-keysign in OpenSSH before 10.7 incorrectly proceeds with use of a FIDO host key.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161260",
+    "published": "2026-12-28T21:18:32.847Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.5,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161261": {
+    "id": "CVE-2026-161261",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161261: ssh-keysign in OpenSSH before 10.7 can mishandle HostbasedAuthentication because of effects of environment variables and unsafe hostname lookup.",
+    "summary": "ssh-keysign in OpenSSH before 10.7 can mishandle HostbasedAuthentication because of effects of environment variables and unsafe hostname lookup.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161261",
+    "published": "2026-12-28T22:19:29.093Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.5,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161263": {
+    "id": "CVE-2026-161263",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161263: sshd in OpenSSH before 10.7 does not constrain (e.g., as a function of MaxAuthTries) the number of successful PK_OK responses for a connection.",
+    "summary": "sshd in OpenSSH before 10.7 does not constrain (e.g., as a function of MaxAuthTries) the number of successful PK_OK responses for a connection.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161263",
+    "published": "2026-12-28T22:19:29.423Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161266": {
+    "id": "CVE-2026-161266",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161266: sshd in OpenSSH before 10.7, when comparing a count value to the MaxAuthTries setting, does not consider malformed GSSAPI OIDs.",
+    "summary": "sshd in OpenSSH before 10.7, when comparing a count value to the MaxAuthTries setting, does not consider malformed GSSAPI OIDs.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161266",
+    "published": "2026-12-28T22:19:29.950Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161268": {
+    "id": "CVE-2026-161268",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161268: ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, Foxx management actions under /_admin/foxx/ lack an authorization check for running…",
+    "summary": "ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, Foxx management actions under /_admin/foxx/ lack an authorization check for running service JavaScript in the unrestricted internal context. An authenticated user with database read access can invoke installed service code through the affected actions; installing service code requires database write access. Code invoked in this context can read or write host files with the privileges of the arangod process and make unrestricted outbound requests. This issue is fixed in version 3.12.12.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161268",
+    "published": "2026-12-28T22:19:30.280Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.9,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161271": {
+    "id": "CVE-2026-161271",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161271: sshd in OpenSSH before 10.7 does not properly set a rate limit for potentially unwanted (aka \"spammy\") log data.",
+    "summary": "sshd in OpenSSH before 10.7 does not properly set a rate limit for potentially unwanted (aka \"spammy\") log data.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161271",
+    "published": "2026-12-28T22:19:30.823Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161273": {
+    "id": "CVE-2026-161273",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161273: ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.9, self-hosted deployments that do not explicitly configure JavaScript security allowli…",
+    "summary": "ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.9, self-hosted deployments that do not explicitly configure JavaScript security allowlists permit server-side JavaScript, including user-defined functions, to access files, environment variables, startup options, and outbound network endpoints with the arangod process's permissions. An authenticated user able to register user-defined functions can expose secrets, modify files, or make server-side requests, while managed AMP deployments are not affected. This issue is fixed in version 3.12.9.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161273",
+    "published": "2026-12-28T22:19:30.977Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.9,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161281": {
+    "id": "CVE-2026-161281",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161281: ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.11, POST /_api/tasks accepts a client-controlled isSystem flag and uses it to select th…",
+    "summary": "ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.11, POST /_api/tasks accepts a client-controlled isSystem flag and uses it to select the unrestricted internal JavaScript security context without checking that the caller is internal. Any authenticated user with write access to one database can run a task with the arangod process's filesystem and outbound-network privileges, allowing host file access and server compromise. This issue is fixed in version 3.12.11.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161281",
+    "published": "2026-12-28T22:19:32.227Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.9,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161283": {
+    "id": "CVE-2026-161283",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161283: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, a forge.tls server with verifyClient set to true can resume a ses…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, a forge.tls server with verifyClient set to true can resume a session that was originally established without a client certificate because the shared session cache does not record the session's authentication state. When servers with different verifyClient settings share a cache, a client can establish a session with the less restrictive server and resume it with the server that requires a certificate, bypassing client authentication. This issue is fixed in version 1.4.6.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161283",
+    "published": "2026-12-28T22:19:32.583Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.8,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161284": {
+    "id": "CVE-2026-161284",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161284: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, a forge.tls client using a session cache can offer a session esta…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, a forge.tls client using a session cache can offer a session established with one host to another host because cached sessions are not bound to virtualHost. A server that knows the session can resume it without certificate verification, allowing an attacker who controls a previously accepted host and can intercept a later connection to impersonate another server and read or modify application data. This issue is fixed in version 1.4.6.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161284",
+    "published": "2026-12-28T22:19:32.770Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.4,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161285": {
+    "id": "CVE-2026-161285",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161285: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, node-forge accepts ASN.1 BMPString values where OCTET STRING valu…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, node-forge accepts ASN.1 BMPString values where OCTET STRING values are required for constructed PKCS#7 data in PKCS#12 files, X.509 or CSR extension values, and certificates in PKCS#12 certificate bags. Because hashing reads the 16-bit BMPString characters differently from the subsequent parsers, a MAC or signature can validate data that is parsed as a different certificate or extension, allowing PKCS#12 modification or issuance and verification of unintended certificate conte…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161285",
+    "published": "2026-12-28T22:19:32.943Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161286": {
+    "id": "CVE-2026-161286",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161286: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, forge.tls sends a fatal certificate alert through tlsDataReady be…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.6, forge.tls sends a fatal certificate alert through tlsDataReady before marking the connection failed. If an application's tlsDataReady handler synchronously passes the peer's reply back to process(), an untrusted peer can continue and complete the handshake, exchange application data, and potentially cache the refused session, allowing server impersonation or client-certificate bypass depending on endpoint role. This issue is fixed in version 1.4.6.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161286",
+    "published": "2026-12-28T22:19:33.137Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.4,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161287": {
+    "id": "CVE-2026-161287",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161287: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. In 1.4.5, pki.verifyCertificateChain() repeatedly scans long commonName and dNSNa…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. In 1.4.5, pki.verifyCertificateChain() repeatedly scans long commonName and dNSName values while checking wildcard names against excluded name-constraint subtrees. An unauthenticated TLS peer or certificate submitter can provide an untrusted chain containing either a very long commonName made of asterisk characters, which is slow even with one excluded subtree, or a long dNSName checked against many excluded subtrees. Either case can cause seconds of synchronous CPU work and block the JavaScri…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161287",
+    "published": "2026-12-28T23:18:33.797Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161288": {
+    "id": "CVE-2026-161288",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161288: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares wildcard dNSName va…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares wildcard dNSName values literally with excluded name-constraint subtrees. A constrained CA holder can issue a certificate such as a wildcard for a parent domain that node-forge accepts even though application host matching treats it as valid for a specifically excluded host, enabling impersonation of a name the CA was forbidden to certify. This issue is fixed in version 1.4.5.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161288",
+    "published": "2026-12-28T23:18:34.020Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.4,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161290": {
+    "id": "CVE-2026-161290",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161290: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares dNSName, rfc822Name…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares dNSName, rfc822Name, URI host, and commonName values with name constraints without normalizing a trailing dot. A constrained CA holder can issue a certificate for a fully qualified name ending in a dot that node-forge treats as outside an excluded subtree while common host-name parsers treat it as the excluded host, enabling forbidden-host impersonation. This issue is fixed in version 1.4.5.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161290",
+    "published": "2026-12-28T23:18:34.240Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.4,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161291": {
+    "id": "CVE-2026-161291",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161291: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, asn1.fromDer() bounds speculative decoding of a primitive BIT STR…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, asn1.fromDer() bounds speculative decoding of a primitive BIT STRING by the bytes remaining in the enclosing ASN.1 structure instead of the BIT STRING's own length. A sequence of small BIT STRING values that begin an indefinite-length constructed value makes each decode rescan following siblings, causing quadratic parsing time and allowing tens of kilobytes of untrusted DER or PEM to block the JavaScript event loop for seconds across certificate, key, CSR, PKCS#7, PKCS#12, and…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161291",
+    "published": "2026-12-28T23:18:34.457Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161292": {
+    "id": "CVE-2026-161292",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161292: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, pkcs12.pkcs12FromAsn1(), pki.decryptPrivateKeyInfo(), and pki.dec…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, pkcs12.pkcs12FromAsn1(), pki.decryptPrivateKeyInfo(), and pki.decryptRsaPrivateKey() perform synchronous key derivation using attacker-controlled PKCS#12 MAC, PBES2, or PKCS#12 PBE iteration counts without an upper bound. A file of only a few hundred bytes can request billions of iterations or a count parsed as Infinity, blocking the process for hours or indefinitely before password or MAC validity is established. This issue is fixed in version 1.4.5.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161292",
+    "published": "2026-12-28T23:18:34.663Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161304": {
+    "id": "CVE-2026-161304",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161304: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, RSA public-key verify() and encrypt() operations do not limit the…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, RSA public-key verify() and encrypt() operations do not limit the modulus or public exponent size accepted from certificates, certificate requests, or direct key construction. An unauthenticated peer can supply a small certificate containing a costly RSA public exponent or modulus so certificate-chain, TLS, or CSR verification performs seconds or minutes of synchronous modular exponentiation before rejecting the input, blocking the JavaScript event loop. This issue is fixed in…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161304",
+    "published": "2026-12-28T23:18:34.860Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161305": {
+    "id": "CVE-2026-161305",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161305: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, asn1.oidToDer() parses OID arcs with parseInt() and accepts trail…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, asn1.oidToDer() parses OID arcs with parseInt() and accepts trailing text, signs, spaces, leading zeros, empty arcs, and values without decimal digits. An application that validates an attacker-controlled OID string with an allow or deny list and then passes it to node-forge can encode a different security-sensitive OID, such as basicConstraints or a signature algorithm, than the text it checked. This issue is fixed in version 1.4.5.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161305",
+    "published": "2026-12-28T23:18:35.053Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161306": {
+    "id": "CVE-2026-161306",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161306: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, pki.rsa.generateKeyPair(), pki.rsa.createKeyPairGenerationState()…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, pki.rsa.generateKeyPair(), pki.rsa.createKeyPairGenerationState(), and pki.rsa.stepKeyPairGenerationState() do not validate the public exponent or modulus bit size. An application that passes attacker-controlled values can enter a nonterminating prime search for an even or non-integer exponent or a tiny or non-integer key size, blocking the calling thread at full CPU; other invalid exponents can produce unusable keys. This issue is fixed in version 1.4.5.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161306",
+    "published": "2026-12-28T23:18:35.250Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.9,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161308": {
+    "id": "CVE-2026-161308",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161308: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, forge.rc2 decryption accepts PKCS#7 padding with a zero count, a…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, forge.rc2 decryption accepts PKCS#7 padding with a zero count, a count larger than the eight-byte block, or mismatched padding bytes. An attacker who can modify RC2-CBC ciphertext used by encrypted PKCS#8 or legacy PEM private keys, PKCS#12 content without an effective MAC, or direct RC2 callers can make malformed ciphertext appear valid and can remove up to 255 trailing plaintext bytes without knowing the key. This issue is fixed in version 1.4.5.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161308",
+    "published": "2026-12-28T23:18:35.443Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161312": {
+    "id": "CVE-2026-161312",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161312: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, forge.form.serialize() follows inherited properties while buildin…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, forge.form.serialize() follows inherited properties while building its result from bracketed or dotted form field names. A page using the forge.all browser bundle and jQuery can have Object.prototype or Object modified when attacker-controlled HTML contributes a field name containing proto or constructor[prototype], allowing inherited authorization-like flags or methods to be changed and page logic or availability to be affected. This issue is fixed in version 1.4.5.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161312",
+    "published": "2026-12-28T23:18:35.640Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.2,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161314": {
+    "id": "CVE-2026-161314",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161314: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, a forge.tls connection with sessionCache stores its session when…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, a forge.tls connection with sessionCache stores its session when closed even if the handshake did not complete and no master secret exists. A remote peer can interrupt a handshake with close_notify, then cause that incomplete session to be resumed so process() or handshake() dereferences the missing secret and throws an uncaught TypeError, potentially terminating a Node.js server or client process. This issue is fixed in version 1.4.5.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161314",
+    "published": "2026-12-28T23:18:35.880Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java",
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161315": {
+    "id": "CVE-2026-161315",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161315: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 0.9.1 until 1.4.5, a forge.tls client using TLS 1.1 AES-CBC reads the first…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 0.9.1 until 1.4.5, a forge.tls client using TLS 1.1 AES-CBC reads the first 16 bytes of an encrypted record as the explicit IV without first checking the fragment length. A malicious server or on-path attacker can send a record with a zero-to-fifteen-byte fragment before MAC validation, causing connection.process() to throw an uncaught invalid-IV-length error and potentially terminate the Node.js process; forge.tls servers and TLS 1.0 connections are not affected. This issue is fixed in v…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161315",
+    "published": "2026-12-28T23:18:36.080Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java",
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161316": {
+    "id": "CVE-2026-161316",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161316: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, the AES-GCM mode of forge.cipher accepts an empty initialization…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, the AES-GCM mode of forge.cipher accepts an empty initialization vector and converts unsupported IV or additional-data types to an empty buffer. Encryption with an empty IV reveals the GHASH key through the tag of an empty message and reuses a keystream across messages, allowing an attacker who observes affected ciphertexts to derive plaintext relationships and forge authenticated ciphertext under the same key; decryption alone does not expose the GHASH key. This issue is fixed…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161316",
+    "published": "2026-12-28T23:18:36.260Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.5,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161317": {
+    "id": "CVE-2026-161317",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161317: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares directoryName attri…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares directoryName attributes without decoding UTF8String, BMPString, UniversalString, and TeletexString values consistently, and extracts some URI hosts differently from WHATWG URL parsers. A constrained CA holder can issue a certificate whose excluded or nonpermitted name node-forge compares as a different value, while the application or another component interprets the intended directory name or URI host, causing the certificate to be…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161317",
+    "published": "2026-12-28T23:18:36.463Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161318": {
+    "id": "CVE-2026-161318",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161318: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() checks only subjectAltName e…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() checks only subjectAltName extensions using OID 2.5.29.17 even though node-forge also parses deprecated OID 2.5.29.7 under the same extension name. A constrained CA holder can place a forbidden name in the deprecated extension and an allowed name in the current extension so verification checks only the allowed name while cert.getExtension('subjectAltName') returns the unchecked forbidden name to the application. This issue is fixed in versio…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161318",
+    "published": "2026-12-28T23:18:36.657Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.4,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161319": {
+    "id": "CVE-2026-161319",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161319: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() applies the issuing trust an…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() applies the issuing trust anchor's nameConstraints only when the last supplied certificate is not self-issued. A holder of the constrained anchor key can create a different self-issued certificate with the anchor's name, or a rollover-style CA certificate and leaf, so certificates below it are accepted for names outside the anchor's permitted scope even though the anchor still verifies the final signature. This issue is fixed in version 1.4.…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161319",
+    "published": "2026-12-28T23:18:36.853Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.4,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161320": {
+    "id": "CVE-2026-161320",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161320: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, pki.verifyCertificateChain() accepts certificates containing dupl…",
+    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, pki.verifyCertificateChain() accepts certificates containing duplicate extension OIDs and cert.getExtension() uses only the first matching copy. A requester whose issuing CA copies requested extensions and then appends its own restrictions can place permissive basicConstraints and keyUsage values first, causing node-forge to accept the resulting certificate as a CA or to ignore a later pathLenConstraint and enabling unauthorized certificate or subordinate-CA issuance. This issu…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161320",
+    "published": "2026-12-28T23:18:37.043Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.4,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161336": {
+    "id": "CVE-2026-161336",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161336: MLflow before 3.18.1 contains a server-side request forgery vulnerability that allows attackers to redirect judge requests by injecting api_base or base_url into scorer inference_par…",
+    "summary": "MLflow before 3.18.1 contains a server-side request forgery vulnerability that allows attackers to redirect judge requests by injecting api_base or base_url into scorer inference_params, which validation fails to reject. Attackers who can register or invoke scorers or run GenAI evaluations can make the server contact internal hosts and read response bodies returned in error messages.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161336",
+    "published": "2026-12-29T02:25:30.120Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "azure-databricks"
+    ],
+    "terms": [
+      "MLflow"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161344": {
+    "id": "CVE-2026-161344",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161344: CloudTAK 13.71.0 before 14.20.1 contains an inefficient regular expression complexity vulnerability in FormControl.ensureValidSchema() and FormControl.validateResponse() that allows…",
+    "summary": "CloudTAK 13.71.0 before 14.20.1 contains an inefficient regular expression complexity vulnerability in FormControl.ensureValidSchema() and FormControl.validateResponse() that allows authenticated non-admin users to supply catastrophic regex patterns. Attackers can create a Core Form whose JSON Schema pattern triggers backtracking, then submit a non-matching response to block the Node.js API event loop for minutes.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161344",
+    "published": "2026-12-29T02:25:31.913Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.1,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161352": {
+    "id": "CVE-2026-161352",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161352: Writebook before 1.2.0 contains a stored cross-site scripting vulnerability that allows authenticated book editors to inject scripts through FTS5 highlight() and snippet() search out…",
+    "summary": "Writebook before 1.2.0 contains a stored cross-site scripting vulnerability that allows authenticated book editors to inject scripts through FTS5 highlight() and snippet() search output rendered with html_safe. Attackers can store HTML or JavaScript in a leaf title or section body that executes in browsers of users, including unauthenticated published book visitors, who search matching terms.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161352",
+    "published": "2026-12-29T02:25:33.543Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161353": {
+    "id": "CVE-2026-161353",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161353: langchain4j-aideepin before 3.34.0 contains a server-side request forgery vulnerability in HttpRequestNode.onProcess() that allows authenticated users to reach internal hosts via unv…",
+    "summary": "langchain4j-aideepin before 3.34.0 contains a server-side request forgery vulnerability in HttpRequestNode.onProcess() that allows authenticated users to reach internal hosts via unvalidated node URLs. Attackers can create a workflow with an HTTP Request node targeting loopback, private or link-local addresses, run it via POST /workflow/run/{wfUuid}, and read responses exposing internal services and cloud metadata.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161353",
+    "published": "2026-12-29T02:25:33.770Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "LangChain"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.4,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161408": {
+    "id": "CVE-2026-161408",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161408: Koillection before 1.9.0 allows stored cross-site scripting (XSS) in lightbox captions on shared item and signature pages. An authenticated user can store HTML in a datum label or an…",
+    "summary": "Koillection before 1.9.0 allows stored cross-site scripting (XSS) in lightbox captions on shared item and signature pages. An authenticated user can store HTML in a datum label or an item name. Koillection writes that value into the data-sub-html attribute of lightbox anchors, which Twig escapes for the attribute context, but lightGallery reads the decoded attribute value and inserts the caption as HTML with .html(subHtml). When a visitor opens the gallery on the shared page, including an anonymous visitor or an administrator, attacker-controlled JavaScript executes in the Koillection origin.…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161408",
+    "published": "2026-12-29T05:20:03.493Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
     "changes": [
       "new"
     ]
@@ -24518,15 +27525,15 @@
     "packages": [],
     "aliases": [],
     "affected": [],
-    "cvss": null,
-    "severity": null,
+    "cvss": 7.5,
+    "severity": "high",
     "kev": false,
     "malware": false,
     "incident": false,
     "firstSeen": "2026-12-28T12:56:49.356Z",
-    "changedAt": "2026-12-28T12:56:49.356Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
     "changes": [
-      "new"
+      "severity"
     ]
   },
   "CVE-2026-81173": {
@@ -26032,6 +29039,36 @@
       "new"
     ]
   },
+  "news:084bb4a59f51ff1b": {
+    "id": "news:084bb4a59f51ff1b",
+    "kind": "incident",
+    "title": "Citrix discloses breach, urges customers to rotate credentials",
+    "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+    "published": "2026-12-29T08:14:58.000Z",
+    "sources": [
+      "feed:bleepingcomputer"
+    ],
+    "areas": [
+      "perimeter"
+    ],
+    "terms": [
+      "Citrix"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:0975fa723b52e993": {
     "id": "news:0975fa723b52e993",
     "kind": "incident",
@@ -26699,6 +29736,36 @@
       "new"
     ]
   },
+  "news:1c3d9ffa0fde1785": {
+    "id": "news:1c3d9ffa0fde1785",
+    "kind": "incident",
+    "title": "Anthropic removes Claude app system scanner after privacy backlash",
+    "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "published": "2026-12-28T15:23:54.000Z",
+    "sources": [
+      "feed:bleepingcomputer"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "Anthropic"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:1d69eb53de3cc266": {
     "id": "news:1d69eb53de3cc266",
     "kind": "incident",
@@ -27267,6 +30334,36 @@
     "incident": false,
     "firstSeen": "2026-12-15T09:15:09.623Z",
     "changedAt": "2026-12-15T09:15:09.623Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:3e756c2d18727938": {
+    "id": "news:3e756c2d18727938",
+    "kind": "incident",
+    "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+    "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
+    "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+    "published": "2026-12-29T10:50:00.000Z",
+    "sources": [
+      "feed:securityweek"
+    ],
+    "areas": [
+      "perimeter"
+    ],
+    "terms": [
+      "Citrix"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
     "changes": [
       "new"
     ]
@@ -29605,6 +32702,36 @@
       "new"
     ]
   },
+  "news:aaf4616a10f2f42d": {
+    "id": "news:aaf4616a10f2f42d",
+    "kind": "incident",
+    "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+    "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+    "published": "2026-12-29T09:16:32.000Z",
+    "sources": [
+      "feed:bleepingcomputer"
+    ],
+    "areas": [
+      "perimeter"
+    ],
+    "terms": [
+      "SonicWall"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:ab71d61dd6aa8698": {
     "id": "news:ab71d61dd6aa8698",
     "kind": "incident",
@@ -29882,6 +33009,36 @@
     "incident": false,
     "firstSeen": "2026-12-21T11:41:15.982Z",
     "changedAt": "2026-12-21T11:41:15.982Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:bd2f794ae0a58c80": {
+    "id": "news:bd2f794ae0a58c80",
+    "kind": "incident",
+    "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+    "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
+    "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+    "published": "2026-12-29T08:22:46.000Z",
+    "sources": [
+      "feed:securityweek"
+    ],
+    "areas": [
+      "ot-ics"
+    ],
+    "terms": [
+      "Phoenix Contact"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-29T12:18:47.956Z",
     "changes": [
       "new"
     ]
