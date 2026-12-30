@@ -1,22 +1,22 @@
 {
-  "lastRun": "2026-12-29T12:18:47.956Z",
+  "lastRun": "2026-12-30T11:45:34.338Z",
   "counts": {
-    "new": 105,
-    "changed": 2,
+    "new": 84,
+    "changed": 7,
     "escalatedKev": 0,
     "pruned": 0,
-    "total": 1107
+    "total": 1191
   },
   "sources": {
     "feed:aws-security-bulletins": {
       "ok": true,
       "items": 26,
-      "count": 1
+      "count": 0
     },
     "feed:bleepingcomputer": {
       "ok": true,
       "items": 15,
-      "count": 3
+      "count": 5
     },
     "feed:cisa-ics-advisories": {
       "ok": true,
@@ -41,7 +41,7 @@
     "feed:github-blog-security": {
       "ok": true,
       "items": 10,
-      "count": 0
+      "count": 1
     },
     "feed:google-project-zero": {
       "ok": true,
@@ -66,7 +66,7 @@
     "feed:microsoft-threat-intelligence": {
       "ok": true,
       "items": 10,
-      "count": 3
+      "count": 1
     },
     "feed:pypi-blog": {
       "ok": true,
@@ -76,17 +76,17 @@
     "feed:securityweek": {
       "ok": true,
       "items": 10,
-      "count": 2
+      "count": 3
     },
     "feed:socket": {
       "ok": true,
       "items": 10,
-      "count": 3
+      "count": 2
     },
     "feed:stepsecurity": {
       "ok": true,
       "items": 100,
-      "count": 5
+      "count": 4
     },
     "feed:thehackernews": {
       "ok": true,
@@ -96,7 +96,7 @@
     "feed:therecord": {
       "ok": true,
       "items": 5,
-      "count": 0
+      "count": 1
     },
     "feed:trail-of-bits": {
       "ok": true,
@@ -116,32 +116,32 @@
     "feeds": {
       "ok": true,
       "count": 49,
-      "new": 5,
-      "ms": 948
+      "new": 8,
+      "ms": 809
     },
     "ghsa": {
       "ok": true,
-      "count": 19,
-      "new": 0,
-      "ms": 4412
+      "count": 11,
+      "new": 1,
+      "ms": 4537
     },
     "k8s": {
       "ok": true,
       "count": 0,
       "new": 0,
-      "ms": 107
+      "ms": 116
     },
     "kev": {
       "ok": true,
       "count": 13,
-      "new": 1,
-      "ms": 270
+      "new": 0,
+      "ms": 191
     },
     "nvd": {
       "ok": true,
-      "count": 257,
-      "new": 99,
-      "ms": 68723
+      "count": 284,
+      "new": 75,
+      "ms": 119827
     }
   }
 }

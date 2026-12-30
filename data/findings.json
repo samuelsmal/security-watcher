@@ -1504,6 +1504,36 @@
     ],
     "affected": []
   },
+  "CVE-2026-107495": {
+    "id": "CVE-2026-107495",
+    "kind": "vulnerability",
+    "title": "CVE-2026-107495: Issue summary: When associated data (AAD) for a CCM cipher is supplied in more than one EVP_EncryptUpdate() or EVP_DecryptUpdate() call, only the final chunk is authenticated, and th…",
+    "summary": "Issue summary: When associated data (AAD) for a CCM cipher is supplied in more than one EVP_EncryptUpdate() or EVP_DecryptUpdate() call, only the final chunk is authenticated, and the call still reports success. Impact summary: An attacker able to modify or remove associated data in any chunk before the last one can have a forged message accepted by an application that supplies CCM AAD across multiple calls. CWE: CWE-354: Improper Validation of Integrity Check Value Description: A CCM cipher is expected to authenticate all of the associated data (AAD) supplied for a message, accumulating it a…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107495",
+    "published": "2026-12-29T20:19:05.340Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-107872": {
     "id": "CVE-2026-107872",
     "kind": "vulnerability",
@@ -2370,6 +2400,36 @@
     "changedAt": "2026-12-17T10:54:04.596Z",
     "changes": [
       "severity"
+    ]
+  },
+  "CVE-2026-113587": {
+    "id": "CVE-2026-113587",
+    "kind": "vulnerability",
+    "title": "CVE-2026-113587: REDCap is vulnerable to Stored XSS in the ontology label web service cache. An unauthenticated attacker can poison the cache with arbitrary script content, which executes in the brow…",
+    "summary": "REDCap is vulnerable to Stored XSS in the ontology label web service cache. An unauthenticated attacker can poison the cache with arbitrary script content, which executes in the browser of any user viewing a report containing the affected field. Poisoned labels can additionally propagate to other projects, resulting in arbitrary JavaScript execution in victims' browsers. This issue was fixed in version 17.5.1.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113587",
+    "published": "2026-12-29T13:18:04.960Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
     ]
   },
   "CVE-2026-113635": {
@@ -5362,6 +5422,36 @@
       "severity"
     ]
   },
+  "CVE-2026-133887": {
+    "id": "CVE-2026-133887",
+    "kind": "vulnerability",
+    "title": "CVE-2026-133887: Issue summary: Verifying an RSA signature with X9.31 padding may dereference a NULL pointer when the RSA operation produces a zero result. Impact summary: An attacker can crash an ap…",
+    "summary": "Issue summary: Verifying an RSA signature with X9.31 padding may dereference a NULL pointer when the RSA operation produces a zero result. Impact summary: An attacker can crash an application that verifies RSA signatures with X9.31 padding, causing a Denial of Service. Most affected configurations also require an attacker-controlled public key. CWE: CWE-476: NULL Pointer Dereference Description: X9.31 verification checks the low nibble of the recovered RSA block. A zero result may have no allocated BIGNUM words, but the check reads the first word without testing for that case. The read then d…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133887",
+    "published": "2026-12-29T20:19:10.513Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-133996": {
     "id": "CVE-2026-133996",
     "kind": "vulnerability",
@@ -6328,6 +6418,36 @@
       "new"
     ],
     "affected": []
+  },
+  "CVE-2026-136763": {
+    "id": "CVE-2026-136763",
+    "kind": "vulnerability",
+    "title": "CVE-2026-136763: Issue summary: A server that uses GOST key exchange cipher suites and requests a client certificate may complete a renegotiation without a CertificateVerify message, because a flag s…",
+    "summary": "Issue summary: A server that uses GOST key exchange cipher suites and requests a client certificate may complete a renegotiation without a CertificateVerify message, because a flag set during the GOST key exchange is not cleared for the next handshake. Impact summary: A client able to perform the GOST key exchange, against a server configured with GOST cipher suites and client certificate authentication, can present any certificate the server trusts in a renegotiation and be accepted as its owner without holding the corresponding private key. CWE: CWE-295: Improper Certificate Validation Desc…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136763",
+    "published": "2026-12-29T20:19:11.800Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
   },
   "CVE-2026-136767": {
     "id": "CVE-2026-136767",
@@ -8773,15 +8893,15 @@
     "packages": [],
     "aliases": [],
     "affected": [],
-    "cvss": null,
-    "severity": null,
+    "cvss": 7.5,
+    "severity": "high",
     "kev": false,
     "malware": false,
     "incident": false,
     "firstSeen": "2026-12-28T12:56:49.356Z",
-    "changedAt": "2026-12-28T12:56:49.356Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
     "changes": [
-      "new"
+      "severity"
     ]
   },
   "CVE-2026-142484": {
@@ -11116,15 +11236,15 @@
     "packages": [],
     "aliases": [],
     "affected": [],
-    "cvss": null,
-    "severity": null,
+    "cvss": 9.8,
+    "severity": "critical",
     "kev": false,
     "malware": false,
     "incident": false,
     "firstSeen": "2026-12-24T11:21:24.157Z",
-    "changedAt": "2026-12-24T11:21:24.157Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
     "changes": [
-      "new"
+      "severity"
     ]
   },
   "CVE-2026-146869": {
@@ -11146,15 +11266,15 @@
     "packages": [],
     "aliases": [],
     "affected": [],
-    "cvss": null,
-    "severity": null,
+    "cvss": 9.1,
+    "severity": "critical",
     "kev": false,
     "malware": false,
     "incident": false,
     "firstSeen": "2026-12-28T12:56:49.356Z",
-    "changedAt": "2026-12-28T12:56:49.356Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
     "changes": [
-      "new"
+      "severity"
     ]
   },
   "CVE-2026-146890": {
@@ -11179,15 +11299,15 @@
     "packages": [],
     "aliases": [],
     "affected": [],
-    "cvss": null,
-    "severity": null,
+    "cvss": 9.8,
+    "severity": "critical",
     "kev": false,
     "malware": false,
     "incident": false,
     "firstSeen": "2026-12-28T12:56:49.356Z",
-    "changedAt": "2026-12-28T12:56:49.356Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
     "changes": [
-      "new"
+      "severity"
     ]
   },
   "CVE-2026-147020": {
@@ -13620,6 +13740,36 @@
     ],
     "affected": []
   },
+  "CVE-2026-149301": {
+    "id": "CVE-2026-149301",
+    "kind": "vulnerability",
+    "title": "CVE-2026-149301: Foxit PDF Editor for iOS does not adequately obtain user consent for data submissions initiated by PDF JavaScript. A specially crafted PDF can cause the application to transmit the P…",
+    "summary": "Foxit PDF Editor for iOS does not adequately obtain user consent for data submissions initiated by PDF JavaScript. A specially crafted PDF can cause the application to transmit the PDF’s contents, including user-entered form data, to an external server without a consent prompt, potentially exposing sensitive information.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149301",
+    "published": "2026-12-30T02:20:53.640Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.5,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-149378": {
     "id": "CVE-2026-149378",
     "kind": "vulnerability",
@@ -13639,15 +13789,15 @@
     "packages": [],
     "aliases": [],
     "affected": [],
-    "cvss": null,
-    "severity": null,
+    "cvss": 10,
+    "severity": "critical",
     "kev": false,
     "malware": false,
     "incident": false,
     "firstSeen": "2026-12-24T11:21:24.157Z",
-    "changedAt": "2026-12-24T11:21:24.157Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
     "changes": [
-      "new"
+      "severity"
     ]
   },
   "CVE-2026-149386": {
@@ -13669,15 +13819,15 @@
     "packages": [],
     "aliases": [],
     "affected": [],
-    "cvss": null,
-    "severity": null,
+    "cvss": 9.8,
+    "severity": "critical",
     "kev": false,
     "malware": false,
     "incident": false,
     "firstSeen": "2026-12-28T12:56:49.356Z",
-    "changedAt": "2026-12-28T12:56:49.356Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
     "changes": [
-      "new"
+      "severity"
     ]
   },
   "CVE-2026-149431": {
@@ -20360,6 +20510,132 @@
       "new"
     ]
   },
+  "CVE-2026-157766": {
+    "id": "CVE-2026-157766",
+    "kind": "vulnerability",
+    "title": "CVE-2026-157766: In the Linux kernel, the following vulnerability has been resolved: KVM: arm64: nv: Fix AT emulation for TCR2_EL1 Arm provides an AT instruction that translates a virtual address the…",
+    "summary": "In the Linux kernel, the following vulnerability has been resolved: KVM: arm64: nv: Fix AT emulation for TCR2_EL1 Arm provides an AT instruction that translates a virtual address the way the MMU would and returns the result. We emulate this instruction by setting up the state and calling the actual AT instruction. There is a bug in how the TCR2_EL1 permission bits are handled. The TCR2_EL1 register has bits which turn on permission indirection (PIE) and permission overlays (POE). When these bits are set, the AT instruction reads the permissions stored in permission registers PIR_EL1, PIRE0_EL…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157766",
+    "published": "2026-12-29T12:19:13.790Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "Linux kernel"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-157776": {
+    "id": "CVE-2026-157776",
+    "kind": "vulnerability",
+    "title": "CVE-2026-157776: In the Linux kernel, the following vulnerability has been resolved: ARM: 9527/1: nwfpe: use task_pt_regs() to find user registers NWFPE locates the trapping process's saved registers…",
+    "summary": "In the Linux kernel, the following vulnerability has been resolved: ARM: 9527/1: nwfpe: use task_pt_regs() to find user registers NWFPE locates the trapping process's saved registers relative to current_thread_info(), assuming thread_info sits at the bottom of the kernel stack. Since ARM moved thread_info into task_struct, that expression points past the end of the task_struct instead. This breaks FPA instruction emulation, as the user registers are never read or written and causes out-of-bounds reads and writes of kernel memory beyond the task_struct. Any unprivileged process can trigger thi…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157776",
+    "published": "2026-12-29T12:19:15.093Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge",
+      "python-ml-agents"
+    ],
+    "terms": [
+      "Anthropic",
+      "Claude Code",
+      "Linux kernel"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-157788": {
+    "id": "CVE-2026-157788",
+    "kind": "vulnerability",
+    "title": "CVE-2026-157788: In the Linux kernel, the following vulnerability has been resolved: LoongArch: BPF: Fix the offset of stptr.w and stptr.d stores When testing bpf selftests \"jit_insns\" and \"jit_insns…",
+    "summary": "In the Linux kernel, the following vulnerability has been resolved: LoongArch: BPF: Fix the offset of stptr.w and stptr.d stores When testing bpf selftests \"jit_insns\" and \"jit_insns_blinded\", the \"ldst_offsets\" subtest fails for word and doubleword stores: $ sudo ./test_progs -t jit_insns/ldst_offsets | grep FAIL | head -1 store_offsets:FAIL:stx size=0 base=r0 src=r1: byte at offset -16384 The JIT incorrectly treats the signed 14-bit immediate of stptr.w and stptr.d as a byte offset. For offsets outside the signed 12-bit range of st.w and st.d, it checks the byte offset with is_signed_imm14(…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157788",
+    "published": "2026-12-29T12:19:16.483Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "Linux kernel",
+      "sudo"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-157844": {
+    "id": "CVE-2026-157844",
+    "kind": "vulnerability",
+    "title": "CVE-2026-157844: In the Linux kernel, the following vulnerability has been resolved: hwmon: (max6639) Fix NULL pointer dereference in suspend/resume The suspend and resume callbacks get their data fr…",
+    "summary": "In the Linux kernel, the following vulnerability has been resolved: hwmon: (max6639) Fix NULL pointer dereference in suspend/resume The suspend and resume callbacks get their data from the driver data of the I2C client, but the driver never sets it. Registering the hwmon device only sets the driver data of the hwmon class device. Both callbacks therefore dereference a NULL pointer. Set the client data in probe. Found by code inspection with the help of Claude Code, which also drafted the fix and this message. The Sashiko AI review had reported the same problem before.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157844",
+    "published": "2026-12-29T12:19:23.100Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge",
+      "python-ml-agents"
+    ],
+    "terms": [
+      "Claude Code",
+      "Linux kernel"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-157869": {
     "id": "CVE-2026-157869",
     "kind": "vulnerability",
@@ -22211,6 +22487,36 @@
       "new"
     ]
   },
+  "CVE-2026-159598": {
+    "id": "CVE-2026-159598",
+    "kind": "vulnerability",
+    "title": "CVE-2026-159598: The CSS JS Manager, Async JavaScript, Defer Render Blocking CSS WordPress plugin before 2.4.49.79 does not sanitise and escape a post setting before outputting it in the page, which…",
+    "summary": "The CSS JS Manager, Async JavaScript, Defer Render Blocking CSS WordPress plugin before 2.4.49.79 does not sanitise and escape a post setting before outputting it in the page, which could allow users with the Contributor role and above to perform Stored Cross-Site Scripting attacks against users viewing the post, including administrators.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159598",
+    "published": "2026-12-30T06:18:11.880Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-160039": {
     "id": "CVE-2026-160039",
     "kind": "vulnerability",
@@ -22844,6 +23150,68 @@
     "incident": false,
     "firstSeen": "2026-12-28T12:56:49.356Z",
     "changedAt": "2026-12-28T12:56:49.356Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-160787": {
+    "id": "CVE-2026-160787",
+    "kind": "vulnerability",
+    "title": "CVE-2026-160787: three.js (npm package three) prior to 0.188.0 contains a prototype pollution vulnerability in its model file loaders, including USDLoader, SVGLoader, ColladaLoader, FBXLoader, and LW…",
+    "summary": "three.js (npm package three) prior to 0.188.0 contains a prototype pollution vulnerability in its model file loaders, including USDLoader, SVGLoader, ColladaLoader, FBXLoader, and LWOLoader, which build parse trees from plain JavaScript objects using keys taken verbatim from the file. Attackers who supply a crafted model file containing a __proto__ block can set attacker-chosen properties and string values on Object.prototype when the application parses the file, which can bypass application logic checks, enable cross-site scripting where inherited values are rendered unescaped, or cause deni…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160787",
+    "published": "2026-12-29T14:19:52.367Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes",
+      "python-ml-agents"
+    ],
+    "terms": [
+      "Java",
+      "npm"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-160794": {
+    "id": "CVE-2026-160794",
+    "kind": "vulnerability",
+    "title": "CVE-2026-160794: NUglify before 1.24.2 contains an uncontrolled recursion vulnerability in the JavaScript parser that allows attackers who can submit JavaScript to an application minifying it with NU…",
+    "summary": "NUglify before 1.24.2 contains an uncontrolled recursion vulnerability in the JavaScript parser that allows attackers who can submit JavaScript to an application minifying it with NUglify to terminate the host process. The LeftParenthesis case of JSParser.ParseLeftHandSideExpression calls ParseExpression recursively for each opening parenthesis with no nesting depth limit or execution stack check, so about 20 KB of nested parentheses passed to Uglify.Js() with default settings exhausts the thread stack and raises an uncatchable StackOverflowException.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160794",
+    "published": "2026-12-29T19:25:46.437Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
     "changes": [
       "new"
     ]
@@ -23532,13 +23900,13 @@
     "affected": [],
     "cvss": 9.8,
     "severity": "critical",
-    "kev": false,
+    "kev": true,
     "malware": false,
     "incident": false,
     "firstSeen": "2026-12-29T12:18:47.956Z",
-    "changedAt": "2026-12-29T12:18:47.956Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
     "changes": [
-      "new"
+      "kev"
     ]
   },
   "CVE-2026-161212": {
@@ -25523,6 +25891,1729 @@
       "new"
     ]
   },
+  "CVE-2026-161548": {
+    "id": "CVE-2026-161548",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161548: REDCELL before 0.23.0 contains a default credentials vulnerability in its production docker-compose.yml that sets the PostgreSQL password to redcell unless POSTGRES_PASSWORD is overr…",
+    "summary": "REDCELL before 0.23.0 contains a default credentials vulnerability in its production docker-compose.yml that sets the PostgreSQL password to redcell unless POSTGRES_PASSWORD is overridden. Code in a host-networked tool container can log in to the database, replace the admin password_hash, create a code session mounting / at /src, and use the host Docker socket to run a privileged container as root.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161548",
+    "published": "2026-12-29T12:19:25.597Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases",
+      "dev-tooling"
+    ],
+    "terms": [
+      "Docker",
+      "PostgreSQL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161549": {
+    "id": "CVE-2026-161549",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161549: REDCELL before 0.23.0 contains a missing authentication vulnerability in the operator approval flow that allows tool container code to approve read-only mode exits by spoofing operat…",
+    "summary": "REDCELL before 0.23.0 contains a missing authentication vulnerability in the operator approval flow that allows tool container code to approve read-only mode exits by spoofing operator messages. Attackers can publish an Allow message with role operator to the passwordless Redis chat channel, raising the run to full mode while logs attribute it to the operator.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161549",
+    "published": "2026-12-29T12:19:25.830Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "Redis"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161566": {
+    "id": "CVE-2026-161566",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161566: MQTT.js 5.6.0 before 5.18.0 contains an improper input validation vulnerability in MQTT 5 CONNACK handling that allows malicious brokers to crash clients by repeating the Server Keep…",
+    "summary": "MQTT.js 5.6.0 before 5.18.0 contains an improper input validation vulnerability in MQTT 5 CONNACK handling that allows malicious brokers to crash clients by repeating the Server Keep Alive property. Attackers controlling a broker or modifying unencrypted mqtt or ws connections can send a crafted CONNACK whose array value causes KeepaliveManager.setKeepalive() to throw uncaught, terminating the Node.js process.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161566",
+    "published": "2026-12-29T12:19:29.267Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes",
+      "ot-ics"
+    ],
+    "terms": [
+      "MQTT",
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161710": {
+    "id": "CVE-2026-161710",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161710: In the Linux kernel, the following vulnerability has been resolved: efistub/x86: Fix the size type of the Apple properties protocol The size argument of the get(), set() and get_all(…",
+    "summary": "In the Linux kernel, the following vulnerability has been resolved: efistub/x86: Fix the size type of the Apple properties protocol The size argument of the get(), set() and get_all() methods of the Apple device properties protocol is a UINTN, not a u32. The reverse engineered declaration added by commit 58c5475aba67 (\"x86/efi: Retrieve and assign Apple device properties\") uses u32, and retrieve_apple_device_properties() passes the address of a u32 on the stack to get_all(). 64-bit Apple firmware writes 8 bytes through that pointer, so the upper half of the store lands on whatever the compile…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161710",
+    "published": "2026-12-29T16:20:16.353Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge",
+      "python-ml-agents"
+    ],
+    "terms": [
+      "Claude Code",
+      "Linux kernel"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161858": {
+    "id": "CVE-2026-161858",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161858: Latte 3.0.1 before 3.0.29 and 3.1.0 before 3.1.12 contains a cross-site scripting vulnerability in Passes::checkUrlsPass() and the automatic URL check that preceded it, which skip pr…",
+    "summary": "Latte 3.0.1 before 3.0.29 and 3.1.0 before 3.1.12 contains a cross-site scripting vulnerability in Passes::checkUrlsPass() and the automatic URL check that preceded it, which skip printed values in URL attributes such as href, src and action when the attribute is composed of several parts. In 3.1.x any attribute containing more than a single print is unchecked, such as href=\"{$url}#reviews\", while in 3.0.x only values that are not at the very beginning of the attribute are unchecked, such as href=\" {$url}\". Attackers who control a URL rendered by such a template can supply a javascript: addre…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161858",
+    "published": "2026-12-29T13:18:13.447Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161946": {
+    "id": "CVE-2026-161946",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161946: bepasty 0.6.0 before 1.3.0 contains a stored cross-site scripting vulnerability in the display view for text/x-bepasty-redirect items that fails to restrict redirect target schemes.…",
+    "summary": "bepasty 0.6.0 before 1.3.0 contains a stored cross-site scripting vulnerability in the display view for text/x-bepasty-redirect items that fails to restrict redirect target schemes. Users with create permission can upload a redirect item targeting a javascript: URL, executing script in the bepasty origin with the victim's session when clicked.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161946",
+    "published": "2026-12-29T16:20:24.043Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161966": {
+    "id": "CVE-2026-161966",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161966: node-tar is a tar archive manipulation library for Node.js. From 8.2.0 until 8.2.2, extract() and extractSync() on Windows can open a file entry through a symbolic link whose target…",
+    "summary": "node-tar is a tar archive manipulation library for Node.js. From 8.2.0 until 8.2.2, extract() and extractSync() on Windows can open a file entry through a symbolic link whose target does not yet exist because newFileFlags in src/write-flag.ts uses O_EXCL before lstat. Windows follows the link and creates its target, allowing an archive or a preexisting link in the extraction directory to place content at an unintended path without a warning. Files of at least 512 KiB and links whose targets already exist are not affected by this mechanism. This issue is fixed in version 8.2.2.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161966",
+    "published": "2026-12-29T17:19:42.647Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.5,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161970": {
+    "id": "CVE-2026-161970",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161970: node-tar is a tar archive manipulation library for Node.js. Prior to 8.2.1, PackBase.#finish() in src/pack.ts decodes the private-use colon through winchars.decode() after stripAbsol…",
+    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.2.1, PackBase.#finish() in src/pack.ts decodes the private-use colon through winchars.decode() after stripAbsolutePath() validates a source path when configured with platform: 'win32'. A top-level filename beginning with a drive letter and U+F03A therefore passes validation and is later emitted as a drive-relative or absolute Windows path by create(), createSync(), replace(), update(), or Pack without the expected warning. This issue is fixed in version 8.2.1.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161970",
+    "published": "2026-12-29T17:19:43.143Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.5,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-161993": {
+    "id": "CVE-2026-161993",
+    "kind": "vulnerability",
+    "title": "CVE-2026-161993: node-tar is a tar archive manipulation library for Node.js. From 4.4.18 until 5.0.0, from 5.0.10 until 6.0.0, and from 6.1.9 until 8.0.0, extraction with preservePaths unset of an ar…",
+    "summary": "node-tar is a tar archive manipulation library for Node.js. From 4.4.18 until 5.0.0, from 5.0.10 until 6.0.0, and from 6.1.9 until 8.0.0, extraction with preservePaths unset of an archive entry whose path contains many repeated c: roots causes stripAbsolutePath() to call win32.parse() on the whole remaining path for every short root removed. The resulting quadratic work can consume seconds of synchronous CPU for a comparatively small path and block the extracting process. This issue is fixed in version 8.0.0.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161993",
+    "published": "2026-12-29T18:19:21.707Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.8,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162009": {
+    "id": "CVE-2026-162009",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162009: node-tar is a tar archive manipulation library for Node.js. From 8.0.0 until 8.1.9, extract() and extractSync() in src/unpack.ts use #stripAbsolutePath to split symbolic-link targets…",
+    "summary": "node-tar is a tar archive manipulation library for Node.js. From 8.0.0 until 8.1.9, extract() and extractSync() in src/unpack.ts use #stripAbsolutePath to split symbolic-link targets on backslashes while the POSIX file system treats a segment such as .. as one filename. The containment checks therefore model a following parent traversal as safe even though the raw link resolves outside the extraction directory, allowing an attacker-supplied archive to plant a symbolic link to an arbitrary readable path. The link does not directly write outside the extraction directory, but a later reader of t…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162009",
+    "published": "2026-12-29T18:19:22.590Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.7,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162021": {
+    "id": "CVE-2026-162021",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162021: node-tar is a tar archive manipulation library for Node.js. Prior to 8.1.6, decNumber in src/header.ts reads the eight-byte checksum field as twelve bytes, so eight octal digits with…",
+    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.1.6, decNumber in src/header.ts reads the eight-byte checksum field as twelve bytes, so eight octal digits with no terminator can consume a numeric type byte and fail validation. After the failure, the parser treats the declared entry body as additional headers, exposing entries that bsdtar, GNU tar, and Python tarfile do not show for the same archive. This issue is fixed in version 8.1.6.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162021",
+    "published": "2026-12-29T18:19:22.890Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162048": {
+    "id": "CVE-2026-162048",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162048: node-tar is a tar archive manipulation library for Node.js. From 8.0.0 until 8.1.5, codecStream in src/server/codecs.ts can receive a zlib data event in its 'data' handler after an i…",
+    "summary": "node-tar is a tar archive manipulation library for Node.js. From 8.0.0 until 8.1.5, codecStream in src/server/codecs.ts can receive a zlib data event in its 'data' handler after an input error has closed the output controller and destroyed the zlib stream. The handler calls enqueue() without checking the done state, causing ERR_INVALID_STATE to escape the extract() promise and terminate a service processing a truncated gzip archive. This issue is fixed in version 8.1.5.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162048",
+    "published": "2026-12-29T18:19:23.053Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162063": {
+    "id": "CVE-2026-162063",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162063: UnoPim 3.0.0 before 3.1.5 contains a stored cross-site scripting vulnerability that allows authenticated users to inject Vue template expressions through category names. Attackers wi…",
+    "summary": "UnoPim 3.0.0 before 3.1.5 contains a stored cross-site scripting vulnerability that allows authenticated users to inject Vue template expressions through category names. Attackers with category create or import permission can store malicious names rendered without v-pre in overview.blade.php and form.blade.php, executing JavaScript in administrators' sessions.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162063",
+    "published": "2026-12-29T19:25:53.023Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162082": {
+    "id": "CVE-2026-162082",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162082: gh-dash through 4.28.1 contains an OS command injection vulnerability in runCustomIssueCommand() and runCustomCommand() that renders issue titles unescaped into shell commands. Attac…",
+    "summary": "gh-dash through 4.28.1 contains an OS command injection vulnerability in runCustomIssueCommand() and runCustomCommand() that renders issue titles unescaped into shell commands. Attackers can open issues with shell metacharacters in titles to execute commands with a user's privileges when that user triggers an IssueTitle-referencing keybinding.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162082",
+    "published": "2026-12-29T19:25:57.760Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "runc"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162092": {
+    "id": "CVE-2026-162092",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162092: node-tar is a tar archive manipulation library for Node.js. From 8.0.0 until 8.1.4, ReadEntry.arrayBuffer() and ReadEntry.bytes() in src/read-entry.ts can return the backing ArrayBuf…",
+    "summary": "node-tar is a tar archive manipulation library for Node.js. From 8.0.0 until 8.1.4, ReadEntry.arrayBuffer() and ReadEntry.bytes() in src/read-entry.ts can return the backing ArrayBuffer of a Buffer-backed input chunk instead of a copy of the entry body because concat() in src/concat.ts uses Buffer.prototype.slice() for a single part. Applications that expose or store the returned value can disclose unrelated data from the Node.js Buffer pool or a decompressor output buffer, including other users' content, tokens, or keys. This issue is fixed in version 8.1.4.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162092",
+    "published": "2026-12-29T18:19:23.340Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.1,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162093": {
+    "id": "CVE-2026-162093",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162093: node-tar is a tar archive manipulation library for Node.js. From 7.0.0 until 8.1.4, Header.encode() calls splitPrefix() for attacker-controlled archive paths, and splitPrefix() repea…",
+    "summary": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 until 8.1.4, Header.encode() calls splitPrefix() for attacker-controlled archive paths, and splitPrefix() repeatedly normalizes and measures a growing path while moving one component per iteration. Repacking an untrusted archive through delete(), deleteSync(), create(), or createSync() with an @archive operand can therefore block the process with quadratic CPU work from a comparatively small deeply nested path. This issue is fixed in version 8.1.4.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162093",
+    "published": "2026-12-29T18:19:23.563Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.8,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162094": {
+    "id": "CVE-2026-162094",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162094: node-tar is a tar archive manipulation library for Node.js. Prior to 8.1.3, parseKVLine in src/pax.ts does not reject leading whitespace before a PAX record key, so a key such as spa…",
+    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.1.3, parseKVLine in src/pax.ts does not reject leading whitespace before a PAX record key, so a key such as space-path is ignored by node-tar while GNU tar applies it. In a pipeline that reviews an archive with node-tar and extracts it with GNU tar, the two tools can use different entry names without an error. This issue is fixed in version 8.1.3.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162094",
+    "published": "2026-12-29T18:19:23.700Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162095": {
+    "id": "CVE-2026-162095",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162095: node-tar is a tar archive manipulation library for Node.js. Prior to 8.1.1, the parser in src/parser.ts ignores the isextended marker and continuation blocks of an old-GNU sparse ent…",
+    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.1.1, the parser in src/parser.ts ignores the isextended marker and continuation blocks of an old-GNU sparse entry with typeflag S. It consequently begins reading stored data one or more 512-byte blocks too early and can expose a valid tar header embedded in that data as an additional entry that GNU tar and Python tarfile do not show. This issue is fixed in version 8.1.1.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162095",
+    "published": "2026-12-29T18:19:23.837Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162097": {
+    "id": "CVE-2026-162097",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162097: node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.5, src/header.ts joins the ustar prefix field to an entry name only when the magic and version bytes exactly…",
+    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.5, src/header.ts joins the ustar prefix field to an entry name only when the magic and version bytes exactly match ustar followed by version 00. Headers using two NUL version bytes are accepted by GNU tar and Python tarfile with their prefix intact, while node-tar silently emits only the short name, allowing a scanner and extractor to disagree about a path or traversal. This issue is fixed in version 8.0.5.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162097",
+    "published": "2026-12-29T19:25:58.520Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.7,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162099": {
+    "id": "CVE-2026-162099",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162099: node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.5, GNU L and K entries followed by a PAX header for the same field are handled in src/parser.ts by ex.path ??…",
+    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.5, GNU L and K entries followed by a PAX header for the same field are handled in src/parser.ts by ex.path ??= longPath, with the PAX linkpath or path value winning. Python tarfile instead uses the GNU-long value, so a node-tar or GNU-based scanner can approve a benign path or symbolic-link target while a Python extractor processes a different path or traversing target. This issue is fixed in version 8.0.5.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162099",
+    "published": "2026-12-29T19:25:58.990Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.7,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162100": {
+    "id": "CVE-2026-162100",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162100: node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.5, src/header.ts accepts a ustar header with regular-file typeflag 0, a trailing slash, and a nonzero native…",
+    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.5, src/header.ts accepts a ustar header with regular-file typeflag 0, a trailing slash, and a nonzero native size field, then reclassifies it as a directory and sets its size to zero. src/parser.ts then treats the declared body blocks as subsequent headers, allowing node-tar or npm to extract files that GNU tar and Python tarfile treat as carrier content and do not list separately. This issue is fixed in version 8.0.5.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162100",
+    "published": "2026-12-29T19:25:59.187Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes",
+      "python-ml-agents"
+    ],
+    "terms": [
+      "Node.js",
+      "npm"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.7,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162101": {
+    "id": "CVE-2026-162101",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162101: node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.4, src/parser.ts silently skips a PAX extended header or GNU metadata entry larger than maxMetaEntrySize and…",
+    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.4, src/parser.ts silently skips a PAX extended header or GNU metadata entry larger than maxMetaEntrySize and then processes the next entry using only its ustar fields. When the skipped PAX header supplies a different size, bytes treated as file content by GNU tar and Python tarfile are parsed and extracted as additional entries by node-tar, allowing reviewed package files to be replaced by hidden content. This issue is fixed in version 8.0.4.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162101",
+    "published": "2026-12-29T19:25:59.457Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.7,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162102": {
+    "id": "CVE-2026-162102",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162102: node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.3, checks in src/parser.ts that refuse a header for linkpath forbidden or linkpath required return before set…",
+    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.3, checks in src/parser.ts that refuse a header for linkpath forbidden or linkpath required return before setting the body-skip length and before clearing pending PAX fields or GNU long-name fields. The parser can consequently read the refused entry body as new headers and apply its metadata to a later entry, causing node-tar to extract files or content under paths that GNU tar, bsdtar, and Python tarfile do not show for the same archive. This issue is fixed in version 8.0.3.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162102",
+    "published": "2026-12-29T19:25:59.640Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162103": {
+    "id": "CVE-2026-162103",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162103: HTML Minifier is an HTML minifier written in JavaScript. Prior to 5.6.4, HTML Minifier could create template delimiters from escaped untrusted text by decoding character references o…",
+    "summary": "HTML Minifier is an HTML minifier written in JavaScript. Prior to 5.6.4, HTML Minifier could create template delimiters from escaped untrusted text by decoding character references or CSS or JavaScript escapes, or by joining previously separate text during minification. This requires an affected minification option or preset, except that viewport meta content can be affected under default options, and requires a template engine to process the minified output. Depending on the engine, it could interpret the resulting text as template code, allowing server-side code execution, access to templat…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162103",
+    "published": "2026-12-29T19:25:59.797Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.1,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162106": {
+    "id": "CVE-2026-162106",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162106: HTML Minifier is an HTML minifier written in JavaScript. From 1.0.0 until 5.6.2, the default ignoreCustomFragments patterns can match template delimiters or htmlmin:ignore markers wi…",
+    "summary": "HTML Minifier is an HTML minifier written in JavaScript. From 1.0.0 until 5.6.2, the default ignoreCustomFragments patterns can match template delimiters or htmlmin:ignore markers within one attacker-controlled value or across separate values and the markup between them. Placeholder substitution before parsing can then drop real markup between matched fragments, and restoring the fragments can turn previously inert text into live markup and script. Affected sites minify rendered pages containing attacker-controlled values, and a victim triggers the impact by opening the page. This issue is fi…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162106",
+    "published": "2026-12-29T19:26:00.413Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162107": {
+    "id": "CVE-2026-162107",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162107: HTML Minifier is an HTML minifier written in JavaScript. Prior to 5.6.1, the minifiers can interpret malformed end tags, unusual tag names, tags split by htmlmin:ignore comments, rem…",
+    "summary": "HTML Minifier is an HTML minifier written in JavaScript. Prior to 5.6.1, the minifiers can interpret malformed end tags, unusual tag names, tags split by htmlmin:ignore comments, removed markup after a literal less-than sign, and unclosed or unparsable tags differently from browsers. Minification can therefore turn text that browsers treat as inert tag, comment, or attribute content into executable markup. Default options affect several cases, while removed-markup and unclosed-input cases require continueOnParseError and related transformation options. Applications that minify untrusted HTML…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162107",
+    "published": "2026-12-29T19:26:00.630Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162110": {
+    "id": "CVE-2026-162110",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162110: HTML Minifier is a highly effective, configurable, and well-tested web page minifier. Prior to 5.6.1, HTML Minifier uses regular expressions and processing steps whose running time g…",
+    "summary": "HTML Minifier is a highly effective, configurable, and well-tested web page minifier. Prior to 5.6.1, HTML Minifier uses regular expressions and processing steps whose running time grows quadratically with the length of crafted input. With default options, affected inputs include long whitespace runs in srcset attributes, style values, comments, and script type values, digits in viewport meta content, and commas in srcset values. Other affected inputs require specific options: no-break spaces and deeply nested elements with whitespace before end tags with collapseWhitespace, line breaks in sc…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162110",
+    "published": "2026-12-29T20:19:20.680Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162115": {
+    "id": "CVE-2026-162115",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162115: HTML Minifier is an HTML minifier written in JavaScript. From 5.0.0 until 5.5.1, minifyCSS can decode CSS escapes in strings and URL values and write a literal closing style tag into…",
+    "summary": "HTML Minifier is an HTML minifier written in JavaScript. From 5.0.0 until 5.5.1, minifyCSS can decode CSS escapes in strings and URL values and write a literal closing style tag into a style element without re-escaping it. Browsers end the raw-text style element at that sequence, so following attacker-controlled text becomes live markup; inline SVG and CDATA transformations provide related paths to the same boundary failure. Exploitation requires untrusted values in CSS-escaped style content and minifyCSS, including the comprehensive preset or CLI zero mode. This issue is fixed in HTML Minifi…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162115",
+    "published": "2026-12-29T20:19:21.470Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.7,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162116": {
+    "id": "CVE-2026-162116",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162116: Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. From 6.0.0-0 until 6.13.15, 7.8.17, 8.24.14, and 9.13.5, applications that pass untrusted…",
+    "summary": "Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. From 6.0.0-0 until 6.13.15, 7.8.17, 8.24.14, and 9.13.5, applications that pass untrusted objects as query or aggregate options, for example through Model.find() or Model.aggregate(), are vulnerable because the options reach Query.prototype.setOptions(), Query.prototype.tailable(), or Aggregate.prototype.option() and an own __proto__ key can replace the prototype of a copied options object. Mongoose subsequently reads inherited values as options, allowing application filtering based on deletion or own-…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162116",
+    "published": "2026-12-29T20:19:21.633Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "MongoDB"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.8,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162117": {
+    "id": "CVE-2026-162117",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162117: UAParser.js is a JavaScript library to detect browsers, operating systems, CPUs, and devices from user-agent data. From 0.1.0 until 0.7.42, 1.0.42, and 2.0.11 in ua-parser-js, and fr…",
+    "summary": "UAParser.js is a JavaScript library to detect browsers, operating systems, CPUs, and devices from user-agent data. From 0.1.0 until 0.7.42, 1.0.42, and 2.0.11 in ua-parser-js, and from 2.0.0 until 2.0.11 in the @ua-parser-js/pro-personal, @ua-parser-js/pro-business, and @ua-parser-js/pro-enterprise packages, the regular expressions used for Naver InApp browser and Archos device detection can exhibit polynomial backtracking on crafted User-Agent strings. Server-side parsing can keep a worker busy for an extended period and reduce service availability. Browser-side use only allows an attacker t…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162117",
+    "published": "2026-12-29T20:19:21.877Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162119": {
+    "id": "CVE-2026-162119",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162119: Vite+ is a unified toolchain and entry point for web development. From 0.2.2 until 1.11.1, detectPackageMetadata() in packages/cli/src/utils/package.ts searched the project directory…",
+    "summary": "Vite+ is a unified toolchain and entry point for web development. From 0.2.2 until 1.11.1, detectPackageMetadata() in packages/cli/src/utils/package.ts searched the project directory and its ancestors for .pnp.cjs when Node package resolution failed, then loaded the discovered file through createRequire() before verifying that the project used Yarn Plug'n'Play or that the file belonged to the repository. An attacker-controlled repository could therefore execute arbitrary JavaScript without installing dependencies when a developer ran vp migrate or a project-local vp --version, including when…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162119",
+    "published": "2026-12-29T21:18:45.330Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.8,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162146": {
+    "id": "CVE-2026-162146",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162146: Needle before 2.9.2, 3.0.0 before 3.5.3, and 4.0.0 before 4.0.1 contains an uncaught exception in send_request() in lib/needle.js when decompressed text exceeds Node.js maximum strin…",
+    "summary": "Needle before 2.9.2, 3.0.0 before 3.5.3, and 4.0.0 before 4.0.1 contains an uncaught exception in send_request() in lib/needle.js when decompressed text exceeds Node.js maximum string length. Attackers controlling a requested server can return a small brotli-compressed response that expands past this limit, crashing the Node.js process under default options.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162146",
+    "published": "2026-12-29T22:19:32.877Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162147": {
+    "id": "CVE-2026-162147",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162147: Needle before 2.9.2, 3.0.0 before 3.5.3, and 4.0.0 before 4.0.1 contains an uncaught exception in the send_request() response handler in lib/needle.js. Malicious servers can return r…",
+    "summary": "Needle before 2.9.2, 3.0.0 before 3.5.3, and 4.0.0 before 4.0.1 contains an uncaught exception in the send_request() response handler in lib/needle.js. Malicious servers can return redirects with invalid Location headers, https redirects with custom http.Agent, or crafted 401 Digest challenges to crash the Node.js process.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162147",
+    "published": "2026-12-29T22:19:33.043Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162149": {
+    "id": "CVE-2026-162149",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162149: adm-zip 0.5.15 before 0.6.2 contains an inefficient algorithmic complexity vulnerability in makeTemporaryFolders() in zipFile.js that costs quadratic time and memory per entry name d…",
+    "summary": "adm-zip 0.5.15 before 0.6.2 contains an inefficient algorithmic complexity vulnerability in makeTemporaryFolders() in zipFile.js that costs quadratic time and memory per entry name depth. Attackers can supply a crafted 64 KB archive with an entry name of tens of thousands of segments to block the Node.js event loop and consume gigabytes of memory.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162149",
+    "published": "2026-12-29T22:19:33.407Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162156": {
+    "id": "CVE-2026-162156",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162156: django-helpdesk before 2.6.3 contains a stored cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts through the unescaped submitter_email field…",
+    "summary": "django-helpdesk before 2.6.3 contains a stored cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts through the unescaped submitter_email field rendered in the staff ticket list. Attackers can submit a ticket via the public submission form or email using a quoted local part containing HTML, executing JavaScript in sessions of staff viewing the list.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162156",
+    "published": "2026-12-29T22:19:35.137Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162162": {
+    "id": "CVE-2026-162162",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162162: Meteor before 3.4.4, 3.5 before 3.5.5, and 3.6 before 3.6.1 contains an information disclosure vulnerability caused by divergent selector evaluation between MongoDB and Minimongo in…",
+    "summary": "Meteor before 3.4.4, 3.5 before 3.5.5, and 3.6 before 3.6.1 contains an information disclosure vulnerability caused by divergent selector evaluation between MongoDB and Minimongo in oplog and Change Streams observers. Subscribers to publications using selectors like negated $elemMatch, $type, collations, or PCRE-only regex can receive projected fields of excluded documents once they are inserted or updated.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162162",
+    "published": "2026-12-29T22:19:36.287Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "MongoDB"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162164": {
+    "id": "CVE-2026-162164",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162164: Meteor before 3.4.4 and 3.5 before 3.5.5 contains a NoSQL injection vulnerability in the accounts-passwordless requestLoginTokenForUser DDP method that allows unauthenticated attacke…",
+    "summary": "Meteor before 3.4.4 and 3.5 before 3.5.5 contains a NoSQL injection vulnerability in the accounts-passwordless requestLoginTokenForUser DDP method that allows unauthenticated attackers to inject MongoDB queries via an object-valued selector.id. Attackers can submit $expr predicates over private account fields and use differing 500 and 403 error responses as a Boolean oracle to recover password-reset tokens and TOTP secrets for account takeover.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162164",
+    "published": "2026-12-29T22:19:36.697Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "MongoDB"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.3,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162186": {
+    "id": "CVE-2026-162186",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162186: OpenTelemetry-Go is the Go implementation of OpenTelemetry. Prior to 1.48.0, the shared OTLP retry loop generated from internal/shared/otlp/retry/retry.go.tmpl can overflow when addi…",
+    "summary": "OpenTelemetry-Go is the Go implementation of OpenTelemetry. Prior to 1.48.0, the shared OTLP retry loop generated from internal/shared/otlp/retry/retry.go.tmpl can overflow when adding an elapsed duration to a collector-supplied throttle delay while enforcing RetryConfig.MaxElapsedTime. A retryable HTTP response with an oversized parseable Retry-After value, a sufficiently distant HTTP date, or an equivalent gRPC RetryInfo.RetryDelay value can saturate the duration to math.MaxInt64, make the addition wrap negative, and bypass the retry-budget rejection. In a synchronous trace exporter configu…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162186",
+    "published": "2026-12-29T21:18:46.200Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "observability"
+    ],
+    "terms": [
+      "OpenTelemetry"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162188": {
+    "id": "CVE-2026-162188",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162188: OpenTelemetry-Go is the Go implementation of OpenTelemetry. Prior to stable exporter version 1.48.0 and log exporter version 0.24.0, OTLP trace, metric, and log conversion code can p…",
+    "summary": "OpenTelemetry-Go is the Go implementation of OpenTelemetry. Prior to stable exporter version 1.48.0 and log exporter version 0.24.0, OTLP trace, metric, and log conversion code can place invalid UTF-8 strings into protobuf string fields without normalization. In a network-facing trace configuration, unauthenticated request metadata such as User-Agent can supply malformed bytes through OpenTelemetry HTTP instrumentation, and the trace converter writes the value to AnyValue.StringValue before proto.Marshal validates it. Corresponding raw-string conversions expose the same serialization mechanis…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162188",
+    "published": "2026-12-29T21:18:46.353Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "observability"
+    ],
+    "terms": [
+      "OpenTelemetry"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162195": {
+    "id": "CVE-2026-162195",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162195: OpenTelemetry-Go is the Go implementation of OpenTelemetry. From 0.34.0 until 1.48.0, malformed OTEL_EXPORTER_OTLP_HEADERS or signal-specific OTEL_EXPORTER_OTLP_LOGS_HEADERS, OTEL_EX…",
+    "summary": "OpenTelemetry-Go is the Go implementation of OpenTelemetry. From 0.34.0 until 1.48.0, malformed OTEL_EXPORTER_OTLP_HEADERS or signal-specific OTEL_EXPORTER_OTLP_LOGS_HEADERS, OTEL_EXPORTER_OTLP_METRICS_HEADERS, and OTEL_EXPORTER_OTLP_TRACES_HEADERS settings can expose credential values through exporter configuration errors. The otlploggrpc and otlploghttp exporters can include the entire raw header setting, while the metric and trace exporters can include the malformed fragment, and the default OpenTelemetry error handler writes the error to stderr. Exploitation requires a malformed credentia…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162195",
+    "published": "2026-12-29T21:18:46.683Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "observability"
+    ],
+    "terms": [
+      "OpenTelemetry"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.7,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162207": {
+    "id": "CVE-2026-162207",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162207: minimatch is a minimal matching utility for converting glob expressions into JavaScript RegExp objects. From 11.0.0 until 11.0.25, Minimatch.mergeRows() in src/index.ts can repeatedl…",
+    "summary": "minimatch is a minimal matching utility for converting glob expressions into JavaScript RegExp objects. From 11.0.0 until 11.0.25, Minimatch.mergeRows() in src/index.ts can repeatedly recompute the complete prefix and suffix key matrix through Minimatch.#mergeKeys() after row merges while compiling a crafted untrusted glob pattern under default options optimizationLevel: 1 and noext: false. Patterns with many disjoint merge opportunities and unmergeable branches cause superlinear synchronous compilation work, which can block the Node.js event loop, and the top-level minimatch() cache behavior…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162207",
+    "published": "2026-12-29T21:18:46.823Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java",
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162208": {
+    "id": "CVE-2026-162208",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162208: minimatch is a minimal matching utility for converting glob expressions into JavaScript RegExp objects. From minimatch 11.0.0 until 11.0.23 and @isaacs/nonrecursive-glob-match 1.0.1…",
+    "summary": "minimatch is a minimal matching utility for converting glob expressions into JavaScript RegExp objects. From minimatch 11.0.0 until 11.0.23 and @isaacs/nonrecursive-glob-match 1.0.1 until 1.1.11, the Matcher.testUnchecked() path reaches Dfa.next(), which can store a previously unseen Unicode character transition after Dfa.#intern() has returned an existing destination state without enforcing the DFA resource budget. Applications that reuse affected fixed trusted patterns while matching attacker-controlled strings can therefore build a persistent transition map across calls without triggering…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162208",
+    "published": "2026-12-29T22:19:37.647Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java",
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162209": {
+    "id": "CVE-2026-162209",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162209: minimatch is a minimal matching utility for converting glob expressions into JavaScript RegExp objects. From 11.0.8 until 11.0.14, cacheWeight() in src/index.ts measures the pattern…",
+    "summary": "minimatch is a minimal matching utility for converting glob expressions into JavaScript RegExp objects. From 11.0.8 until 11.0.14, cacheWeight() in src/index.ts measures the pattern and globSet rows but omits the much larger globParts and matcher state that firstPhasePreProcess() can create for patterns compiled with optimizationLevel: 2. Distinct attacker-controlled patterns containing repeated globstar and parent-directory pairs can therefore expand into thousands of rows while retaining a small cache weight, allowing the module-global matcher cache and per-object globstar state to consume…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162209",
+    "published": "2026-12-29T22:19:37.817Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java",
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162211": {
+    "id": "CVE-2026-162211",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162211: minimatch is a minimal matching utility for converting glob expressions into JavaScript RegExp objects. From 11.0.3 until 11.0.12, optionsKey() uses JSON.stringify() for some non-def…",
+    "summary": "minimatch is a minimal matching utility for converting glob expressions into JavaScript RegExp objects. From 11.0.3 until 11.0.12, optionsKey() uses JSON.stringify() for some non-default options, causing null, NaN, Infinity, and negative Infinity to receive the same process-global cache key even though maxGlobstarRecursion and braceExpandMax interpret those values differently. An attacker must reach a call that builds options from attacker-influenced JSON and supplies Infinity or negative Infinity for maxGlobstarRecursion or braceExpandMax, caching a matcher for a trusted pattern with differe…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162211",
+    "published": "2026-12-29T22:19:38.010Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162249": {
+    "id": "CVE-2026-162249",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162249: minimatch is a minimal matching utility for converting glob expressions into JavaScript RegExp objects. From 11.0.6 until 11.0.11, minimatch.defaults() uses Object.assign() to merge…",
+    "summary": "minimatch is a minimal matching utility for converting glob expressions into JavaScript RegExp objects. From 11.0.6 until 11.0.11, minimatch.defaults() uses Object.assign() to merge attacker-controlled JSON containing an own __proto__ key into an options object whose prototype supplies inherited matcher options. optionsKey() can select a JSON key for the process-global matcher cache that omits those inherited values while copyOptions() passes them to the compiled matcher, allowing a later independent call using the same pattern and own option values to receive a matcher with different behavio…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162249",
+    "published": "2026-12-29T22:19:38.217Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162250": {
+    "id": "CVE-2026-162250",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162250: ws is an open source WebSocket client and server for Node.js. From 2.0.0 until 5.2.10, 6.2.9, 7.5.16, and 8.23.4, ws with permessage-deflate enabled allows a remote peer to send a co…",
+    "summary": "ws is an open source WebSocket client and server for Node.js. From 2.0.0 until 5.2.10, 6.2.9, 7.5.16, and 8.23.4, ws with permessage-deflate enabled allows a remote peer to send a compact compressed frame whose zlib inflation continues after maxPayload is exceeded. The continued inflation can perform gigabytes of work per frame, occupy shared decompression concurrency slots, starve other connections, and deny service to the process. This issue is fixed in versions 5.2.10, 6.2.9, 7.5.16, and 8.23.4.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162250",
+    "published": "2026-12-29T22:19:38.383Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162251": {
+    "id": "CVE-2026-162251",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162251: ws is an open source WebSocket client and server for Node.js. From 2.0.0 until 5.2.10, 6.2.9, 7.5.16, and 8.23.4, a remote WebSocket peer can cause ws to process a large number of ti…",
+    "summary": "ws is an open source WebSocket client and server for Node.js. From 2.0.0 until 5.2.10, 6.2.9, 7.5.16, and 8.23.4, a remote WebSocket peer can cause ws to process a large number of tiny buffered chunks with quadratic time complexity because the frame receiver repeatedly removes the first queue element with Array.prototype.shift(). TLS makes the attack practical because decrypted records are surfaced as separate chunks regardless of TCP coalescing, while exploitation over plain TCP is described as impractical. The resulting processing can block the receiving process's event loop for multiple se…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162251",
+    "published": "2026-12-29T22:19:38.560Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162252": {
+    "id": "CVE-2026-162252",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162252: ws is an open source WebSocket client and server for Node.js. From 5.0.0 until 5.2.9, 6.2.8, 7.5.15, and 8.23.2, a remote peer can send properly timed WebSocket frames that trigger a…",
+    "summary": "ws is an open source WebSocket client and server for Node.js. From 5.0.0 until 5.2.9, 6.2.8, 7.5.15, and 8.23.2, a remote peer can send properly timed WebSocket frames that trigger an uncaught TypeError. The advisory demonstrates one trigger sequence using a compressed frame followed by invalid UTF-8 and additional bytes. The resulting exception can crash the peer's process and cause a denial of service. In vulnerable releases outside 8.17.0 through 8.23.1, disabling permessage-deflate prevents the issue, but affected releases from 8.17.0 through 8.23.1 can remain reachable with the extension…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162252",
+    "published": "2026-12-29T22:19:38.763Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162253": {
+    "id": "CVE-2026-162253",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162253: ws is an open source WebSocket client and server for Node.js. Prior to 5.2.9, 6.2.8, 7.5.15, and 8.23.2, a remote peer can send an incomplete fragmented WebSocket message that causes…",
+    "summary": "ws is an open source WebSocket client and server for Node.js. Prior to 5.2.9, 6.2.8, 7.5.15, and 8.23.2, a remote peer can send an incomplete fragmented WebSocket message that causes each small non-final fragment to retain a much larger backing buffer. Only the fragment bytes count toward maxPayload, so many large buffers can remain alive until the message completes or memory is exhausted, denying service to the process. This issue is fixed in versions 5.2.9, 6.2.8, 7.5.15, and 8.23.2.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162253",
+    "published": "2026-12-29T22:19:38.950Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162278": {
+    "id": "CVE-2026-162278",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162278: js-yaml is a JavaScript YAML parser and dumper. From 3.0.0 until 3.15.3 and 4.3.3, storeMappingPair() applies String(keyNode) to complex sequence mapping keys without bounding the nu…",
+    "summary": "js-yaml is a JavaScript YAML parser and dumper. From 3.0.0 until 3.15.3 and 4.3.3, storeMappingPair() applies String(keyNode) to complex sequence mapping keys without bounding the number or total length of flat array elements. A crafted YAML document can use repeated alias references to a large scalar in multiple sequence keys, causing quadratic string-join work and retaining very large property names while bypassing the existing nested-array and duplicate-key checks. Services that parse attacker-controlled YAML with safeLoad() in version 3 or load() in version 4 can trigger V8 heap exhaustio…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162278",
+    "published": "2026-12-29T22:19:39.713Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162284": {
+    "id": "CVE-2026-162284",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162284: Serialize JavaScript serializes JavaScript values to a superset of JSON that includes regular expressions and functions. From 7.0.1 until 7.1.6, escapeFunctionBody() in index.js on t…",
+    "summary": "Serialize JavaScript serializes JavaScript values to a superset of JSON that includes regular expressions and functions. From 7.0.1 until 7.1.6, escapeFunctionBody() in index.js on the default escaping path does not neutralize an HTML comment opener followed by a script start tag in serialized function source. When the output is embedded in an HTML script element without additional output escaping, this sequence can put the HTML tokenizer into script-data double-escaped state, causing the consumer's closing script tag to be treated as text. The remainder of the page can be swallowed into the…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162284",
+    "published": "2026-12-29T22:19:40.183Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.4,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162287": {
+    "id": "CVE-2026-162287",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162287: Serialize JavaScript serializes JavaScript values to a superset of JSON that includes regular expressions and functions. From 7.1.4 until 7.1.6, IS_PURE_FUNCTION and IS_ARROW_FUNCTIO…",
+    "summary": "Serialize JavaScript serializes JavaScript values to a superset of JSON that includes regular expressions and functions. From 7.1.4 until 7.1.6, IS_PURE_FUNCTION and IS_ARROW_FUNCTION in index.js use an ambiguous repeated block-comment alternative while classifying function source. An attacker who can influence serialized function source can place many adjacent comments after an async prefix and force exponential regular-expression backtracking when the overall match fails. The processing occurs for every serialized function, including when unsafe: true is set, and can block the Node.js event…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162287",
+    "published": "2026-12-29T22:19:40.357Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java",
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162292": {
+    "id": "CVE-2026-162292",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162292: Serialize JavaScript serializes JavaScript values to a superset of JSON that includes regular expressions and functions. Prior to 7.1.6, serialize() emits an own __proto__ data prope…",
+    "summary": "Serialize JavaScript serializes JavaScript values to a superset of JSON that includes regular expressions and functions. Prior to 7.1.6, serialize() emits an own __proto__ data property with non-computed object-literal syntax. When the output is evaluated or embedded in a script element, JavaScript interprets that property as a prototype setter instead of creating the original own property. An attacker-controlled __proto__ value can therefore add inherited properties to the revived object, alter operations such as string conversion, or remove expected Object.prototype methods, although the gl…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162292",
+    "published": "2026-12-29T22:19:41.220Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.6,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162293": {
+    "id": "CVE-2026-162293",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162293: Serialize JavaScript serializes JavaScript values to a superset of JSON that includes regular expressions and functions. From 7.1.1 until 7.1.6, STRING_OR_COMMENT_REGEXP in escapeFun…",
+    "summary": "Serialize JavaScript serializes JavaScript values to a superset of JSON that includes regular expressions and functions. From 7.1.1 until 7.1.6, STRING_OR_COMMENT_REGEXP in escapeFunctionBody() within index.js ambiguously interprets bracket expressions after a slash while scanning serialized function source. A valid function containing a division expression followed by repeated bracket expressions and no later closing slash can force catastrophic regular-expression backtracking before output is emitted. Applications that serialize attacker-influenced function source with the default safe path…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162293",
+    "published": "2026-12-29T22:19:41.440Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java",
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162294": {
+    "id": "CVE-2026-162294",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162294: Serialize JavaScript serializes JavaScript values to a superset of JSON that includes regular expressions and functions. Prior to 7.1.5, serialize() reads the space, isJSON, unsafe,…",
+    "summary": "Serialize JavaScript serializes JavaScript values to a superset of JSON that includes regular expressions and functions. Prior to 7.1.5, serialize() reads the space, isJSON, unsafe, and ignoreFunction options through the prototype chain. If another vulnerability pollutes Object.prototype, attacker-selected inherited option values can be applied to calls that did not set them. A polluted space value can insert executable syntax into output that is later evaluated, while a polluted unsafe value can disable HTML escaping and permit cross-site scripting when output is embedded in a script element…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162294",
+    "published": "2026-12-29T22:19:41.640Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.1,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162393": {
+    "id": "CVE-2026-162393",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162393: dpkg-www-installer in the Debian dpkg-www package 2.64 through 2.66 passes the Install-host value of an application/dpkg-www-installer file to ssh without preventing it from being re…",
+    "summary": "dpkg-www-installer in the Debian dpkg-www package 2.64 through 2.66 passes the Install-host value of an application/dpkg-www-installer file to ssh without preventing it from being read as an option. A remote attacker can run arbitrary commands as a user who opens such a file, for example by following a link in w3m or lynx, through a host name that starts with -oProxyCommand. The openssh-client package must be installed.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162393",
+    "published": "2026-12-30T09:18:24.093Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSH"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.8,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-162399": {
+    "id": "CVE-2026-162399",
+    "kind": "vulnerability",
+    "title": "CVE-2026-162399: A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters. The agent processes the managed server's INFO…",
+    "summary": "A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters. The agent processes the managed server's INFO response in an unsafe way, allowing a client of the managed server to execute arbitrary commands as root on the cluster node. An attacker needs client access to the managed server with permission to run a small set of database commands; on servers without authentication configured, any client that can reach the server port can exploit this flaw to gain root privileges on the cluster node.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162399",
+    "published": "2026-12-30T10:18:10.000Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "Redis"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.8,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-16995": {
     "id": "CVE-2026-16995",
     "kind": "vulnerability",
@@ -26464,6 +28555,37 @@
     ],
     "affected": []
   },
+  "CVE-2026-61522": {
+    "id": "CVE-2026-61522",
+    "kind": "vulnerability",
+    "title": "CVE-2026-61522: cohere-terrarium through 1.0.1 contains a sandbox escape vulnerability in its Pyodide-based Python sandbox that allows attackers who can submit code for execution to run arbitrary cod…",
+    "summary": "cohere-terrarium through 1.0.1 contains a sandbox escape vulnerability in its Pyodide-based Python sandbox that allows attackers who can submit code for execution to run arbitrary code on the host. The ctypes module is not blocked, so sandboxed code can call ctypes.CDLL(None) to load the main program's symbol table and invoke emscripten_run_script and related functions, which execute arbitrary JavaScript in the host Node.js process. The project is no longer maintained and the repository is archived.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61522",
+    "published": "2026-12-29T21:18:49.303Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java",
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.3,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-61565": {
     "id": "CVE-2026-61565",
     "kind": "vulnerability",
@@ -26621,6 +28743,36 @@
     "incident": false,
     "firstSeen": "2026-12-24T11:21:24.157Z",
     "changedAt": "2026-12-24T11:21:24.157Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-63468": {
+    "id": "CVE-2026-63468",
+    "kind": "vulnerability",
+    "title": "CVE-2026-63468: Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, the /xacml/policies import endpoint allows a realm administrator to select Java classes through the…",
+    "summary": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, the /xacml/policies import endpoint allows a realm administrator to select Java classes through the DataType attribute of AttributeValue elements in an imported XACML policy. XACMLPrivilegeUtils.createDefaultObject() invokes Class.forName(className).newInstance() before checking the entitlement type, so static initializers and no-argument constructors execute before a later instanceof check can reject the class. The ResourceAttributeUtil resource-attribute path exposes a related sink through the same import. A…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63468",
+    "published": "2026-12-29T23:18:20.830Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 9.1,
+    "severity": "critical",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
     "changes": [
       "new"
     ]
@@ -27044,6 +29196,36 @@
     ],
     "affected": []
   },
+  "CVE-2026-72896": {
+    "id": "CVE-2026-72896",
+    "kind": "vulnerability",
+    "title": "CVE-2026-72896: Issue summary: An application that installs a CCM key before setting the IV length, tag length or L value may have its nonce silently truncated, so that distinct nonces produce identi…",
+    "summary": "Issue summary: An application that installs a CCM key before setting the IV length, tag length or L value may have its nonce silently truncated, so that distinct nonces produce identical ciphertext and tag. Impact summary: An attacker who observes the resulting ciphertexts and knows or guesses one plaintext can recover the other plaintext, because the reused keystream reduces to a two-time pad. Applications that set the CCM parameters before installing the key are not exposed. CWE: CWE-323: Reusing a Nonce, Key Pair in Encryption. Description: The provider CCM implementations for AES, ARIA an…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72896",
+    "published": "2026-12-29T20:19:22.953Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-73521": {
     "id": "CVE-2026-73521",
     "kind": "vulnerability",
@@ -27073,6 +29255,66 @@
       "new"
     ],
     "affected": []
+  },
+  "CVE-2026-73684": {
+    "id": "CVE-2026-73684",
+    "kind": "vulnerability",
+    "title": "CVE-2026-73684: Xorcom CompletePBX before 5.4.1 contains an OS command injection vulnerability in the phonebook click-to-dial feature that allows an authenticated portal user to execute arbitrary com…",
+    "summary": "Xorcom CompletePBX before 5.4.1 contains an OS command injection vulnerability in the phonebook click-to-dial feature that allows an authenticated portal user to execute arbitrary commands as root. The callnumber() handler in the my_phonebook module passes the dialed number from the request unescaped to the ombu-helper dial_number routine, which runs as root through a passwordless sudo rule and builds a shell command from the number when it moves the generated Asterisk call file.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73684",
+    "published": "2026-12-29T17:19:57.170Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "sudo"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-73685": {
+    "id": "CVE-2026-73685",
+    "kind": "vulnerability",
+    "title": "CVE-2026-73685: Xorcom CompletePBX before 5.4.1 contains an OS command injection vulnerability in the System Settings timezone field that allows an authenticated administrator to execute arbitrary co…",
+    "summary": "Xorcom CompletePBX before 5.4.1 contains an OS command injection vulnerability in the System Settings timezone field that allows an authenticated administrator to execute arbitrary commands as root. The system_misc module passes the timezone value from the request to the ombu-helper timedate routine, which runs as root through a passwordless sudo rule and concatenates it unescaped into a timedatectl shell command.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73685",
+    "published": "2026-12-29T17:19:57.363Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "sudo"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.6,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
   },
   "CVE-2026-73690": {
     "id": "CVE-2026-73690",
@@ -27475,6 +29717,36 @@
       "new"
     ],
     "affected": []
+  },
+  "CVE-2026-77921": {
+    "id": "CVE-2026-77921",
+    "kind": "vulnerability",
+    "title": "CVE-2026-77921: Eventyay before commit df104a1 contains a stored cross-site scripting vulnerability in the video landing page that allows users who can create or edit an event to execute arbitrary Ja…",
+    "summary": "Eventyay before commit df104a1 contains a stored cross-site scripting vulnerability in the video landing page that allows users who can create or edit an event to execute arbitrary JavaScript in the browsers of other users. The multidomain view serializes the organizer name and event title into an inline breaks out of the script context. Attackers can set a malicious organizer name or event title that executes when any user, including administrators, opens the event's /video/about page.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77921",
+    "published": "2026-12-29T21:18:50.047Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
   },
   "CVE-2026-78035": {
     "id": "CVE-2026-78035",
@@ -28746,6 +31018,43 @@
       "new"
     ]
   },
+  "GHSA-663w-cv8g-jj2p": {
+    "id": "GHSA-663w-cv8g-jj2p",
+    "kind": "vulnerability",
+    "title": "Bun's bundled brotli decoder has an out-of-bounds write (CVE-2026-111497)",
+    "summary": "### Summary Bun bundles Google's brotli library. CVE-2026-111497 is an out-of-bounds write in the brotli decoder. The brotli project states that it permits remote code execution. Bun 1.4.3 and earlier bundle an affected version of brotli, and they decode brotli data from untrusted sources. Bun 1.4.4 updates brotli to 1.2.1, which contains the fix. This is a bug in the brotli library, not in Bun's own code. Other projects that bundle brotli are affected in the same way. Node.js published fixes on October 21, 2026. ### Details The bug is in the brotli decoder. Affected versions of brotli are 1.…",
+    "url": "https://github.com/advisories/GHSA-663w-cv8g-jj2p",
+    "published": "2026-12-29T23:16:53Z",
+    "sources": [
+      "ghsa"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [],
+    "packages": [
+      "npm:bun"
+    ],
+    "aliases": [],
+    "affected": [
+      {
+        "ecosystem": "npm",
+        "name": "bun",
+        "vulnerable": ">= 1.0.21, < 1.4.4",
+        "patched": "1.4.4"
+      }
+    ],
+    "cvss": null,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
   "GHSA-w2xj-4v44-6rqr": {
     "id": "GHSA-w2xj-4v44-6rqr",
     "kind": "vulnerability",
@@ -29005,6 +31314,36 @@
     "incident": false,
     "firstSeen": "2026-12-23T11:22:05.333Z",
     "changedAt": "2026-12-23T11:22:05.333Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:072b77cfc3292f34": {
+    "id": "news:072b77cfc3292f34",
+    "kind": "incident",
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "published": "2026-12-29T16:00:00.000Z",
+    "sources": [
+      "feed:github-blog-security"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "AI agent"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
     "changes": [
       "new"
     ]
@@ -31563,6 +33902,38 @@
     ],
     "affected": []
   },
+  "news:75d8494a1be59907": {
+    "id": "news:75d8494a1be59907",
+    "kind": "incident",
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "published": "2026-12-29T19:17:32.000Z",
+    "sources": [
+      "feed:bleepingcomputer"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "AI agent"
+    ],
+    "packages": [],
+    "aliases": [
+      "CVE-2026-81735"
+    ],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:7857bee8809e87cc": {
     "id": "news:7857bee8809e87cc",
     "kind": "incident",
@@ -31589,6 +33960,37 @@
     "incident": false,
     "firstSeen": "2026-12-18T10:18:20.296Z",
     "changedAt": "2026-12-18T10:18:20.296Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:788702dfc79be72d": {
+    "id": "news:788702dfc79be72d",
+    "kind": "incident",
+    "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+    "summary": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd . Closing this gap exposed a very different bottleneck. With enough disk performance headroom, etcd is able to sustain very large clusters, while kube-apiserver hits a hard Go garbage collection wall. Updating an object in Kubernetes requires decoding, converting, merging, and encoding the whole object, allocating up to 150× more bytes than the original object size. As a result, even a small…",
+    "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+    "published": "2026-12-29T18:30:00.000Z",
+    "sources": [
+      "feed:kubernetes-blog"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Kubernetes",
+      "etcd"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
     "changes": [
       "new"
     ]
@@ -31962,6 +34364,37 @@
       "new"
     ]
   },
+  "news:853ffc1dcd2f8410": {
+    "id": "news:853ffc1dcd2f8410",
+    "kind": "incident",
+    "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+    "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+    "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+    "published": "2026-12-30T08:22:42.000Z",
+    "sources": [
+      "feed:securityweek"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "AI agent",
+      "npm"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:875c13621de8152d": {
     "id": "news:875c13621de8152d",
     "kind": "incident",
@@ -31988,6 +34421,36 @@
     "incident": false,
     "firstSeen": "2026-12-23T11:22:05.333Z",
     "changedAt": "2026-12-23T11:22:05.333Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:8815ece3eb362ede": {
+    "id": "news:8815ece3eb362ede",
+    "kind": "incident",
+    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+    "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
+    "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+    "published": "2026-12-29T17:58:28.000Z",
+    "sources": [
+      "feed:securityweek"
+    ],
+    "areas": [
+      "other-clouds"
+    ],
+    "terms": [
+      "Google Cloud"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
     "changes": [
       "new"
     ]
@@ -32021,6 +34484,36 @@
       "new"
     ],
     "affected": []
+  },
+  "news:8a0bfed23ded85a0": {
+    "id": "news:8a0bfed23ded85a0",
+    "kind": "incident",
+    "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+    "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+    "published": "2026-12-30T08:14:11.000Z",
+    "sources": [
+      "feed:bleepingcomputer"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "Linux kernel"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
   },
   "news:8a539ea40c2be553": {
     "id": "news:8a539ea40c2be553",
@@ -32765,6 +35258,36 @@
       "kev"
     ],
     "affected": []
+  },
+  "news:ad2b590550e691e7": {
+    "id": "news:ad2b590550e691e7",
+    "kind": "incident",
+    "title": "Citrix says breach exposed customers’ device management credentials",
+    "summary": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.",
+    "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+    "published": "2026-12-29T13:30:00.000Z",
+    "sources": [
+      "feed:therecord"
+    ],
+    "areas": [
+      "perimeter"
+    ],
+    "terms": [
+      "Citrix"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
+    "changes": [
+      "new"
+    ]
   },
   "news:b198949d9d858381": {
     "id": "news:b198949d9d858381",
@@ -34297,6 +36820,37 @@
     "incident": false,
     "firstSeen": "2026-12-16T00:12:31.320Z",
     "changedAt": "2026-12-16T00:12:31.320Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:fbf283cd9706b482": {
+    "id": "news:fbf283cd9706b482",
+    "kind": "incident",
+    "title": "Hidden Claude Code data collector used on less than 10% of users",
+    "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+    "published": "2026-12-29T14:43:10.000Z",
+    "sources": [
+      "feed:bleepingcomputer"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "Anthropic",
+      "Claude Code"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2026-12-30T11:45:34.338Z",
+    "changedAt": "2026-12-30T11:45:34.338Z",
     "changes": [
       "new"
     ]
