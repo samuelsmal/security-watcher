@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T11:47:40.130Z",
+  "generatedAt": "2026-12-31T12:09:30.160Z",
   "collector": {
-    "lastRun": "2026-12-30T11:45:34.338Z",
+    "lastRun": "2026-12-31T12:08:16.177Z",
     "failingSources": []
   },
   "policy": {
@@ -20,7 +20,7 @@
       "enabled": true,
       "ok": true,
       "items": null,
-      "kept": 11,
+      "kept": 6,
       "error": null
     },
     {
@@ -53,7 +53,7 @@
       "enabled": true,
       "ok": true,
       "items": null,
-      "kept": 284,
+      "kept": 257,
       "error": null
     },
     {
@@ -75,7 +75,7 @@
       "enabled": true,
       "ok": true,
       "items": 15,
-      "kept": 5,
+      "kept": 4,
       "error": null
     },
     {
@@ -97,7 +97,7 @@
       "enabled": true,
       "ok": true,
       "items": 10,
-      "kept": 3,
+      "kept": 4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "enabled": true,
       "ok": true,
       "items": 5,
-      "kept": 1,
+      "kept": 0,
       "error": null
     },
     {
@@ -119,7 +119,7 @@
       "enabled": true,
       "ok": true,
       "items": 100,
-      "kept": 4,
+      "kept": 5,
       "error": null
     },
     {
@@ -130,7 +130,7 @@
       "enabled": true,
       "ok": true,
       "items": 10,
-      "kept": 2,
+      "kept": 0,
       "error": null
     },
     {
@@ -141,7 +141,7 @@
       "enabled": true,
       "ok": true,
       "items": 758,
-      "kept": 1,
+      "kept": 0,
       "error": null
     },
     {
@@ -152,7 +152,7 @@
       "enabled": true,
       "ok": true,
       "items": 10,
-      "kept": 1,
+      "kept": 2,
       "error": null
     },
     {
@@ -185,7 +185,7 @@
       "enabled": true,
       "ok": true,
       "items": 50,
-      "kept": 2,
+      "kept": 1,
       "error": null
     },
     {
@@ -229,7 +229,7 @@
       "enabled": true,
       "ok": true,
       "items": 10,
-      "kept": 1,
+      "kept": 0,
       "error": null
     },
     {
@@ -240,7 +240,7 @@
       "enabled": true,
       "ok": true,
       "items": 20,
-      "kept": 1,
+      "kept": 0,
       "error": null
     },
     {
@@ -272,8 +272,8 @@
       "url": "https://aws.amazon.com/security/security-bulletins/rss/feed/",
       "enabled": true,
       "ok": true,
-      "items": 26,
-      "kept": 0,
+      "items": 18,
+      "kept": 3,
       "error": null
     },
     {
@@ -284,14 +284,14 @@
       "enabled": true,
       "ok": true,
       "items": 30,
-      "kept": 28,
+      "kept": 0,
       "error": null
     }
   ],
   "counts": {
-    "alert": 93,
-    "watch": 307,
-    "ignore": 791,
+    "alert": 94,
+    "watch": 311,
+    "ignore": 811,
     "pending": 0
   },
   "alert": [
@@ -2693,6 +2693,39 @@
       "judgedAt": "2026-12-18T10:20:27.860Z"
     },
     {
+      "id": "CVE-2026-162819",
+      "kind": "vulnerability",
+      "title": "CVE-2026-162819: BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in the panel process by abusing unfiltered shared-browser Pl…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162819",
+      "areas": [
+        "languages-runtimes",
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 9.3,
+      "severity": "critical",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-31T01:18:21.077Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "alert",
+      "score": 9,
+      "reasons": [
+        "affects mcp",
+        "CVSS 9.3",
+        "remote code execution"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mcp",
+        "other"
+      ],
+      "summary": "CVE-2026-162819 affects BaaRai ARTEX 0.7.2. Unfiltered shared-browser Playwright MCP tools allow remote server-side JavaScript execution in the panel process and access to other engagements' data.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:33.264Z"
+    },
+    {
       "id": "news:853ffc1dcd2f8410",
       "kind": "incident",
       "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
@@ -3781,6 +3814,70 @@
       "judgedAt": "2026-12-18T10:20:14.006Z"
     },
     {
+      "id": "CVE-2026-161315",
+      "kind": "vulnerability",
+      "title": "CVE-2026-161315: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 0.9.1 until 1.4.5, a forge.tls client using TLS 1.1 AES-CBC reads the first…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161315",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 7.5,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-28T23:18:36.080Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "watch",
+      "score": 8,
+      "reasons": [
+        "affects npm, nodejs",
+        "CVSS 7.5",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "summary": "node-forge 0.9.1 to 1.4.5: a forge.tls client using TLS 1.1 AES-CBC reads a short record fragment as IV before MAC checks, so a malicious server can make connection.process() throw and possibly crash ",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:37.430Z"
+    },
+    {
+      "id": "CVE-2026-162431",
+      "kind": "vulnerability",
+      "title": "CVE-2026-162431: Checkeasy 1.0.1 before 1.2.2 contains a regular expression denial of service vulnerability in the email() validator in src/index.ts due to ambiguous backslash matching in the address…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162431",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-30T12:19:27.237Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "watch",
+      "score": 8,
+      "reasons": [
+        "affects npm, nodejs",
+        "CVSS 8.7",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "summary": "Checkeasy 1.0.1 to before 1.2.2 has a ReDoS flaw in its email() validator (src/index.ts). A crafted ~70-character address literal causes exponential backtracking and blocks the Node.js event loop for ",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:34.714Z"
+    },
+    {
       "id": "CVE-2026-162278",
       "kind": "vulnerability",
       "title": "CVE-2026-162278: js-yaml is a JavaScript YAML parser and dumper. From 3.0.0 until 3.15.3 and 4.3.3, storeMappingPair() applies String(keyNode) to complex sequence mapping keys without bounding the nu…",
@@ -3819,8 +3916,35 @@
       "areas": [
         "languages-runtimes"
       ],
-      "packages": [],
-      "affected": [],
+      "packages": [
+        "npm:ws"
+      ],
+      "affected": [
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "vulnerable": "< 5.2.9",
+          "patched": "5.2.9"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "vulnerable": ">= 6.0.0, < 6.2.8",
+          "patched": "6.2.8"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "vulnerable": ">= 7.0.0, < 7.5.15",
+          "patched": "7.5.15"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "vulnerable": ">= 8.0.0, < 8.23.2",
+          "patched": "8.23.2"
+        }
+      ],
       "cvss": 7.5,
       "severity": "high",
       "kev": false,
@@ -3851,8 +3975,35 @@
       "areas": [
         "languages-runtimes"
       ],
-      "packages": [],
-      "affected": [],
+      "packages": [
+        "npm:ws"
+      ],
+      "affected": [
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "vulnerable": ">= 2.0.0, < 5.2.10",
+          "patched": "5.2.10"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "vulnerable": ">= 6.0.0, < 6.2.9",
+          "patched": "6.2.9"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "vulnerable": ">= 7.0.0, < 7.5.16",
+          "patched": "7.5.16"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "vulnerable": ">= 8.0.0, < 8.23.4",
+          "patched": "8.23.4"
+        }
+      ],
       "cvss": 7.5,
       "severity": "high",
       "kev": false,
@@ -3883,8 +4034,35 @@
       "areas": [
         "languages-runtimes"
       ],
-      "packages": [],
-      "affected": [],
+      "packages": [
+        "npm:ws"
+      ],
+      "affected": [
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "vulnerable": ">= 5.0.0, < 5.2.9",
+          "patched": "5.2.9"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "vulnerable": ">= 6.0.0, < 6.2.8",
+          "patched": "6.2.8"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "vulnerable": ">= 7.0.0, < 7.5.15",
+          "patched": "7.5.15"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "vulnerable": ">= 8.0.0, < 8.23.2",
+          "patched": "8.23.2"
+        }
+      ],
       "cvss": 7.5,
       "severity": "high",
       "kev": false,
@@ -3915,8 +4093,35 @@
       "areas": [
         "languages-runtimes"
       ],
-      "packages": [],
-      "affected": [],
+      "packages": [
+        "npm:ws"
+      ],
+      "affected": [
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "vulnerable": ">= 2.0.0, < 5.2.10",
+          "patched": "5.2.10"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "vulnerable": ">= 6.0.0, < 6.2.9",
+          "patched": "6.2.9"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "vulnerable": ">= 7.0.0, < 7.5.16",
+          "patched": "7.5.16"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "vulnerable": ">= 8.0.0, < 8.23.4",
+          "patched": "8.23.4"
+        }
+      ],
       "cvss": 7.5,
       "severity": "high",
       "kev": false,
@@ -7533,6 +7738,66 @@
       "judgedAt": "2026-12-18T10:20:31.936Z"
     },
     {
+      "id": "CVE-2026-161288",
+      "kind": "vulnerability",
+      "title": "CVE-2026-161288: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares wildcard dNSName va…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161288",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 9.1,
+      "severity": "critical",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-28T23:18:34.020Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "watch",
+      "score": 6,
+      "reasons": [
+        "affects npm",
+        "CVSS 9.1"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm"
+      ],
+      "summary": "node-forge 1.4.3 through 1.4.5: pki.verifyCertificateChain() compares wildcard dNSName literally against excluded name-constraint subtrees, letting a constrained CA holder issue names it was forbidden",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:33.723Z"
+    },
+    {
+      "id": "CVE-2026-161290",
+      "kind": "vulnerability",
+      "title": "CVE-2026-161290: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares dNSName, rfc822Name…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161290",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 9.1,
+      "severity": "critical",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-28T23:18:34.240Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "watch",
+      "score": 6,
+      "reasons": [
+        "affects npm",
+        "CVSS 9.1"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm"
+      ],
+      "summary": "node-forge 1.4.3 through 1.4.5: pki.verifyCertificateChain() does not normalize trailing dots when checking name constraints, letting a constrained CA holder impersonate excluded hosts. Fixed in 1.4.5",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:32.801Z"
+    },
+    {
       "id": "news:8815ece3eb362ede",
       "kind": "incident",
       "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
@@ -8864,6 +9129,38 @@
       "judgedAt": "2026-12-18T10:19:55.092Z"
     },
     {
+      "id": "CVE-2026-162908",
+      "kind": "vulnerability",
+      "title": "CVE-2026-162908: Weaviate before 1.39.3 does not validate the apiEndpoint setting of the text2vec-google, multi2vec-google, and generative-google modules. The value is used directly as the host of ou…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162908",
+      "areas": [
+        "other-clouds"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.5,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-31T03:18:14.260Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "watch",
+      "score": 4.7,
+      "reasons": [
+        "affects gcp",
+        "CVSS 8.5",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "gcp",
+        "other"
+      ],
+      "summary": "Weaviate before 1.39.3 does not validate apiEndpoint for Google modules, so it sends the operator's Google credential to an attacker-chosen host. Users with schema-write or query access can trigger it",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:36.831Z"
+    },
+    {
       "id": "CVE-2026-162393",
       "kind": "vulnerability",
       "title": "CVE-2026-162393: dpkg-www-installer in the Debian dpkg-www package 2.64 through 2.66 passes the Install-host value of an application/dpkg-www-installer file to ssh without preventing it from being re…",
@@ -9546,6 +9843,68 @@
       "judgedAt": "2026-12-18T10:19:47.263Z"
     },
     {
+      "id": "CVE-2026-161317",
+      "kind": "vulnerability",
+      "title": "CVE-2026-161317: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares directoryName attri…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161317",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 7.5,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-28T23:18:36.463Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "watch",
+      "score": 4,
+      "reasons": [
+        "affects npm",
+        "CVSS 7.5"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "npm"
+      ],
+      "summary": "node-forge 1.4.3 through 1.4.5: pki.verifyCertificateChain() compares directoryName and URI host values inconsistently. A constrained CA holder can issue a certificate that bypasses name constraints. ",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:39.388Z"
+    },
+    {
+      "id": "CVE-2026-162657",
+      "kind": "vulnerability",
+      "title": "CVE-2026-162657: MCPHub 0.12.6 before 1.3.2 contains a regular expression injection vulnerability in the prompts/get handler in src/services/mcpPrompts.ts, allowing authenticated clients to cause den…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162657",
+      "areas": [
+        "languages-runtimes",
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 7.1,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-30T19:18:43.977Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "watch",
+      "score": 4,
+      "reasons": [
+        "affects mcp, nodejs",
+        "CVSS 7.1"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mcp",
+        "nodejs"
+      ],
+      "summary": "MCPHub 0.12.6 before 1.3.2 has a ReDoS-style regex injection in the prompts/get handler (src/services/mcpPrompts.ts). Authenticated clients can send catastrophic-backtracking argument names, blocking ",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:38.775Z"
+    },
+    {
       "id": "CVE-2026-160787",
       "kind": "vulnerability",
       "title": "CVE-2026-160787: three.js (npm package three) prior to 0.188.0 contains a prototype pollution vulnerability in its model file loaders, including USDLoader, SVGLoader, ColladaLoader, FBXLoader, and LW…",
@@ -9822,37 +10181,6 @@
       "judgedAt": "2026-12-29T12:20:42.453Z"
     },
     {
-      "id": "CVE-2026-161315",
-      "kind": "vulnerability",
-      "title": "CVE-2026-161315: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 0.9.1 until 1.4.5, a forge.tls client using TLS 1.1 AES-CBC reads the first…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161315",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 5.9,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-28T23:18:36.080Z",
-      "changedAt": "2026-12-29T12:18:47.956Z",
-      "verdict": "watch",
-      "score": 4,
-      "reasons": [
-        "affects npm, nodejs",
-        "network, no authentication"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "npm",
-        "nodejs"
-      ],
-      "summary": "node-forge (versions 0.9.1 to before 1.4.5) crashes a forge.tls client using TLS 1.1 AES-CBC. A malicious server or on-path attacker can send a short record, causing an uncaught error that may termina",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-29T12:20:28.284Z"
-    },
-    {
       "id": "CVE-2026-161314",
       "kind": "vulnerability",
       "title": "CVE-2026-161314: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, a forge.tls connection with sessionCache stores its session when…",
@@ -9974,36 +10302,6 @@
       "judgedAt": "2026-12-29T12:20:21.220Z"
     },
     {
-      "id": "CVE-2026-161288",
-      "kind": "vulnerability",
-      "title": "CVE-2026-161288: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares wildcard dNSName va…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161288",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 7.4,
-      "severity": "high",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-28T23:18:34.020Z",
-      "changedAt": "2026-12-29T12:18:47.956Z",
-      "verdict": "watch",
-      "score": 4,
-      "reasons": [
-        "affects npm",
-        "CVSS 7.4"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "npm"
-      ],
-      "summary": "node-forge 1.4.3–1.4.5: verifyCertificateChain() compares wildcard dNSNames literally against excluded name constraints, letting a constrained CA holder impersonate forbidden names. Fixed in 1.4.5.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-29T12:20:20.826Z"
-    },
-    {
       "id": "CVE-2026-161318",
       "kind": "vulnerability",
       "title": "CVE-2026-161318: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() checks only subjectAltName e…",
@@ -10032,36 +10330,6 @@
       "summary": "node-forge 1.4.3 to 1.4.5: pki.verifyCertificateChain() checks only OID 2.5.29.17 subjectAltName, not deprecated 2.5.29.7. A constrained CA holder can hide forbidden names there. Fixed in a later vers",
       "injectionSuspected": false,
       "judgedAt": "2026-12-29T12:20:20.253Z"
-    },
-    {
-      "id": "CVE-2026-161290",
-      "kind": "vulnerability",
-      "title": "CVE-2026-161290: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares dNSName, rfc822Name…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161290",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 7.4,
-      "severity": "high",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-28T23:18:34.240Z",
-      "changedAt": "2026-12-29T12:18:47.956Z",
-      "verdict": "watch",
-      "score": 4,
-      "reasons": [
-        "affects npm",
-        "CVSS 7.4"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "npm"
-      ],
-      "summary": "node-forge 1.4.3 through 1.4.5: pki.verifyCertificateChain() does not normalize trailing dots in name constraint checks. A constrained CA holder can issue certs for excluded hosts. Fixed in 1.4.5.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-29T12:20:19.630Z"
     },
     {
       "id": "CVE-2026-161164",
@@ -13086,130 +13354,711 @@
       "summary": "Apache Tomcat buffer under-read: a large non-blocking write can split a response body between the current and next request on a connection, causing second-request failure and possible data leakage.",
       "injectionSuspected": false,
       "judgedAt": "2026-12-18T10:20:37.465Z"
+    }
+  ],
+  "ignore": [
+    {
+      "id": "news:ae7decbc15694d2b",
+      "kind": "incident",
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-31T10:47:21.000Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "event type: other"
+      ],
+      "eventType": "other",
+      "products": [
+        "anthropic"
+      ],
+      "summary": "SecurityWeek weekly roundup. Title cites Anthropic foiling cyberattacks, a $100K Starlink hack, and a Linux backdoor. Body only names other stories: Pentagon cyber strategy, ZeroTier breach via suspec",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:52.130Z"
     },
     {
-      "id": "CVE-2026-113636",
+      "id": "news:abb0dd3dbc265bcc",
+      "kind": "incident",
+      "title": "ByteDance MCP Filesystem Server: Symlinks in a Cloned Git Repo Expose SSH Keys and .zshrc",
+      "url": "https://www.stepsecurity.io/blog/bytedance-ui-tars-cve-2026-81735-filesystem-server-escape",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-31T10:55:42.000Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 3,
+      "reasons": [
+        "affects mcp",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "mcp"
+      ],
+      "summary": "ByteDance UI-TARS MCP filesystem server v1.2.30 follows symlinks outside its allowed folder, so a cloned git repo can expose SSH keys and .zshrc. Text suggests replacing the server.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:51.771Z"
+    },
+    {
+      "id": "news:945420baa3253f09",
+      "kind": "incident",
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "areas": [
+        "perimeter"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-30T17:34:33.000Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "CISA added seven vulnerabilities to its KEV catalog, naming GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws. No listed watchlist product is named.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:50.789Z"
+    },
+    {
+      "id": "news:68ad41121adfa92f",
+      "kind": "incident",
+      "title": "CVE-2026-156607 - Document-Level Security bypass via aggregations in the OpenSearch Security Plugin",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-241-aws/",
+      "areas": [
+        "databases",
+        "other-clouds"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-30T20:57:17.000Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "affects aws"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "aws",
+        "other"
+      ],
+      "summary": "AWS bulletin 2026-241-AWS: CVE-2026-156607, a Document-Level Security bypass in the OpenSearch Security Plugin and Amazon OpenSearch Service. Authenticated remote users can read restricted documents v",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:49.871Z"
+    },
+    {
+      "id": "news:87e2b0057d3d2d4c",
+      "kind": "incident",
+      "title": "CVE-2026-156608 - Improper verification of a communication endpoint in web experience auto-discovery in the Amazon Q Business browser extension",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-240-aws/",
+      "areas": [
+        "other-clouds"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-30T20:05:33.000Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 2.7,
+      "reasons": [
+        "affects aws",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "aws"
+      ],
+      "summary": "CVE-2026-156608: the Amazon Q Business browser extension (Chrome/Firefox) did not verify that an auto-discovered web experience belonged to an AWS domain, letting a crafted page appear as trusted.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:49.438Z"
+    },
+    {
+      "id": "news:a76494cf163ab463",
+      "kind": "incident",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "areas": [
+        "linux-edge"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-30T12:51:52.000Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "affects glibc, linux-kernel"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "glibc",
+        "linux-kernel"
+      ],
+      "summary": "A 26-year-old local privilege escalation flaw in GNU C Library (glibc) reportedly lets unprivileged local users gain root on default installs of major Linux distributions. Text is truncated.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:49.426Z"
+    },
+    {
+      "id": "news:328d8acc6a00d8a3",
+      "kind": "incident",
+      "title": "CVE-2026-151871 - Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-239-aws/",
+      "areas": [
+        "other-clouds"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-30T19:43:52.000Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "CVE-2026-151871: FreeRTOS-Kernel V11.3.0-V11.3.3 Arm Cortex-R82 MPU port does not check privilege on a kernel supervisor call, letting an unprivileged task overwrite kernel memory.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:48.540Z"
+    },
+    {
+      "id": "news:43b9adbb118a2441",
+      "kind": "incident",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": null,
+      "severity": null,
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-30T16:00:00.000Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "commentary, not a new incident or vulnerability"
+      ],
+      "eventType": "commentary",
+      "products": [
+        "github",
+        "coding-agents"
+      ],
+      "summary": "GitHub Blog year-end roundup of its top 2026 posts on coding agents, workflow automation, and Git. It describes no vulnerability, incident, or fix.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:48.356Z"
+    },
+    {
+      "id": "CVE-2026-162807",
       "kind": "vulnerability",
-      "title": "CVE-2026-113636: Authorization Bypass Through User-Controlled Key (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy lookups by id (grails-datamapping-core) in Apache Grails 7.0.0 through…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113636",
+      "title": "CVE-2026-162807: BaaRai ARTEX before 0.7.3 contains a server-side request forgery vulnerability in the notification delivery guard (isBlockedDialIP in notify/http.go), which does not block the AWS an…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162807",
+      "areas": [
+        "other-clouds"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 2.1,
+      "severity": "low",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-31T01:18:18.630Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "affects aws, gcp",
+        "relevance unclear"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other",
+        "aws",
+        "gcp"
+      ],
+      "summary": "BaaRai ARTEX before 0.7.3 has an SSRF in its notification guard that fails to block AWS and GCP IPv6 metadata addresses. Authenticated dashboard users can reach them via a webhook test-send API.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:47.117Z"
+    },
+    {
+      "id": "GHSA-xmmx-7jpf-fx42",
+      "kind": "vulnerability",
+      "title": "Moby (Docker Engine) is vulnerable to Ambiguous OCI manifest parsing",
+      "url": "https://github.com/advisories/GHSA-xmmx-7jpf-fx42",
+      "areas": [
+        "dev-tooling"
+      ],
+      "packages": [
+        "go:github.com/docker/docker",
+        "go:github.com/moby/moby"
+      ],
+      "affected": [
+        {
+          "ecosystem": "go",
+          "name": "github.com/docker/docker",
+          "vulnerable": "< 20.10.11",
+          "patched": "20.10.11"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/moby/moby",
+          "vulnerable": "< 20.10.11",
+          "patched": "20.10.11"
+        }
+      ],
+      "cvss": null,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2024-06-10T18:39:03Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "affects docker"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "docker"
+      ],
+      "summary": "Moby (Docker Engine) before 20.10.11 trusts the HTTP Content-Type header when parsing ambiguous OCI manifests, so the same digest can be interpreted differently across pulls. Fixed in 20.10.11.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:47.086Z"
+    },
+    {
+      "id": "CVE-2026-162919",
+      "kind": "vulnerability",
+      "title": "CVE-2026-162919: rustypaste before 0.18.2 allows directory traversal. A flaw in util::safe_path_join (src/util.rs) and a sibling path traversal issue in Paste::store_url (src/paste.rs) allow attacker…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162919",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 3.7,
+      "severity": "low",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-31T05:19:38.220Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "affects rust",
+        "relevance unclear"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "rust"
+      ],
+      "summary": "rustypaste before 0.18.2 has directory traversal in util::safe_path_join and Paste::store_url. Crafted filename headers can write expiring paste files outside the upload subdirectory when expiry_date ",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:46.197Z"
+    },
+    {
+      "id": "CVE-2026-162811",
+      "kind": "vulnerability",
+      "title": "CVE-2026-162811: BaaRai ARTEX from 0.7.1 before 0.7.3 contains a sandbox network isolation flaw that allows code in a sandboxed worker to reach Docker-host services through the task network gateway.…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162811",
+      "areas": [
+        "dev-tooling",
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 2.3,
+      "severity": "low",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-31T01:18:19.420Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "affects docker, ollama"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "docker",
+        "ollama",
+        "other"
+      ],
+      "summary": "BaaRai ARTEX 0.7.1 to before 0.7.3: sandboxed worker code can reach Docker-host services bound to 0.0.0.0 via the task network gateway, bypassing egress proxy and audit log. CVSS 2.3.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:46.064Z"
+    },
+    {
+      "id": "CVE-2026-162830",
+      "kind": "vulnerability",
+      "title": "CVE-2026-162830: BaaRai ARTEX before 0.7.3 contains a credential exposure vulnerability in the setLLM handler behind POST /api/llm that allows authenticated operators to redirect the stored API key b…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162830",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 5.1,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-31T01:18:23.767Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "no watched product identified"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "BaaRai ARTEX before 0.7.3 lets authenticated operators redirect the stored provider API key via the setLLM handler (POST /api/llm) by switching to an ollama provider with an attacker-controlled base U",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:45.235Z"
+    },
+    {
+      "id": "CVE-2026-162792",
+      "kind": "vulnerability",
+      "title": "CVE-2026-162792: Puma is a Ruby/Rack web server built for parallelism. From 3.12.0 until 7.2.2 and 8.0.3, Puma decodes SSL bind query values as HTML form data, converting a literal + in ssl_cipher_fi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162792",
+      "areas": [
+        "linux-edge"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 6.3,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-30T23:21:07.220Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "no watched product identified"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Puma (Ruby/Rack server) 3.12.0 to 7.2.2 and 8.0.3 decodes SSL cipher filter '+' as a space, so filters like AES+SHA accept extra suites, including ones without forward secrecy. Fixed in 7.2.2 and 8.0.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:43.000Z"
+    },
+    {
+      "id": "CVE-2026-162737",
+      "kind": "vulnerability",
+      "title": "CVE-2026-162737: A flaw was found in Cryostat. An authenticated remote attacker with discovery plugin registration permissions can exploit an authorization check failure when registering a new plugin…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162737",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 6.5,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-30T21:19:08.810Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 3,
+      "reasons": [
+        "affects java-jvm",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "java-jvm",
+        "other"
+      ],
+      "summary": "Cryostat authorization flaw (CVSS 6.5): an authenticated user with discovery plugin registration rights can make Cryostat send stored credentials to an external endpoint, exposing secrets used for mon",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:42.718Z"
+    },
+    {
+      "id": "CVE-2026-162783",
+      "kind": "vulnerability",
+      "title": "CVE-2026-162783: Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.3, 8.0.4, and 8.1.2, Puma's MRI MiniSSL extension checks SSL_want_read() before SSL_get_error() after a fatal TLS r…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162783",
+      "areas": [
+        "linux-edge"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 6.9,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-30T23:21:06.203Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Puma (Ruby/Rack server) before 7.2.3, 8.0.4, 8.1.2 misclassifies fatal TLS errors in its MRI MiniSSL extension, letting unauthenticated clients cause excessive memory use on ssl:// listeners. Fixed.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:42.437Z"
+    },
+    {
+      "id": "CVE-2026-162532",
+      "kind": "vulnerability",
+      "title": "CVE-2026-162532: rustguac 1.14.0 before 1.16.2 contains an incorrect authorization vulnerability in check_role_grant() that allows users holding admin.roles to modify more privileged accounts. Attack…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162532",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-30T14:21:05.793Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "rustguac 1.14.0 to before 1.16.2: incorrect authorization in check_role_grant() lets users with admin.roles modify more privileged accounts and demote all administrators. Fixed in 1.16.2.",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:41.414Z"
+    },
+    {
+      "id": "CVE-2026-162893",
+      "kind": "vulnerability",
+      "title": "CVE-2026-162893: m3u-editor before 0.14.16 contains an external control of file name vulnerability in the Local Media integration that allows authenticated non-admin users to read server files by con…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162893",
       "areas": [
         "databases"
       ],
       "packages": [],
       "affected": [],
-      "cvss": 9.1,
-      "severity": "critical",
+      "cvss": 7.1,
+      "severity": "high",
       "kev": false,
       "malware": false,
-      "published": "2026-12-15T12:19:43.907Z",
-      "changedAt": "2026-12-17T10:54:04.596Z",
-      "verdict": "watch",
-      "score": 4,
+      "published": "2026-12-31T03:18:11.823Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 0,
       "reasons": [
-        "affects mongodb",
-        "CVSS 9.1"
+        "not about the watched stack"
       ],
       "eventType": "vulnerability",
       "products": [
-        "mongodb",
         "other"
       ],
-      "summary": "CVE-2026-113636 in Apache Grails GORM multi-tenancy (DISCRIMINATOR) lets a user of one tenant read, and in some cases change or delete, other tenants' instances via user-controlled ids. CVSS 9.1.",
+      "summary": "m3u-editor before 0.14.16 has an external control of file name flaw in its Local Media integration. Authenticated users with the Use Integrations permission can set arbitrary local_media_paths, then r",
       "injectionSuspected": false,
-      "judgedAt": "2026-12-18T10:20:36.497Z"
+      "judgedAt": "2026-12-31T12:09:40.228Z"
     },
     {
-      "id": "CVE-2026-118580",
+      "id": "CVE-2026-157776",
       "kind": "vulnerability",
-      "title": "CVE-2026-118580: Improper neutralization of whitespace vulnerability in Apache Tomcat allowed the LockoutRealm to be bypassed. This issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 1…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118580",
+      "title": "CVE-2026-157776: In the Linux kernel, the following vulnerability has been resolved: ARM: 9527/1: nwfpe: use task_pt_regs() to find user registers NWFPE locates the trapping process's saved registers…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157776",
+      "areas": [
+        "linux-edge",
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-29T12:19:15.093Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 2.7,
+      "reasons": [
+        "affects linux-kernel",
+        "CVSS 7"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "linux-kernel",
+        "other"
+      ],
+      "summary": "Linux kernel ARM NWFPE FPA emulation uses current_thread_info() to locate user registers, pointing past task_struct after thread_info moved. Causes out-of-bounds kernel memory reads/writes triggerable",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:39.796Z"
+    },
+    {
+      "id": "CVE-2026-72896",
+      "kind": "vulnerability",
+      "title": "CVE-2026-72896: Issue summary: An application that installs a CCM key before setting the IV length, tag length or L value may have its nonce silently truncated, so that distinct nonces produce identi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72896",
+      "areas": [
+        "linux-edge"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 7.5,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-29T20:19:22.953Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 2.7,
+      "reasons": [
+        "affects openssl",
+        "CVSS 7.5"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "openssl"
+      ],
+      "summary": "OpenSSL advisory (CVE-2026-72896, CVSS 7.5): apps installing a CCM key before setting IV length, tag length or L may silently truncate the nonce, reusing keystream and enabling plaintext recovery (CWE",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:38.851Z"
+    },
+    {
+      "id": "CVE-2026-162876",
+      "kind": "vulnerability",
+      "title": "CVE-2026-162876: CleanWallet in HoosatNetwork htn-stratum-bridge 1.0.0 before 1.8.1 truncates an over-long miner address at a fixed byte offset, which can split a multi-byte UTF-8 character. The inva…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162876",
+      "areas": [
+        "observability"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-31T02:19:29.393Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "HoosatNetwork htn-stratum-bridge 1.0.0 before 1.8.1: CleanWallet truncates over-long miner addresses mid-UTF-8 character; the invalid string used as a Prometheus label panics unrecovered, allowing una",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:36.974Z"
+    },
+    {
+      "id": "CVE-2026-162586",
+      "kind": "vulnerability",
+      "title": "CVE-2026-162586: Pika before 0.3.1 contains an OS command injection vulnerability in GetInstallScript() that allows unauthenticated attackers to inject shell commands through the unescaped token quer…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162586",
+      "areas": [
+        "linux-edge"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.7,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2026-12-30T16:19:26.323Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Pika before 0.3.1 has an OS command injection in GetInstallScript() via the unescaped token query parameter. Unauthenticated attackers can run commands as root when an admin runs the install command. ",
+      "injectionSuspected": false,
+      "judgedAt": "2026-12-31T12:09:36.464Z"
+    },
+    {
+      "id": "CVE-2026-113637",
+      "kind": "vulnerability",
+      "title": "CVE-2026-113637: Unsafe Java deserialization in the legacy XML project format of Convertigo Server 6.0.0 through 8.4.3 (8.3.13 and earlier on the 8.3 branch) allows a remote authenticated user to exe…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113637",
       "areas": [
         "languages-runtimes"
       ],
       "packages": [],
       "affected": [],
-      "cvss": 9.1,
-      "severity": "critical",
+      "cvss": 8.7,
+      "severity": "high",
       "kev": false,
       "malware": false,
-      "published": "2026-12-15T17:17:49.087Z",
-      "changedAt": "2026-12-17T10:54:04.596Z",
-      "verdict": "watch",
-      "score": 4,
+      "published": "2026-12-30T13:18:05.337Z",
+      "changedAt": "2026-12-31T12:08:16.177Z",
+      "verdict": "ignore",
+      "score": 0,
       "reasons": [
-        "affects tomcat",
-        "CVSS 9.1"
+        "not about the watched stack"
       ],
       "eventType": "vulnerability",
       "products": [
-        "tomcat"
+        "other"
       ],
-      "summary": "Apache Tomcat LockoutRealm bypass via improper whitespace neutralization (CVSS 9.1). Affects 11.0.0-M1 to 11.0.29, 10.1.0-M1 to 10.1.62, 9.0.0.M1 to 9.0.124; fixed in 11.0.30, 10.1.63, 9.0.125.",
+      "summary": "Unsafe Java deserialization in the legacy XML project format of Convertigo Server 6.0.0 through 8.4.3 lets an authenticated user with PROJECTS_VIEW (7.7.0+) run code as the service account via a craft",
       "injectionSuspected": false,
-      "judgedAt": "2026-12-18T10:20:34.980Z"
+      "judgedAt": "2026-12-31T12:09:33.005Z"
     },
-    {
-      "id": "CVE-2026-94232",
-      "kind": "vulnerability",
-      "title": "CVE-2026-94232: Improper input validation vulnerability in Apache Tomcat due to incomplete fix for CVE-2026-65637. This issue affects Apache Tomcat: from 11.0.25 through 11.0.29, from 10.1.58 through…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94232",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 9.8,
-      "severity": "critical",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-15T17:17:59.777Z",
-      "changedAt": "2026-12-17T10:54:04.596Z",
-      "verdict": "watch",
-      "score": 4,
-      "reasons": [
-        "affects tomcat",
-        "CVSS 9.8"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "tomcat"
-      ],
-      "summary": "Improper input validation in Apache Tomcat (11.0.25-11.0.29, 10.1.58-10.1.62, 9.0.121-9.0.124), an incomplete fix for CVE-2026-65637. CVSS 9.8. Fixed in 11.0.30, 10.1.63, 9.0.125.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-18T10:20:34.868Z"
-    },
-    {
-      "id": "CVE-2026-136989",
-      "kind": "vulnerability",
-      "title": "CVE-2026-136989: Incorrect object recycling and re-use vulnerability in Apache Tomcat when an HTTP/2 stream is closed during async processing can lead to request/response mix-up. This issue affects A…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136989",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 9.8,
-      "severity": "critical",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-15T17:17:52.097Z",
-      "changedAt": "2026-12-17T10:54:04.596Z",
-      "verdict": "watch",
-      "score": 4,
-      "reasons": [
-        "affects tomcat",
-        "CVSS 9.8"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "tomcat"
-      ],
-      "summary": "CVE-2026-136989: Apache Tomcat object recycling flaw when an HTTP/2 stream closes during async processing, causing request/response mix-up. Affects 11.0.0-M23 to 11.0.29, 10.1.27 to 10.1.62, 9.0.92 to",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-18T10:20:33.553Z"
-    }
-  ],
-  "ignore": [
     {
       "id": "news:fbf283cd9706b482",
       "kind": "incident",
@@ -13385,35 +14234,6 @@
       "judgedAt": "2026-12-30T11:48:38.332Z"
     },
     {
-      "id": "CVE-2026-72896",
-      "kind": "vulnerability",
-      "title": "CVE-2026-72896: Issue summary: An application that installs a CCM key before setting the IV length, tag length or L value may have its nonce silently truncated, so that distinct nonces produce identi…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72896",
-      "areas": [
-        "linux-edge"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": null,
-      "severity": null,
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-29T20:19:22.953Z",
-      "changedAt": "2026-12-30T11:45:34.338Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "affects openssl"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "openssl"
-      ],
-      "summary": "OpenSSL CCM provider implementations (AES, ARIA, etc.): if a key is installed before IV length, tag length or L are set, the nonce can be silently truncated, reusing keystream (CWE-323) and exposing p",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-30T11:48:37.353Z"
-    },
-    {
       "id": "CVE-2026-161710",
       "kind": "vulnerability",
       "title": "CVE-2026-161710: In the Linux kernel, the following vulnerability has been resolved: efistub/x86: Fix the size type of the Apple properties protocol The size argument of the get(), set() and get_all(…",
@@ -13532,36 +14352,6 @@
       "judgedAt": "2026-12-30T11:48:34.902Z"
     },
     {
-      "id": "CVE-2026-157776",
-      "kind": "vulnerability",
-      "title": "CVE-2026-157776: In the Linux kernel, the following vulnerability has been resolved: ARM: 9527/1: nwfpe: use task_pt_regs() to find user registers NWFPE locates the trapping process's saved registers…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157776",
-      "areas": [
-        "linux-edge",
-        "python-ml-agents"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": null,
-      "severity": null,
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-29T12:19:15.093Z",
-      "changedAt": "2026-12-30T11:45:34.338Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "affects linux-kernel"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "linux-kernel"
-      ],
-      "summary": "Linux kernel ARM NWFPE bug: saved user registers are located via current_thread_info(), which now points past task_struct. Breaks FPA emulation and causes out-of-bounds kernel memory reads/writes, tri",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-30T11:48:34.732Z"
-    },
-    {
       "id": "CVE-2026-157766",
       "kind": "vulnerability",
       "title": "CVE-2026-157766: In the Linux kernel, the following vulnerability has been resolved: KVM: arm64: nv: Fix AT emulation for TCR2_EL1 Arm provides an AT instruction that translates a virtual address the…",
@@ -13600,8 +14390,8 @@
       ],
       "packages": [],
       "affected": [],
-      "cvss": null,
-      "severity": null,
+      "cvss": 5.9,
+      "severity": "medium",
       "kev": false,
       "malware": false,
       "published": "2026-12-29T20:19:11.800Z",
@@ -13629,8 +14419,8 @@
       ],
       "packages": [],
       "affected": [],
-      "cvss": null,
-      "severity": null,
+      "cvss": 5.9,
+      "severity": "medium",
       "kev": false,
       "malware": false,
       "published": "2026-12-29T20:19:05.340Z",
@@ -16240,7 +17030,7 @@
       ],
       "packages": [],
       "affected": [],
-      "cvss": 4.2,
+      "cvss": 5.4,
       "severity": "medium",
       "kev": false,
       "malware": false,
@@ -16751,35 +17541,6 @@
       "summary": "CVE-2026-158705: reflected XSS in the portfolio view of the TZ Portfolio Joomla extension 4.0.0-5.1.0 via unencoded searchword and char parameters. Fixed in 5.1.1.",
       "injectionSuspected": false,
       "judgedAt": "2026-12-29T12:20:29.839Z"
-    },
-    {
-      "id": "CVE-2026-161317",
-      "kind": "vulnerability",
-      "title": "CVE-2026-161317: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares directoryName attri…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161317",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 5.9,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-28T23:18:36.463Z",
-      "changedAt": "2026-12-29T12:18:47.956Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "affects npm"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "npm"
-      ],
-      "summary": "node-forge 1.4.3 through 1.4.5: pki.verifyCertificateChain() compares directoryName and URI host values inconsistently. A constrained CA holder can issue a certificate that evades name constraints. CV",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-29T12:20:29.144Z"
     },
     {
       "id": "CVE-2026-161285",
@@ -24487,601 +25248,12 @@
       "summary": "Cluster API Provider Azure (v1.19.0+) flaws: AzureClusterIdentity userAssignedIdentityCredentialsPath was unrestricted, and the credential cache ignored path, letting tenants authenticate as other man",
       "injectionSuspected": false,
       "judgedAt": "2026-12-20T10:02:37.349Z"
-    },
-    {
-      "id": "CVE-2026-150035",
-      "kind": "vulnerability",
-      "title": "cluster-api-provider-azure: AzureClusterIdentity allowedNamespaces not enforced outside AzureCluster and AzureManagedControlPlane controllers",
-      "url": "https://github.com/kubernetes/kubernetes/issues/145134",
-      "areas": [
-        "k8s-edge-iac"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": null,
-      "severity": null,
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-19T00:01:07.000Z",
-      "changedAt": "2026-12-20T10:01:27.642Z",
-      "verdict": "ignore",
-      "score": 3,
-      "reasons": [
-        "affects kubernetes, azure-other",
-        "credentials or secrets at risk"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "kubernetes",
-        "azure-other"
-      ],
-      "summary": "Cluster API Provider Azure (CAPZ) enforced AzureClusterIdentity allowedNamespaces only in two controllers. A user with rights to create Cluster API objects in one namespace could use an identity from ",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-20T10:02:36.694Z"
-    },
-    {
-      "id": "CVE-2026-153060",
-      "kind": "vulnerability",
-      "title": "cluster-api-provider-azure: AzureClusterIdentity spec.clientSecret allows reading and using Azure credentials from another namespace",
-      "url": "https://github.com/kubernetes/kubernetes/issues/145136",
-      "areas": [
-        "k8s-edge-iac"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": null,
-      "severity": null,
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-19T00:01:09.000Z",
-      "changedAt": "2026-12-20T10:01:27.642Z",
-      "verdict": "ignore",
-      "score": 3,
-      "reasons": [
-        "affects kubernetes, azure-other",
-        "credentials or secrets at risk"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "kubernetes",
-        "azure-other"
-      ],
-      "summary": "Cluster API Provider Azure (CAPZ) does not validate the namespace of AzureClusterIdentity spec.clientSecret. A tenant who can create such objects can make the controller use Azure service principal se",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-20T10:02:36.352Z"
-    },
-    {
-      "id": "CVE-2026-108294",
-      "kind": "vulnerability",
-      "title": "CVE-2026-108294: GitLab has remediated an issue in GitLab EE affecting all versions from 18.8 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allo…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108294",
-      "areas": [
-        "dev-tooling"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.3,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T23:17:09.273Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "affects gitlab"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "gitlab"
-      ],
-      "summary": "GitLab EE 18.8 to before 19.4.12, 19.5 to before 19.5.10, and 19.6 to before 19.6.3 had incorrect authorization checks that could let an authenticated user access group-restricted GitLab Duo Agent Pla",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-19T10:00:37.243Z"
-    },
-    {
-      "id": "CVE-2026-108091",
-      "kind": "vulnerability",
-      "title": "CVE-2026-108091: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 17.6 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that, under certain conditions, could have…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108091",
-      "areas": [
-        "dev-tooling"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.3,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-11T12:19:55.477Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "affects gitlab"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "gitlab"
-      ],
-      "summary": "GitLab CE/EE versions 17.6 to before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 had an issue where an authenticated user transferring a group could modify or remove issue-contact relationshi",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-19T10:00:36.982Z"
-    },
-    {
-      "id": "CVE-2026-150605",
-      "kind": "vulnerability",
-      "title": "CVE-2026-150605: Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.40.0 through 0.41.0, `nvm use --save` and `nvm install --save` (o…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150605",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.4,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-12T10:19:07.197Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "affects nodejs"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "nodejs"
-      ],
-      "summary": "CVE-2026-150605 affects nvm 0.40.0 to 0.41.0. The use/install --save commands follow a symlink planted in .nvmrc via a TOCTOU race, letting a local user overwrite files the victim can write. CVSS 4.4.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-19T10:00:36.817Z"
-    },
-    {
-      "id": "CVE-2026-107339",
-      "kind": "vulnerability",
-      "title": "CVE-2026-107339: GitLab has remediated an issue in GitLab EE affecting all versions from 19.2 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allo…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107339",
-      "areas": [
-        "dev-tooling"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.3,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T23:17:09.080Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "affects gitlab"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "gitlab"
-      ],
-      "summary": "GitLab EE 19.2 to 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 missing authorization checks let an authenticated user override admin-locked GitLab Duo availability settings. Fixed.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-19T10:00:35.956Z"
-    },
-    {
-      "id": "CVE-2026-102431",
-      "kind": "vulnerability",
-      "title": "CVE-2026-102431: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 9.5 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have al…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102431",
-      "areas": [
-        "dev-tooling"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.3,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T23:17:08.267Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "affects gitlab"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "gitlab"
-      ],
-      "summary": "GitLab CE/EE (9.5 to fixed versions 19.4.12, 19.5.10, 19.6.3) had incorrect authorization checks letting authenticated users add system notes to issues in projects they cannot contribute to. CVSS 4.3.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-19T10:00:35.266Z"
-    },
-    {
-      "id": "CVE-2026-125866",
-      "kind": "vulnerability",
-      "title": "CVE-2026-125866: The Ultimate Member WordPress plugin before 2.14.3 does not escape the submitted value of a Rating field before outputting it in an attribute when a registration form is redisplayed…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125866",
-      "areas": [
-        "databases"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.7,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T07:20:25.740Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "not about the watched stack"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "other"
-      ],
-      "summary": "CVE-2026-125866: Ultimate Member WordPress plugin before 2.14.3 does not escape a Rating field value in a registration form redisplayed after validation error, enabling unauthenticated reflected XSS. ",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-19T10:00:35.114Z"
-    },
-    {
-      "id": "CVE-2026-102494",
-      "kind": "vulnerability",
-      "title": "CVE-2026-102494: GitLab has remediated an issue in GitLab EE affecting all versions from 19.1 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allo…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102494",
-      "areas": [
-        "dev-tooling"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.3,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T23:17:08.473Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "affects gitlab"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "gitlab"
-      ],
-      "summary": "GitLab EE versions 19.1 to before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 had incorrect authorization checks letting limited-permission authenticated users remove compliance pipeline conf",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-19T10:00:35.093Z"
-    },
-    {
-      "id": "CVE-2026-115583",
-      "kind": "vulnerability",
-      "title": "CVE-2026-115583: imgproxy is a server for resizing, processing, and converting images. Prior to 4.0.12, when IMGPROXY_SANITIZE_SVG is enabled, imgproxy's SVG sanitizer removes blocked elements and ev…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115583",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.7,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-08T19:17:50.550Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "not about the watched stack"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "other"
-      ],
-      "summary": "imgproxy before 4.0.12: with IMGPROXY_SANITIZE_SVG enabled, the SVG sanitizer lets javascript: href survive on anchor elements, enabling XSS when a downstream app re-serves the SVG without CSP sandbox",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-19T10:00:34.049Z"
-    },
-    {
-      "id": "CVE-2026-147466",
-      "kind": "vulnerability",
-      "title": "CVE-2026-147466: NogginLessDom before 0.0.36 contains a regular expression denial of service vulnerability in HTMLInputElement checkValidity() because the hasNestedQuantifiers check misses overlappin…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147466",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.8,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-08T16:18:08.260Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "affects nodejs"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "nodejs",
-        "other"
-      ],
-      "summary": "NogginLessDom before 0.0.36 has a ReDoS flaw in HTMLInputElement checkValidity(). The hasNestedQuantifiers check misses overlapping alternations, so crafted patterns like (a|a)+ can block the Node.js ",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-19T10:00:33.947Z"
-    },
-    {
-      "id": "CVE-2026-147020",
-      "kind": "vulnerability",
-      "title": "CVE-2026-147020: MISP contains a reflected cross-site scripting vulnerability in the object row retrieval endpoint. A user-supplied route parameter is embedded into an inline script block using only…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147020",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.8,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-08T10:17:10.020Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "not about the watched stack"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "other"
-      ],
-      "summary": "CVE-2026-147020 (CVSS 4.8): reflected XSS in MISP's object row retrieval endpoint. A crafted URL can run JavaScript in an authenticated user's browser with object-add permissions.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-19T10:00:33.186Z"
-    },
-    {
-      "id": "CVE-2026-147810",
-      "kind": "vulnerability",
-      "title": "CVE-2026-147810: AppFlowy-Web before 0.19.26 contains a stored cross-site scripting vulnerability in the MermaidChat code block renderer that allows workspace members with edit access to execute arbi…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147810",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.8,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T15:56:20.340Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "not about the watched stack"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "other"
-      ],
-      "summary": "AppFlowy-Web before 0.19.26 has stored XSS in the MermaidChat renderer. Workspace members with edit access can store a javascript: click directive that runs in other users' browsers. CVSS 4.8.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-19T10:00:33.009Z"
-    },
-    {
-      "id": "CVE-2026-81513",
-      "kind": "vulnerability",
-      "title": "CVE-2026-81513: Holocron is a tool for syncing GitHub repositories to GitLab. Prior to 1.4.1, a crafted repository.name received in --webhook mode is used without validation as a filesystem path comp…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81513",
-      "areas": [
-        "dev-tooling"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.9,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T20:29:31.093Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "affects github, gitlab"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "github",
-        "gitlab"
-      ],
-      "summary": "CVE-2026-81513 in Holocron (GitHub-to-GitLab sync tool) before 1.4.1: unvalidated repository.name in --webhook mode enables path traversal, letting attackers write mirrors and checkouts outside the st",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-19T10:00:30.900Z"
-    },
-    {
-      "id": "CVE-2026-81514",
-      "kind": "vulnerability",
-      "title": "CVE-2026-81514: Holocron is a tool for syncing GitHub repositories to GitLab. Prior to 1.4.1, GitHubProvider.get_remote_url in src/holocron/providers/github.py inserts the configured GitHub OAuth tok…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81514",
-      "areas": [
-        "dev-tooling"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.9,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T20:29:31.290Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 3,
-      "reasons": [
-        "affects github, gitlab",
-        "credentials or secrets at risk"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "github",
-        "gitlab"
-      ],
-      "summary": "Holocron (GitHub-to-GitLab sync tool) before 1.4.1 sends the configured GitHub OAuth token to unverified clone URL hosts in webhook mode, letting an attacker with a crafted webhook capture it.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-19T10:00:30.858Z"
-    },
-    {
-      "id": "CVE-2026-110942",
-      "kind": "vulnerability",
-      "title": "CVE-2026-110942: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 15.1 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have a…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110942",
-      "areas": [
-        "dev-tooling"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.8,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T23:17:09.640Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 2.7,
-      "reasons": [
-        "affects gitlab",
-        "network, no authentication"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "gitlab"
-      ],
-      "summary": "GitLab CE/EE 15.1 to 19.4.12, 19.5 to 19.5.10, 19.6 to 19.6.3: improper verification of incoming requests could let an unauthenticated user run GitLab for Slack commands as other users. Fixed.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-19T10:00:30.486Z"
-    },
-    {
-      "id": "CVE-2026-89048",
-      "kind": "vulnerability",
-      "title": "CVE-2026-89048: A user with Viewer permissions can use a path traversal in the Jaeger data source plugin to send arbitrary GET requests to the configured Jaeger backend, with the data source's creden…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89048",
-      "areas": [
-        "observability"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 5,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T15:56:24.843Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "no watched product identified"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "other"
-      ],
-      "summary": "Grafana Jaeger data source plugin path traversal lets Viewer-role users send arbitrary GET requests to the configured Jaeger backend with data source credentials attached, reading limited responses. A",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-19T10:00:30.324Z"
-    },
-    {
-      "id": "CVE-2026-150130",
-      "kind": "vulnerability",
-      "title": "CVE-2026-150130: Seafile Seahub 9.0.7 before 13.0.31 and 14.0.0 before 14.0.11 contains a stored cross-site scripting vulnerability in format_markdown_file_content() that allows authenticated users t…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150130",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 5.1,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-11T17:20:47.437Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "not about the watched stack"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "other"
-      ],
-      "summary": "Stored XSS in Seafile Seahub's format_markdown_file_content() lets authenticated users inject JavaScript into legacy wiki pages via directory names, enabling session hijacking and admin privilege gain",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-19T10:00:29.517Z"
-    },
-    {
-      "id": "CVE-2026-147290",
-      "kind": "vulnerability",
-      "title": "CVE-2026-147290: Spina CMS 2.16.0 through 2.21.0 contains a stored cross-site scripting vulnerability that allows authenticated non-administrator users to inject javascript: URIs into custom URL navi…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147290",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 5.1,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-08T15:18:02.143Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "not about the watched stack"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "other"
-      ],
-      "summary": "CVE-2026-147290: Stored XSS in Spina CMS 2.16.0 through 2.21.0. Authenticated non-admin users can inject javascript: URIs into custom URL navigation items, enabling CSRF token theft and admin account ",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-19T10:00:28.289Z"
-    },
-    {
-      "id": "CVE-2026-148626",
-      "kind": "vulnerability",
-      "title": "CVE-2026-148626: In the SureForms plugin for WordPress before 2.14.1, the get_image_css() function in modules/gutenberg/classes/class-spec-block-helper.php interpolates the maskCustomShape.url attrib…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148626",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 5.1,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T10:17:07.583Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "not about the watched stack"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "other"
-      ],
-      "summary": "CVE-2026-148626: SureForms WordPress plugin before 2.14.1 fails to escape the srfm/image maskCustomShape.url attribute, letting Author-level users inject CSS served to all page visitors. Fixed in 2.14",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-19T10:00:27.850Z"
     }
   ],
   "pending": [],
   "judge": {
-    "queued": 91,
-    "judged": 91,
+    "queued": 31,
+    "judged": 31,
     "failed": 0,
     "model": "claude-haiku-5-5"
   }

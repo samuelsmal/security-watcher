@@ -1,22 +1,22 @@
 {
-  "lastRun": "2026-12-30T11:45:34.338Z",
+  "lastRun": "2026-12-31T12:08:16.177Z",
   "counts": {
-    "new": 84,
-    "changed": 7,
+    "new": 25,
+    "changed": 6,
     "escalatedKev": 0,
     "pruned": 0,
-    "total": 1191
+    "total": 1216
   },
   "sources": {
     "feed:aws-security-bulletins": {
       "ok": true,
-      "items": 26,
-      "count": 0
+      "items": 18,
+      "count": 3
     },
     "feed:bleepingcomputer": {
       "ok": true,
       "items": 15,
-      "count": 5
+      "count": 4
     },
     "feed:cisa-ics-advisories": {
       "ok": true,
@@ -36,12 +36,12 @@
     "feed:gcp-security-bulletins": {
       "ok": true,
       "items": 30,
-      "count": 28
+      "count": 0
     },
     "feed:github-blog-security": {
       "ok": true,
       "items": 10,
-      "count": 1
+      "count": 2
     },
     "feed:google-project-zero": {
       "ok": true,
@@ -61,12 +61,12 @@
     "feed:kubernetes-blog": {
       "ok": true,
       "items": 50,
-      "count": 2
+      "count": 1
     },
     "feed:microsoft-threat-intelligence": {
       "ok": true,
       "items": 10,
-      "count": 1
+      "count": 0
     },
     "feed:pypi-blog": {
       "ok": true,
@@ -76,17 +76,17 @@
     "feed:securityweek": {
       "ok": true,
       "items": 10,
-      "count": 3
+      "count": 4
     },
     "feed:socket": {
       "ok": true,
       "items": 10,
-      "count": 2
+      "count": 0
     },
     "feed:stepsecurity": {
       "ok": true,
       "items": 100,
-      "count": 4
+      "count": 5
     },
     "feed:thehackernews": {
       "ok": true,
@@ -96,12 +96,12 @@
     "feed:therecord": {
       "ok": true,
       "items": 5,
-      "count": 1
+      "count": 0
     },
     "feed:trail-of-bits": {
       "ok": true,
       "items": 20,
-      "count": 1
+      "count": 0
     },
     "feed:unit42": {
       "ok": true,
@@ -111,37 +111,37 @@
     "feed:wiz": {
       "ok": true,
       "items": 758,
-      "count": 1
+      "count": 0
     },
     "feeds": {
       "ok": true,
-      "count": 49,
+      "count": 19,
       "new": 8,
-      "ms": 809
+      "ms": 713
     },
     "ghsa": {
       "ok": true,
-      "count": 11,
+      "count": 6,
       "new": 1,
-      "ms": 4537
+      "ms": 4179
     },
     "k8s": {
       "ok": true,
       "count": 0,
       "new": 0,
-      "ms": 116
+      "ms": 196
     },
     "kev": {
       "ok": true,
       "count": 13,
       "new": 0,
-      "ms": 191
+      "ms": 254
     },
     "nvd": {
       "ok": true,
-      "count": 284,
-      "new": 75,
-      "ms": 119827
+      "count": 257,
+      "new": 16,
+      "ms": 68492
     }
   }
 }
