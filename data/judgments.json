@@ -16191,6 +16191,27 @@
       "summary": "CVE-2026-160872 (CVSS 9.3): unauthenticated OS command injection in exec_command() in scripts/cmd.php of Little Backup Box through 1.0.0, via PARAM2. Commands run as root via www-data's passwordless s"
     }
   },
+  "CVE-2026-160965": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:37:03.376Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Stored XSS in the JoomVideos Joomla extension (1.0.0-6.2.0) via unescaped titles, descriptions, reports and search words. Fixed in version 6.2.1. CVSS 5.1."
+    }
+  },
   "CVE-2026-161164": {
     "for": "2026-12-29T12:18:47.956Z",
     "rules": "c72be687db25414c",
@@ -19564,6 +19585,432 @@
       "summary": "rustypaste before 0.18.2 has directory traversal in util::safe_path_join and Paste::store_url. Crafted filename headers can write expiring paste files outside the upload subdirectory when expiry_date "
     }
   },
+  "CVE-2026-163044": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:36:59.960Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "glib-networking's macOS OpenSSL TLS backend ignores User/Admin keychain kSecTrustSettingsResultDeny decisions, so a distrusted System root CA can be imported as a trust anchor, allowing connections th"
+    }
+  },
+  "CVE-2026-163471": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:37:00.229Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "container-registry",
+        "helm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Distr before 3.5.0 has an authorization bypass in AuthorizeBlob(): authenticated users can read other organizations' blobs (container image layers, Helm charts) by requesting known digests. Fixed in 3"
+    }
+  },
+  "CVE-2026-163475": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:36:56.339Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Dokploy before 0.31.1 has an authorization bypass letting authenticated org owners/admins take over other orgs' git providers via a foreign gitProviderId, exposing decrypted client secrets and keys."
+    }
+  },
+  "CVE-2026-163483": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:37:06.802Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "SlowBooks Pro 2026 before 2.9.2 has a race condition in create_batch_payment() and create_bill_payment() that lacks row locks, letting authenticated users over-apply payments. Fixed in 2.9.2."
+    }
+  },
+  "CVE-2026-163533": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:37:07.515Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "pH7Builder 14.3.6 to before 18.6.0: cache poisoning in the /asset/gzip/ bundle endpoint via forged Host header lets unauthenticated attackers inject cached JavaScript served to all visitors. CVSS 2.3."
+    }
+  },
+  "CVE-2026-163534": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:37:02.929Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Reflected XSS in pH7Builder before 20.0.0 via the label parameter of the asset/ajax/popup/confirm endpoint. Unauthenticated attackers can lure logged-in users with a crafted link to run JavaScript. No"
+    }
+  },
+  "CVE-2026-163536": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:37:01.353Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "pH7Builder (18.6.1 before 20.0.0) reflected XSS in Http::currentUrl(): decoded request URI not re-encoded, enabling attribute breakout in layout.tpl. CVSS 5.3. Unauthenticated via crafted link."
+    }
+  },
+  "CVE-2026-163537": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:37:03.268Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Stored XSS in pH7Builder 14.3.0 before 18.5.0. Unauthenticated attackers can inject scripts via the affiliate e-mail field, which execute in an administrator's session when browse.tpl renders the list"
+    }
+  },
+  "CVE-2026-163539": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:37:05.246Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "pH7Builder 14.0.0 to before 18.5.0: stored XSS because Validate::url() accepts javascript: URLs for affiliate website values. A self-registered affiliate can inject a link that runs script in the admi"
+    }
+  },
+  "CVE-2026-163647": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:36:54.840Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Cloud Commander before 20.0.5 has stored XSS in getMediaElement(): audio/video file names and paths are rendered via innerHTML unescaped. Users who can create files in a served directory can run JavaS"
+    }
+  },
+  "CVE-2026-163648": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:36:57.381Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Cloud Commander before 20.0.5 has stored XSS: unescaped file names in smalltalk dialogs (client/dom/dialog.js) let users who can create files run JavaScript in victims' sessions. CVSS 8.5. Fixed in 20"
+    }
+  },
+  "CVE-2026-163698": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:37:05.254Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Krayin CRM before 2.2.9 has stored XSS: users with activities.create permission can upload HTML or SVG attachments with JavaScript, which runs in the session of any user, including admins, who opens t"
+    }
+  },
+  "CVE-2026-163707": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:37:06.787Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "rust",
+        "crates-io"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "The ammonia Rust crate (4.2.0 before 4.2.9) can panic when parsing deeply nested CSS style rules, due to unhandled TooManyNestedBlocks error from a newly adopted CSS parser. Fixed in 4.2.9."
+    }
+  },
+  "CVE-2026-163712": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:37:01.240Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "@green-tea/core before 26.11.0-rc.2 on Node.js does not bound slow request headers, letting unauthenticated remote attackers exhaust connections and cause DoS when exposed without a connection-limitin"
+    }
+  },
+  "CVE-2026-163713": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:37:02.714Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "nodejs",
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "@green-tea/core before 26.11.0-rc.2 on Node.js does not bound half-open WebSocket connections. Unauthenticated remote attackers can exhaust connections and cause denial of service when the server lack"
+    }
+  },
+  "CVE-2026-163720": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:36:59.210Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CVE-2026-163720: race condition in handleThreadReuse() in uFTP before 4.2.0. Pipelined PASV/EPSV/PORT/EPRT commands can spawn two concurrent data-channel workers sharing SSL state. Fixed in 4.2.0."
+    }
+  },
+  "CVE-2026-163733": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:36:56.610Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "rust"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "burn-ndarray Rust crate (Burn deep learning framework) before 0.22.0-pre.3 builds tensors from deserialized weight data via unsafe from_shape_vec_unchecked without validating the byte-length invariant"
+    }
+  },
+  "CVE-2026-163734": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:36:57.516Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "rust",
+        "crates-io"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "The webbrowser Rust crate before 1.22 (Unix, src/unix.rs) lets attacker-controlled URLs containing spaces inject extra command-line arguments into the launched browser via the BROWSER template. Fixed "
+    }
+  },
+  "CVE-2026-163744": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:36:54.436Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "npm",
+        "nodejs"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Needle (Node.js HTTP client) before 2.9.2 and 3.5.2 has an uncaught exception in send_request() and StreamDecoder. Malicious servers can return inherited property names to crash the client process. CV"
+    }
+  },
+  "CVE-2026-163749": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:37:00.049Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "CortenDesk before 1.24.3 and 2.0.0-beta.1 before 2.0.0-beta.7: SyncController::uuidMatches() accepts an empty uuid, letting unauthenticated attackers who know a device's RustDesk id overwrite records "
+    }
+  },
   "CVE-2026-16995": {
     "for": "2026-12-24T11:21:24.157Z",
     "rules": "c72be687db25414c",
@@ -21972,6 +22419,29 @@
       "summary": "pymilvus 3.0.6 on PyPI shipped a credential stealer that runs on import, reportedly via the project's own release pipeline. The text says two bugs prevent it from exfiltrating data."
     }
   },
+  "news:0577c45c3b5c154f": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:37:07.288Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "github-actions",
+        "github",
+        "other"
+      ],
+      "eventType": "supply-chain-compromise",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "ProjectDiscovery CI compromise involving a leaked token, backdoored GitHub Actions and signed nuclei probe templates. The text covers a timeline, affected components and which secrets to rotate."
+    }
+  },
   "news:068b47a22060acf2": {
     "for": "2026-12-24T11:21:24.157Z",
     "rules": "c72be687db25414c",
@@ -22293,6 +22763,27 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "AWS bulletin CVE-2026-149916: remote unauthenticated peer can make s2n-quic servers built with FIPS TLS provider drop all QUIC connections until restart. Clients can fail after retry packet loss."
+    }
+  },
+  "news:11fe55f7e3ee925d": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:37:08.556Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "kubernetes"
+      ],
+      "eventType": "product-news",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "unknown",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Kubernetes v1.38 blog post announcing an alpha feature where kubectl drain publishes DrainInProgress and Drained Node conditions to signal drain status to other components. No vulnerability described."
     }
   },
   "news:126ffa3e8d242204": {
@@ -22685,6 +23176,29 @@
       "summary": "A campaign of six malicious Chrome extensions posing as Rust game companions steals Steam session cookies and lures players into fraudulent trades. \"Rust\" here refers to the game, not the language."
     }
   },
+  "news:252662eba7ced9ae": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:37:09.739Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "mcp",
+        "pypi",
+        "npm"
+      ],
+      "eventType": "malicious-package",
+      "exploitation": "in-the-wild",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "credential-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "23 malicious MCP packages on PyPI and npm in two campaigns within 48 hours steal crypto wallets and developer secrets. The source lists packages and IOCs and gives response steps."
+    }
+  },
   "news:256eeac6d815ff40": {
     "for": "2026-12-22T11:21:02.461Z",
     "rules": "c72be687db25414c",
@@ -22726,6 +23240,28 @@
       "fixAvailable": "unknown",
       "injectionSuspected": false,
       "summary": "The Hostile Harbor phishing kit was used to automate over 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in about 18 seconds per account."
+    }
+  },
+  "news:28e4c03f44901c5a": {
+    "for": "2027-01-01T12:34:29.606Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-01T12:37:10.195Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "anthropic",
+        "other"
+      ],
+      "eventType": "vendor-breach",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "data-exposure",
+      "credentialsAtRisk": false,
+      "fixAvailable": "unknown",
+      "injectionSuspected": false,
+      "summary": "Anthropic confirmed it was targeted in unsuccessful cyberattacks around the time hackers breached Google and stole code from two of its Gemini AI models."
     }
   },
   "news:2916dbe0d88fe8ad": {

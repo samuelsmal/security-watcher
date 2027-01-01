@@ -23336,6 +23336,36 @@
       "new"
     ]
   },
+  "CVE-2026-160965": {
+    "id": "CVE-2026-160965",
+    "kind": "vulnerability",
+    "title": "CVE-2026-160965: Joomla Extension - joomboost.com - Stored XSS in titles, descriptions, reports and search words in JoomVideos extension 1.0.0-6.2.0 - Titles, descriptions, reports and search words w…",
+    "summary": "Joomla Extension - joomboost.com - Stored XSS in titles, descriptions, reports and search words in JoomVideos extension 1.0.0-6.2.0 - Titles, descriptions, reports and search words were printed into pages without escaping or filtering, allowing the injection of arbitrary HTML and JavaScript. The issue is fixed in version 6.2.1.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160965",
+    "published": "2026-12-31T17:18:06.587Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-161164": {
     "id": "CVE-2026-161164",
     "kind": "vulnerability",
@@ -28223,6 +28253,607 @@
       "new"
     ]
   },
+  "CVE-2026-163044": {
+    "id": "CVE-2026-163044",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163044: A flaw was found in glib-networking. The macOS OpenSSL TLS backend does not retain User or Admin domain kSecTrustSettingsResultDeny decisions when building the OpenSSL trust store, s…",
+    "summary": "A flaw was found in glib-networking. The macOS OpenSSL TLS backend does not retain User or Admin domain kSecTrustSettingsResultDeny decisions when building the OpenSSL trust store, so a System keychain root CA that was explicitly distrusted can still be imported as a TLS trust anchor. An attacker who can present a certificate chain anchored by such a CA may cause applications using this backend to accept a connection that should have been rejected.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163044",
+    "published": "2026-12-31T12:19:55.160Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.4,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163471": {
+    "id": "CVE-2026-163471",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163471: Distr before 3.5.0 contains an authorization bypass vulnerability in AuthorizeBlob() that allows authenticated users to read other organizations' blobs because ownership of requested…",
+    "summary": "Distr before 3.5.0 contains an authorization bypass vulnerability in AuthorizeBlob() that allows authenticated users to read other organizations' blobs because ownership of requested digests is never verified. Attackers with any registry credential on multi-organization instances can send GET or HEAD blob requests with known digests to read container image layers and Helm charts.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163471",
+    "published": "2026-12-31T13:17:55.493Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Helm"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163475": {
+    "id": "CVE-2026-163475",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163475: Dokploy before 0.31.1 contains an authorization bypass vulnerability that allows authenticated organization owners or admins to take over other organizations' git providers by supply…",
+    "summary": "Dokploy before 0.31.1 contains an authorization bypass vulnerability that allows authenticated organization owners or admins to take over other organizations' git providers by supplying a foreign gitProviderId. Attackers can call the github.update, gitlab.update, bitbucket.update or gitea.update tRPC mutations to move a provider into their organization, then read its decrypted client secret, GitHub App private key and webhook secret.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163475",
+    "published": "2026-12-31T13:17:56.407Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "dev-tooling"
+    ],
+    "terms": [
+      "Bitbucket",
+      "GitLab"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.6,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163483": {
+    "id": "CVE-2026-163483",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163483: SlowBooks Pro 2026 before 2.9.2 contains a race condition vulnerability that allows authenticated users to over-apply payments because create_batch_payment() and create_bill_payment(…",
+    "summary": "SlowBooks Pro 2026 before 2.9.2 contains a race condition vulnerability that allows authenticated users to over-apply payments because create_batch_payment() and create_bill_payment() check balance_due without row locks. Attackers with payment entry rights can send concurrent payment requests against the same invoice or bill on PostgreSQL deployments to drive balance_due negative and mark documents paid.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163483",
+    "published": "2026-12-31T13:17:58.523Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "PostgreSQL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.3,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163533": {
+    "id": "CVE-2026-163533",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163533: pH7Builder 14.3.6 before 18.6.0 contains a cache poisoning vulnerability in the /asset/gzip/ bundle endpoint that allows unauthenticated attackers to inject cached JavaScript via a f…",
+    "summary": "pH7Builder 14.3.6 before 18.6.0 contains a cache poisoning vulnerability in the /asset/gzip/ bundle endpoint that allows unauthenticated attackers to inject cached JavaScript via a forged Host header. Attackers can request an uncached bundle so Gzip::loadStaticFileWithErrorHandling() fetches attacker-hosted files, which are then served to all visitors including administrators.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163533",
+    "published": "2026-12-31T13:18:09.013Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 2.3,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163534": {
+    "id": "CVE-2026-163534",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163534: pH7Builder before 20.0.0 contains a reflected cross-site scripting vulnerability in the asset/ajax/popup/confirm endpoint that allows unauthenticated attackers to inject markup via t…",
+    "summary": "pH7Builder before 20.0.0 contains a reflected cross-site scripting vulnerability in the asset/ajax/popup/confirm endpoint that allows unauthenticated attackers to inject markup via the label parameter. Attackers can send logged-in members, affiliates, or administrators a link with a double percent-encoded label value that bypasses input filtering, executing JavaScript in the victim's session.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163534",
+    "published": "2026-12-31T13:18:09.240Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163536": {
+    "id": "CVE-2026-163536",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163536: pH7Builder 18.6.1 before 20.0.0 contains a reflected cross-site scripting vulnerability in Http::currentUrl(), which returns a rawurldecode()-decoded request URI without re-encoding…",
+    "summary": "pH7Builder 18.6.1 before 20.0.0 contains a reflected cross-site scripting vulnerability in Http::currentUrl(), which returns a rawurldecode()-decoded request URI without re-encoding it. Unauthenticated attackers can send victims links with percent-encoded quotes and angle brackets that break out of canonical, og:url, and twitter:url attributes in layout.tpl to execute JavaScript.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163536",
+    "published": "2026-12-31T13:18:09.670Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163537": {
+    "id": "CVE-2026-163537",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163537: pH7Builder 14.3.0 before 18.5.0 contains a stored cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts through the affiliate e-mail address fiel…",
+    "summary": "pH7Builder 14.3.0 before 18.5.0 contains a stored cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts through the affiliate e-mail address field. Attackers can register as an affiliate using an e-mail containing a double quote and event handler attributes, executing JavaScript in the administrator's session when browse.tpl renders the affiliate list.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163537",
+    "published": "2026-12-31T13:18:09.887Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163539": {
+    "id": "CVE-2026-163539",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163539: pH7Builder 14.0.0 before 18.5.0 contains a stored cross-site scripting vulnerability because Validate::url() accepts javascript: scheme URLs for affiliate website values. A self-regi…",
+    "summary": "pH7Builder 14.0.0 before 18.5.0 contains a stored cross-site scripting vulnerability because Validate::url() accepts javascript: scheme URLs for affiliate website values. A self-registered affiliate can save a javascript: website link rendered in the admin browse.tpl affiliate list, executing JavaScript in the administrator's session when clicked.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163539",
+    "published": "2026-12-31T13:18:10.303Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163647": {
+    "id": "CVE-2026-163647",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163647: Cloud Commander before 20.0.5 contains a stored cross-site scripting vulnerability in getMediaElement() that renders audio or video file names and paths into innerHTML without escapi…",
+    "summary": "Cloud Commander before 20.0.5 contains a stored cross-site scripting vulnerability in getMediaElement() that renders audio or video file names and paths into innerHTML without escaping. Attackers who can create files in a served directory can embed HTML or event handler attributes in file names to run JavaScript and invoke REST API file operations with the victim's rights.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163647",
+    "published": "2026-12-31T19:18:41.857Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163648": {
+    "id": "CVE-2026-163648",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163648: Cloud Commander before 20.0.5 contains a stored cross-site scripting vulnerability that allows attackers to inject HTML through unescaped file names passed to smalltalk dialogs in cl…",
+    "summary": "Cloud Commander before 20.0.5 contains a stored cross-site scripting vulnerability that allows attackers to inject HTML through unescaped file names passed to smalltalk dialogs in client/dom/dialog.js. Attackers who can create files in a served directory can name them with HTML that executes JavaScript in edit-file save or rename confirmation dialogs, abusing the REST API file operations with the victim's rights.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163648",
+    "published": "2026-12-31T19:18:42.067Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163698": {
+    "id": "CVE-2026-163698",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163698: Krayin CRM before 2.2.9 contains a stored cross-site scripting vulnerability that allows authenticated users with activities.create permission to upload HTML or SVG attachments conta…",
+    "summary": "Krayin CRM before 2.2.9 contains a stored cross-site scripting vulnerability that allows authenticated users with activities.create permission to upload HTML or SVG attachments containing JavaScript. Attackers can share the same-origin attachment URL so the script executes in the session of any user, including administrators, who opens it.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163698",
+    "published": "2026-12-31T22:19:19.463Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163707": {
+    "id": "CVE-2026-163707",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163707: The ammonia crate 4.2.0 before 4.2.9 for Rust allows a panic via deeply nested Cascading Style Sheets (CSS) style rules, because a CSS parser was adopted without considering lack of…",
+    "summary": "The ammonia crate 4.2.0 before 4.2.9 for Rust allows a panic via deeply nested Cascading Style Sheets (CSS) style rules, because a CSS parser was adopted without considering lack of handling of a new possible error condition (TooManyNestedBlocks).",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163707",
+    "published": "2026-12-31T23:18:16.770Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Rust"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 3.7,
+    "severity": "low",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163712": {
+    "id": "CVE-2026-163712",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163712: @green-tea/core before 26.11.0-rc.2 on Node.js does not bound slow request headers, allowing unauthenticated remote attackers to exhaust connections and cause a denial of service whe…",
+    "summary": "@green-tea/core before 26.11.0-rc.2 on Node.js does not bound slow request headers, allowing unauthenticated remote attackers to exhaust connections and cause a denial of service when the server is exposed without a connection-limiting proxy.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163712",
+    "published": "2026-12-31T23:18:17.637Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163713": {
+    "id": "CVE-2026-163713",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163713: @green-tea/core before 26.11.0-rc.2 on Node.js does not bound half-open WebSocket connections, allowing unauthenticated remote attackers to exhaust connections and cause a denial of…",
+    "summary": "@green-tea/core before 26.11.0-rc.2 on Node.js does not bound half-open WebSocket connections, allowing unauthenticated remote attackers to exhaust connections and cause a denial of service when the server is exposed without a connection-limiting proxy.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163713",
+    "published": "2026-12-31T23:18:17.800Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163720": {
+    "id": "CVE-2026-163720",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163720: handleThreadReuse() in library/serverHelpers.c in uFTP before 4.2.0 has a race condition. It joins a prior data-channel worker thread only when workerData.threadHasBeenCreated == 1,…",
+    "summary": "handleThreadReuse() in library/serverHelpers.c in uFTP before 4.2.0 has a race condition. It joins a prior data-channel worker thread only when workerData.threadHasBeenCreated == 1, but that flag is set asynchronously inside the spawned worker thread (connectionWorkerHandle() in dataChannel/dataChannel.c) after pthread_create() returns in parseCommandPasv/Epsv/Port/Eprt (ftpCommandElaborate.c). Pipelining back-to-back PASV/EPSV/PORT/EPRT commands in a single TCP segment spawns two concurrent workers for the same client slot sharing workerData.serverSsl and clientSsl; their concurrent workerCl…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163720",
+    "published": "2027-01-01T00:19:42.157Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "linux-edge"
+    ],
+    "terms": [
+      "OpenSSL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 7.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163733": {
+    "id": "CVE-2026-163733",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163733: The burn-ndarray crate before 0.22.0-pre.3 for Rust (of the Burn deep learning framework) constructs tensors from serialized weight data using the unsafe ArrayD::from_shape_vec_unche…",
+    "summary": "The burn-ndarray crate before 0.22.0-pre.3 for Rust (of the Burn deep learning framework) constructs tensors from serialized weight data using the unsafe ArrayD::from_shape_vec_unchecked(shape, vec), relying on the invariant bytes.len() == numel(shape) * dtype.size() documented on the TensorData type. Only the TensorData::new and TensorData::quantized constructors enforce that invariant: the derived serde Deserialize implementation - used by all file recorders (NamedMpkFileRecorder, PrettyJsonFileRecorder, BinFileRecorder) - and the public from_bytes/from_bytes_vec constructors do not validat…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163733",
+    "published": "2027-01-01T00:19:44.673Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Rust"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.8,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163734": {
+    "id": "CVE-2026-163734",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163734: The webbrowser crate before 1.22 for Rust (i.e., on Unix platforms handled by src/unix.rs) substitutes the caller-supplied URL into the BROWSER environment-variable template before t…",
+    "summary": "The webbrowser crate before 1.22 for Rust (i.e., on Unix platforms handled by src/unix.rs) substitutes the caller-supplied URL into the BROWSER environment-variable template before tokenizing the resulting string with split_ascii_whitespace(). An application that passes an attacker-controlled non-HTTP(S) URL whose parsed form retains spaces, combined with a BROWSER template containing %s, causes text that should remain within one URL argument to become additional command-line arguments of the launched browser. An attacker can therefore inject arbitrary browser command-line options - demonstra…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163734",
+    "published": "2027-01-01T00:19:45.023Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Rust"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.1,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163744": {
+    "id": "CVE-2026-163744",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163744: Needle before 2.9.2 and 3.5.2 contains an uncaught exception in send_request() and StreamDecoder that allows malicious servers to crash clients via inherited property names. Attacker…",
+    "summary": "Needle before 2.9.2 and 3.5.2 contains an uncaught exception in send_request() and StreamDecoder that allows malicious servers to crash clients via inherited property names. Attackers can return Content-Encoding, Content-Type, or charset values of constructor to trigger a TypeError that terminates the requesting Node.js process.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163744",
+    "published": "2027-01-01T03:17:38.017Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Node.js"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.7,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163749": {
+    "id": "CVE-2026-163749",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163749: CortenDesk before 1.24.3 and 2.0.0-beta.1 before 2.0.0-beta.7 contains an authentication bypass in SyncController::uuidMatches() that treats an empty uuid as matching a device's pinn…",
+    "summary": "CortenDesk before 1.24.3 and 2.0.0-beta.1 before 2.0.0-beta.7 contains an authentication bypass in SyncController::uuidMatches() that treats an empty uuid as matching a device's pinned uuid. Unauthenticated attackers knowing a device's RustDesk id can send an empty uuid to the tokenless /api/sysinfo and /api/heartbeat endpoints to overwrite device records, re-pin the device, and impersonate it.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163749",
+    "published": "2027-01-01T03:17:38.913Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Rust"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-16995": {
     "id": "CVE-2026-16995",
     "kind": "vulnerability",
@@ -31871,6 +32502,36 @@
       "new"
     ]
   },
+  "news:0577c45c3b5c154f": {
+    "id": "news:0577c45c3b5c154f",
+    "kind": "incident",
+    "title": "ProjectDiscovery CI Compromise: Leaked Token, Backdoored GitHub Actions and Signed Probe Templates",
+    "summary": "ProjectDiscovery CI compromise: timeline, affected GitHub Actions and nuclei templates, and which secrets to rotate.",
+    "url": "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing",
+    "published": "2027-01-01T09:23:14.000Z",
+    "sources": [
+      "feed:stepsecurity"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "GitHub Actions"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:068b47a22060acf2": {
     "id": "news:068b47a22060acf2",
     "kind": "incident",
@@ -32350,6 +33011,36 @@
       "new"
     ],
     "affected": []
+  },
+  "news:11fe55f7e3ee925d": {
+    "id": "news:11fe55f7e3ee925d",
+    "kind": "incident",
+    "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+    "summary": "When a Kubernetes administrator runs kubectl drain on a Node, the operation is visible through the command's output. There are also signs that the Node is cordoned and that Pods are being evicted, but there is no clear signal showing when the command completes or whether a drain is in fact ongoing. Other components would benefit from knowing whether a Node is currently being drained and whether its drain criteria have been met. Kubernetes v1.38 adds an alpha capability that lets kubectl drain publish that context through two well-known Node lifecycle conditions : DrainInProgress and Drained .…",
+    "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+    "published": "2026-12-31T18:30:00.000Z",
+    "sources": [
+      "feed:kubernetes-blog"
+    ],
+    "areas": [
+      "k8s-edge-iac"
+    ],
+    "terms": [
+      "Kubernetes"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
   },
   "news:126ffa3e8d242204": {
     "id": "news:126ffa3e8d242204",
@@ -32909,6 +33600,38 @@
       "new"
     ]
   },
+  "news:252662eba7ced9ae": {
+    "id": "news:252662eba7ced9ae",
+    "kind": "incident",
+    "title": "Malicious MCP Packages on PyPI and npm: Two Wallet Stealer Campaigns Within 48 Hours",
+    "summary": "23 malicious MCP packages on PyPI and npm steal crypto wallets and developer secrets. Package list, IOCs, and how to respond.",
+    "url": "https://www.stepsecurity.io/blog/malicious-mcp-packages-pypi-two-wallet-stealer-campaigns",
+    "published": "2027-01-01T09:44:49.000Z",
+    "sources": [
+      "feed:stepsecurity"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "MCP",
+      "PyPI",
+      "npm"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
   "news:256eeac6d815ff40": {
     "id": "news:256eeac6d815ff40",
     "kind": "incident",
@@ -32973,6 +33696,36 @@
     "incident": false,
     "firstSeen": "2026-12-16T00:12:31.320Z",
     "changedAt": "2026-12-16T00:12:31.320Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "news:28e4c03f44901c5a": {
+    "id": "news:28e4c03f44901c5a",
+    "kind": "incident",
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "published": "2026-12-31T16:14:11.000Z",
+    "sources": [
+      "feed:bleepingcomputer"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "Anthropic"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": null,
+    "severity": null,
+    "kev": false,
+    "malware": false,
+    "incident": true,
+    "firstSeen": "2027-01-01T12:34:29.606Z",
+    "changedAt": "2027-01-01T12:34:29.606Z",
     "changes": [
       "new"
     ]
