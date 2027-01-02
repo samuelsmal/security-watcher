@@ -795,6 +795,111 @@
       "summary": "Stored XSS in Checkmk's NagVis hover menus, labels and context menus. A user who can influence service check output can run JavaScript in the browser of anyone viewing the map. Fixed in 2.5.0p21 and 2"
     }
   },
+  "CVE-2026-103609": {
+    "for": "2027-01-02T11:16:52.051Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-02T11:19:28.777Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "none",
+      "impact": "dos",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Bouncy Castle bc-fips 2.0.0–2.0.2 and 2.1.0 before 2.1.4: PKCS12 key stores did not bound PBE iteration count, so loading a crafted PKCS#12 file causes long CPU-bound key derivation (DoS)."
+    }
+  },
+  "CVE-2026-103613": {
+    "for": "2027-01-02T11:16:52.051Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-02T11:19:25.384Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "java-jvm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Bouncy Castle for Java before 1.87: X931Signer, ISO9796d2Signer and ISO9796d2PSSSigner fail to reset after failing verifySignature() exits, so prior message data persists and can enable prefix-based v"
+    }
+  },
+  "CVE-2026-103614": {
+    "for": "2027-01-02T11:16:52.051Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-02T11:19:26.382Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "java-jvm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Bouncy Castle for Java (1.72 to before 1.87; NTRULPRimeKEMExtractor from 1.85) derived implicit-rejection secrets from the re-encrypted message, so invalid ciphertexts decrypting to the same message y"
+    }
+  },
+  "CVE-2026-103616": {
+    "for": "2027-01-02T11:16:52.051Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-02T11:19:30.127Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "java-jvm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "unknown",
+      "authRequired": "unknown",
+      "impact": "data-exposure",
+      "credentialsAtRisk": true,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Bouncy Castle for Java 1.84 to before 1.87: NTRUPlusKEMExtractor returned a secret for rejected NTRU+ ciphertexts (all zeros or a weakened secret), letting an attacker with chosen-ciphertext queries o"
+    }
+  },
+  "CVE-2026-103617": {
+    "for": "2027-01-02T11:16:52.051Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-02T11:19:26.569Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "java-jvm"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Bouncy Castle for Java before 1.87: PKIXCertPathReviewer selects non-complete (delta) CRLs, so a certificate revoked on its base CRL can be reported as not revoked. Base CRL currency is unchecked."
+    }
+  },
   "CVE-2026-103689": {
     "for": "2026-12-12T12:24:53.903Z",
     "rules": "c72be687db25414c",
@@ -20009,6 +20114,70 @@
       "fixAvailable": "yes",
       "injectionSuspected": false,
       "summary": "CortenDesk before 1.24.3 and 2.0.0-beta.1 before 2.0.0-beta.7: SyncController::uuidMatches() accepts an empty uuid, letting unauthenticated attackers who know a device's RustDesk id overwrite records "
+    }
+  },
+  "CVE-2026-163886": {
+    "for": "2027-01-02T11:16:52.051Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-02T11:19:28.187Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "yes",
+      "products": [
+        "huggingface",
+        "python"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "none-known",
+      "attackVector": "network",
+      "authRequired": "none",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Hugging Face Datasets before 5.1.0 has a path traversal flaw in badpath()/safemembers() that accepts sibling-prefix paths. Crafted archives processed via download_and_extract() or Extractor.extract() "
+    }
+  },
+  "CVE-2026-163908": {
+    "for": "2027-01-02T11:16:52.051Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-02T11:19:29.438Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "auth-bypass",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Modoboa 2.14.0 before 2.14.2 has an authorization bypass in WritableAccountSerializer.validate_aliases(). Domain admins can alter case in alias entries to modify inaccessible aliases and receive mail "
+    }
+  },
+  "CVE-2026-163938": {
+    "for": "2027-01-02T11:16:52.051Z",
+    "rules": "c72be687db25414c",
+    "at": "2027-01-02T11:19:25.863Z",
+    "model": "claude-haiku-5-5",
+    "facts": {
+      "relevant": "no",
+      "products": [
+        "other"
+      ],
+      "eventType": "vulnerability",
+      "exploitation": "unknown",
+      "attackVector": "network",
+      "authRequired": "low",
+      "impact": "other",
+      "credentialsAtRisk": false,
+      "fixAvailable": "yes",
+      "injectionSuspected": false,
+      "summary": "Cloud Commander before 19.25.3 has stored XSS in server/route.js: files served inline lack X-Content-Type-Options and attachment headers, letting HTML/SVG uploads run JS and call file APIs as the vict"
     }
   },
   "CVE-2026-16995": {

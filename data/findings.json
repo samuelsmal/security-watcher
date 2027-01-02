@@ -1201,6 +1201,156 @@
       "new"
     ]
   },
+  "CVE-2026-103609": {
+    "id": "CVE-2026-103609",
+    "kind": "vulnerability",
+    "title": "CVE-2026-103609: In Bouncy Castle for Java FIPS (BC-FJA) bc-fips 2.0.0 through 2.0.2 and 2.1.0 before 2.1.4, the PKCS12 and PKCS12-3DES-40RC2 key stores of the BCFIPS provider did not bound the PBE i…",
+    "summary": "In Bouncy Castle for Java FIPS (BC-FJA) bc-fips 2.0.0 through 2.0.2 and 2.1.0 before 2.1.4, the PKCS12 and PKCS12-3DES-40RC2 key stores of the BCFIPS provider did not bound the PBE iteration count of the encrypted bags (the encryptedData certificate bag and the pkcs8ShroudedKeyBag, under PKCS#12 PBE or PBES2/PBKDF2) read from a store, so KeyStore.load() of a crafted PKCS#12 file ran the key derivation with a file-supplied count near 2^31 before anything in the file could be checked, holding a thread for tens of minutes of CPU per bag, with the MacData removed or with a valid MacData. The fix…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103609",
+    "published": "2027-01-02T09:18:32.410Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-02T11:16:52.051Z",
+    "changedAt": "2027-01-02T11:16:52.051Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-103613": {
+    "id": "CVE-2026-103613",
+    "kind": "vulnerability",
+    "title": "CVE-2026-103613: In Bouncy Castle for Java before 1.87, X931Signer, ISO9796d2Signer and ISO9796d2PSSSigner did not reset on several failing exits of verifySignature(), such as a signature the RSA eng…",
+    "summary": "In Bouncy Castle for Java before 1.87, X931Signer, ISO9796d2Signer and ISO9796d2PSSSigner did not reset on several failing exits of verifySignature(), such as a signature the RSA engine rejected or an X9.31 representative with the wrong final nibble, and left the message fed so far in place, where the next verification on the same object treated it as a prefix of its own input. Given a genuine signature over a message A || B, an attacker able to submit two verifications to a verifier that reuses the object, including a java.security.Signature for the *WITHRSA/X9.31 and *WITHRSA/ISO9796-2 algo…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103613",
+    "published": "2027-01-02T08:17:25.753Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-02T11:16:52.051Z",
+    "changedAt": "2027-01-02T11:16:52.051Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-103614": {
+    "id": "CVE-2026-103614",
+    "kind": "vulnerability",
+    "title": "CVE-2026-103614: In Bouncy Castle for Java from 1.72 before 1.87, SNTRUPrimeKEMExtractor and, from 1.85, NTRULPRimeKEMExtractor derived the implicit-rejection secret for an invalid ciphertext from th…",
+    "summary": "In Bouncy Castle for Java from 1.72 before 1.87, SNTRUPrimeKEMExtractor and, from 1.85, NTRULPRimeKEMExtractor derived the implicit-rejection secret for an invalid ciphertext from the ciphertext re-encrypted from the decrypted message, rather than from the received ciphertext as the NTRU Prime specification requires, and NTRU LPRime did so under the prefix used for a valid ciphertext. Two invalid ciphertexts that decrypted to the same message therefore gave the same secret, so an attacker able to submit chosen ciphertexts to a reused decapsulation key and compare the resulting secrets obtaine…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103614",
+    "published": "2027-01-02T08:17:26.370Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-02T11:16:52.051Z",
+    "changedAt": "2027-01-02T11:16:52.051Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-103616": {
+    "id": "CVE-2026-103616",
+    "kind": "vulnerability",
+    "title": "CVE-2026-103616: In Bouncy Castle for Java from 1.84 before 1.87, NTRUPlusKEMExtractor discarded the failure code of NTRU+ decapsulation, which rejects invalid ciphertexts explicitly, and returned a…",
+    "summary": "In Bouncy Castle for Java from 1.84 before 1.87, NTRUPlusKEMExtractor discarded the failure code of NTRU+ decapsulation, which rejects invalid ciphertexts explicitly, and returned a secret for a rejected ciphertext: all zero bytes when the re-encryption check failed, and, because the port of the message decoding check's unsigned failure flag used a signed shift, the real secret derived from the decrypted message with only the low bit of each byte cleared when that check failed. An attacker able to submit chosen ciphertexts to a reused decapsulation key and observe a function of the resulting…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103616",
+    "published": "2027-01-02T09:18:32.540Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 4.6,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-02T11:16:52.051Z",
+    "changedAt": "2027-01-02T11:16:52.051Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-103617": {
+    "id": "CVE-2026-103617",
+    "kind": "vulnerability",
+    "title": "CVE-2026-103617: In Bouncy Castle for Java before 1.87, both PKIXCertPathReviewer classes selected the CRLs for a certificate without restricting the selection to complete CRLs, so a current delta CR…",
+    "summary": "In Bouncy Castle for Java before 1.87, both PKIXCertPathReviewer classes selected the CRLs for a certificate without restricting the selection to complete CRLs, so a current delta CRL could decide the certificate's revocation status. A delta CRL lists only the changes since its base CRL, so a certificate revoked on the base was reported as not revoked; the base CRL was required to exist but was neither read nor checked for currency, so an expired one sufficed. SignedMailValidator passes the CRLs carried in a signed message to the reviewer, so the holder of a revoked signing certificate could…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103617",
+    "published": "2027-01-02T09:18:32.667Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 6.9,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-02T11:16:52.051Z",
+    "changedAt": "2027-01-02T11:16:52.051Z",
+    "changes": [
+      "new"
+    ]
+  },
   "CVE-2026-103689": {
     "id": "CVE-2026-103689",
     "kind": "vulnerability",
@@ -28850,6 +29000,96 @@
     "incident": false,
     "firstSeen": "2027-01-01T12:34:29.606Z",
     "changedAt": "2027-01-01T12:34:29.606Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163886": {
+    "id": "CVE-2026-163886",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163886: Hugging Face Datasets before 5.1.0 contains a path traversal vulnerability in the badpath() prefix check used by safemembers() in src/datasets/utils/extract.py, which accepts paths w…",
+    "summary": "Hugging Face Datasets before 5.1.0 contains a path traversal vulnerability in the badpath() prefix check used by safemembers() in src/datasets/utils/extract.py, which accepts paths without requiring a path separator. Attackers can supply crafted archives with members like ../ _evil/x processed via DownloadManager.download_and_extract() or Extractor.extract() to create or overwrite files in prefix-sharing sibling directories.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163886",
+    "published": "2027-01-01T15:17:28.413Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "python-ml-agents"
+    ],
+    "terms": [
+      "Hugging Face"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.3,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-02T11:16:52.051Z",
+    "changedAt": "2027-01-02T11:16:52.051Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163908": {
+    "id": "CVE-2026-163908",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163908: Modoboa 2.14.0 before 2.14.2 contains an authorization bypass vulnerability in WritableAccountSerializer.validate_aliases() that lets domain administrators modify inaccessible aliase…",
+    "summary": "Modoboa 2.14.0 before 2.14.2 contains an authorization bypass vulnerability in WritableAccountSerializer.validate_aliases() that lets domain administrators modify inaccessible aliases by altering letter case. On PostgreSQL or SQLite deployments, attackers can submit /api/v2/accounts/ requests with case-varied alias entries to add their mailbox as a recipient and receive copies of mail.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163908",
+    "published": "2027-01-01T15:17:32.633Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "databases"
+    ],
+    "terms": [
+      "PostgreSQL"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 5.1,
+    "severity": "medium",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-02T11:16:52.051Z",
+    "changedAt": "2027-01-02T11:16:52.051Z",
+    "changes": [
+      "new"
+    ]
+  },
+  "CVE-2026-163938": {
+    "id": "CVE-2026-163938",
+    "kind": "vulnerability",
+    "title": "CVE-2026-163938: Cloud Commander before 19.25.3 contains a stored cross-site scripting vulnerability in route() in server/route.js that serves files inline without X-Content-Type-Options or attachmen…",
+    "summary": "Cloud Commander before 19.25.3 contains a stored cross-site scripting vulnerability in route() in server/route.js that serves files inline without X-Content-Type-Options or attachment headers. Attackers who place HTML or SVG files in a served directory can execute JavaScript in the application origin and invoke REST API file operations with victim rights.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163938",
+    "published": "2027-01-01T17:17:41.153Z",
+    "sources": [
+      "nvd"
+    ],
+    "areas": [
+      "languages-runtimes"
+    ],
+    "terms": [
+      "Java"
+    ],
+    "packages": [],
+    "aliases": [],
+    "affected": [],
+    "cvss": 8.5,
+    "severity": "high",
+    "kev": false,
+    "malware": false,
+    "incident": false,
+    "firstSeen": "2027-01-02T11:16:52.051Z",
+    "changedAt": "2027-01-02T11:16:52.051Z",
     "changes": [
       "new"
     ]

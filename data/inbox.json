@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T12:36:52.094Z",
+  "generatedAt": "2027-01-02T11:19:22.353Z",
   "collector": {
-    "lastRun": "2027-01-01T12:34:29.606Z",
+    "lastRun": "2027-01-02T11:16:52.051Z",
     "failingSources": []
   },
   "policy": {
@@ -53,7 +53,7 @@
       "enabled": true,
       "ok": true,
       "items": null,
-      "kept": 256,
+      "kept": 257,
       "error": null
     },
     {
@@ -75,7 +75,7 @@
       "enabled": true,
       "ok": true,
       "items": 15,
-      "kept": 4,
+      "kept": 3,
       "error": null
     },
     {
@@ -290,8 +290,8 @@
   ],
   "counts": {
     "alert": 97,
-    "watch": 316,
-    "ignore": 586,
+    "watch": 317,
+    "ignore": 426,
     "pending": 0
   },
   "alert": [
@@ -9974,6 +9974,37 @@
       "judgedAt": "2026-12-18T10:19:47.263Z"
     },
     {
+      "id": "CVE-2026-163886",
+      "kind": "vulnerability",
+      "title": "CVE-2026-163886: Hugging Face Datasets before 5.1.0 contains a path traversal vulnerability in the badpath() prefix check used by safemembers() in src/datasets/utils/extract.py, which accepts paths w…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163886",
+      "areas": [
+        "python-ml-agents"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 5.3,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2027-01-01T15:17:28.413Z",
+      "changedAt": "2027-01-02T11:16:52.051Z",
+      "verdict": "watch",
+      "score": 4,
+      "reasons": [
+        "affects huggingface, python",
+        "network, no authentication"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "huggingface",
+        "python"
+      ],
+      "summary": "Hugging Face Datasets before 5.1.0 has a path traversal flaw in badpath()/safemembers() that accepts sibling-prefix paths. Crafted archives processed via download_and_extract() or Extractor.extract() ",
+      "injectionSuspected": false,
+      "judgedAt": "2027-01-02T11:19:28.187Z"
+    },
+    {
       "id": "CVE-2026-163713",
       "kind": "vulnerability",
       "title": "CVE-2026-163713: @green-tea/core before 26.11.0-rc.2 on Node.js does not bound half-open WebSocket connections, allowing unauthenticated remote attackers to exhaust connections and cause a denial of…",
@@ -13425,14 +13456,104 @@
       "summary": "Ubi before 0.14.0 has a path traversal in Ubi::download_asset. Unvalidated asset names let malicious forge projects write files outside the temp directory, e.g. overwriting ~/.bashrc. Fixed in 0.14.0.",
       "injectionSuspected": false,
       "judgedAt": "2026-12-18T10:20:50.033Z"
+    }
+  ],
+  "ignore": [
+    {
+      "id": "CVE-2026-103616",
+      "kind": "vulnerability",
+      "title": "CVE-2026-103616: In Bouncy Castle for Java from 1.84 before 1.87, NTRUPlusKEMExtractor discarded the failure code of NTRU+ decapsulation, which rejects invalid ciphertexts explicitly, and returned a…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103616",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 4.6,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2027-01-02T09:18:32.540Z",
+      "changedAt": "2027-01-02T11:16:52.051Z",
+      "verdict": "ignore",
+      "score": 3,
+      "reasons": [
+        "affects java-jvm",
+        "credentials or secrets at risk"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "java-jvm"
+      ],
+      "summary": "Bouncy Castle for Java 1.84 to before 1.87: NTRUPlusKEMExtractor returned a secret for rejected NTRU+ ciphertexts (all zeros or a weakened secret), letting an attacker with chosen-ciphertext queries o",
+      "injectionSuspected": false,
+      "judgedAt": "2027-01-02T11:19:30.127Z"
     },
     {
-      "id": "CVE-2026-154355",
+      "id": "CVE-2026-163908",
       "kind": "vulnerability",
-      "title": "CVE-2026-154355: vLLM 0.34.0 through 0.35.0 contains an inefficient regular expression vulnerability in sanitize_message() that allows unauthenticated attackers to block API workers by triggering sup…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154355",
+      "title": "CVE-2026-163908: Modoboa 2.14.0 before 2.14.2 contains an authorization bypass vulnerability in WritableAccountSerializer.validate_aliases() that lets domain administrators modify inaccessible aliase…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163908",
       "areas": [
-        "python-ml-agents"
+        "databases"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 5.1,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2027-01-01T15:17:32.633Z",
+      "changedAt": "2027-01-02T11:16:52.051Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Modoboa 2.14.0 before 2.14.2 has an authorization bypass in WritableAccountSerializer.validate_aliases(). Domain admins can alter case in alias entries to modify inaccessible aliases and receive mail ",
+      "injectionSuspected": false,
+      "judgedAt": "2027-01-02T11:19:29.438Z"
+    },
+    {
+      "id": "CVE-2026-103609",
+      "kind": "vulnerability",
+      "title": "CVE-2026-103609: In Bouncy Castle for Java FIPS (BC-FJA) bc-fips 2.0.0 through 2.0.2 and 2.1.0 before 2.1.4, the PKCS12 and PKCS12-3DES-40RC2 key stores of the BCFIPS provider did not bound the PBE i…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103609",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 5.3,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2027-01-02T09:18:32.410Z",
+      "changedAt": "2027-01-02T11:16:52.051Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Bouncy Castle bc-fips 2.0.0–2.0.2 and 2.1.0 before 2.1.4: PKCS12 key stores did not bound PBE iteration count, so loading a crafted PKCS#12 file causes long CPU-bound key derivation (DoS).",
+      "injectionSuspected": false,
+      "judgedAt": "2027-01-02T11:19:28.777Z"
+    },
+    {
+      "id": "CVE-2026-103617",
+      "kind": "vulnerability",
+      "title": "CVE-2026-103617: In Bouncy Castle for Java before 1.87, both PKIXCertPathReviewer classes selected the CRLs for a certificate without restricting the selection to complete CRLs, so a current delta CR…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103617",
+      "areas": [
+        "languages-runtimes"
       ],
       "packages": [],
       "affected": [],
@@ -13440,25 +13561,108 @@
       "severity": "medium",
       "kev": false,
       "malware": false,
-      "published": "2026-12-16T18:19:20.510Z",
-      "changedAt": "2026-12-17T10:54:04.596Z",
-      "verdict": "watch",
-      "score": 4,
+      "published": "2027-01-02T09:18:32.667Z",
+      "changedAt": "2027-01-02T11:16:52.051Z",
+      "verdict": "ignore",
+      "score": 0,
       "reasons": [
-        "affects vllm, python",
-        "network, no authentication"
+        "affects java-jvm"
       ],
       "eventType": "vulnerability",
       "products": [
-        "vllm",
-        "python"
+        "java-jvm"
       ],
-      "summary": "vLLM 0.34.0 through 0.35.0 sanitize_message() has an inefficient regex; unauthenticated API requests with long model field strings cause superlinear backtracking, stalling workers (DoS). CVSS 6.9.",
+      "summary": "Bouncy Castle for Java before 1.87: PKIXCertPathReviewer selects non-complete (delta) CRLs, so a certificate revoked on its base CRL can be reported as not revoked. Base CRL currency is unchecked.",
       "injectionSuspected": false,
-      "judgedAt": "2026-12-18T10:20:46.846Z"
-    }
-  ],
-  "ignore": [
+      "judgedAt": "2027-01-02T11:19:26.569Z"
+    },
+    {
+      "id": "CVE-2026-103614",
+      "kind": "vulnerability",
+      "title": "CVE-2026-103614: In Bouncy Castle for Java from 1.72 before 1.87, SNTRUPrimeKEMExtractor and, from 1.85, NTRULPRimeKEMExtractor derived the implicit-rejection secret for an invalid ciphertext from th…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103614",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 6.9,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2027-01-02T08:17:26.370Z",
+      "changedAt": "2027-01-02T11:16:52.051Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "affects java-jvm"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "java-jvm"
+      ],
+      "summary": "Bouncy Castle for Java (1.72 to before 1.87; NTRULPRimeKEMExtractor from 1.85) derived implicit-rejection secrets from the re-encrypted message, so invalid ciphertexts decrypting to the same message y",
+      "injectionSuspected": false,
+      "judgedAt": "2027-01-02T11:19:26.382Z"
+    },
+    {
+      "id": "CVE-2026-163938",
+      "kind": "vulnerability",
+      "title": "CVE-2026-163938: Cloud Commander before 19.25.3 contains a stored cross-site scripting vulnerability in route() in server/route.js that serves files inline without X-Content-Type-Options or attachmen…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163938",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 8.5,
+      "severity": "high",
+      "kev": false,
+      "malware": false,
+      "published": "2027-01-01T17:17:41.153Z",
+      "changedAt": "2027-01-02T11:16:52.051Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "not about the watched stack"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "other"
+      ],
+      "summary": "Cloud Commander before 19.25.3 has stored XSS in server/route.js: files served inline lack X-Content-Type-Options and attachment headers, letting HTML/SVG uploads run JS and call file APIs as the vict",
+      "injectionSuspected": false,
+      "judgedAt": "2027-01-02T11:19:25.863Z"
+    },
+    {
+      "id": "CVE-2026-103613",
+      "kind": "vulnerability",
+      "title": "CVE-2026-103613: In Bouncy Castle for Java before 1.87, X931Signer, ISO9796d2Signer and ISO9796d2PSSSigner did not reset on several failing exits of verifySignature(), such as a signature the RSA eng…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103613",
+      "areas": [
+        "languages-runtimes"
+      ],
+      "packages": [],
+      "affected": [],
+      "cvss": 6.3,
+      "severity": "medium",
+      "kev": false,
+      "malware": false,
+      "published": "2027-01-02T08:17:25.753Z",
+      "changedAt": "2027-01-02T11:16:52.051Z",
+      "verdict": "ignore",
+      "score": 0,
+      "reasons": [
+        "affects java-jvm"
+      ],
+      "eventType": "vulnerability",
+      "products": [
+        "java-jvm"
+      ],
+      "summary": "Bouncy Castle for Java before 1.87: X931Signer, ISO9796d2Signer and ISO9796d2PSSSigner fail to reset after failing verifySignature() exits, so prior message data persists and can enable prefix-based v",
+      "injectionSuspected": false,
+      "judgedAt": "2027-01-02T11:19:25.384Z"
+    },
     {
       "id": "news:11fe55f7e3ee925d",
       "kind": "incident",
@@ -25131,218 +25335,12 @@
       "summary": "GitLab CE/EE missing authorization check let unauthenticated users view limited info from private group milestones in public projects after subgroup transfers. Fixed in 19.4.12, 19.5.10, 19.6.3.",
       "injectionSuspected": false,
       "judgedAt": "2026-12-20T10:02:49.073Z"
-    },
-    {
-      "id": "CVE-2026-103689",
-      "kind": "vulnerability",
-      "title": "CVE-2026-103689: GitLab has remediated an issue in GitLab EE affecting all versions from 10.7.0 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have al…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103689",
-      "areas": [
-        "dev-tooling"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 3.7,
-      "severity": "low",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T23:17:08.670Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 2.7,
-      "reasons": [
-        "affects gitlab",
-        "network, no authentication"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "gitlab"
-      ],
-      "summary": "GitLab EE 10.7.0 through versions before 19.4.12, 19.5.10 and 19.6.3 had missing authorization checks in protected branch settings, letting unauthenticated users view private group names. Fixed.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-20T10:02:48.161Z"
-    },
-    {
-      "id": "CVE-2026-148503",
-      "kind": "vulnerability",
-      "title": "CVE-2026-148503: Missing permission checks in Jenkins GitLab Branch Source Plugin 750.v73c84b_04428f and earlier allow attackers with Item/Read permission to connect to a configured GitLab server usi…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148503",
-      "areas": [
-        "dev-tooling"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.2,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T15:18:57.087Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "affects jenkins, gitlab"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "jenkins",
-        "gitlab"
-      ],
-      "summary": "Jenkins GitLab Branch Source Plugin 750.v73c84b_04428f and earlier lack permission checks, letting users with Item/Read connect to a configured GitLab server with attacker-specified credential IDs and",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-20T10:02:47.254Z"
-    },
-    {
-      "id": "CVE-2026-18735",
-      "kind": "vulnerability",
-      "title": "CVE-2026-18735: GitLab has remediated an issue in GitLab EE affecting all versions from 18.10 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allo…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18735",
-      "areas": [
-        "dev-tooling"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.3,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T23:17:21.083Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "affects gitlab"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "gitlab"
-      ],
-      "summary": "GitLab EE 18.10 to before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 had an improper authorization flaw letting an authenticated user read epics and labels from private subgroups. Fixed.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-20T10:02:46.158Z"
-    },
-    {
-      "id": "CVE-2026-85989",
-      "kind": "vulnerability",
-      "title": "CVE-2026-85989: tinyhttp is a minimal, fast web framework for Node.js intended as an Express alternative. From 2.2.11 until 2.2.13, the @tinyhttp/res setLocationHeader function used by res.redirect()…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85989",
-      "areas": [
-        "languages-runtimes"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.3,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-10T20:21:34.800Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "no watched product identified"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "other"
-      ],
-      "summary": "tinyhttp (Node.js framework) 2.2.11–2.2.13: res.redirect()/res.location() leave backslash unencoded in URL authority, enabling open redirect and phishing. Fixed in 2.2.13. CVSS 4.3.",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-20T10:02:45.559Z"
-    },
-    {
-      "id": "CVE-2026-148506",
-      "kind": "vulnerability",
-      "title": "CVE-2026-148506: Jenkins ORAS Parameters Plugin 50.v2e55a_84cdd0d and earlier does not set the appropriate context for credentials lookup, allowing attackers with Item/Configure permission to access…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148506",
-      "areas": [
-        "dev-tooling"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.3,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T15:18:57.367Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 2,
-      "reasons": [
-        "affects jenkins",
-        "credentials or secrets at risk"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "jenkins"
-      ],
-      "summary": "Jenkins ORAS Parameters Plugin 50.v2e55a_84cdd0d and earlier fails to set proper context for credentials lookup, letting users with Item/Configure permission access credentials they are not entitled t",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-20T10:02:45.416Z"
-    },
-    {
-      "id": "CVE-2026-148505",
-      "kind": "vulnerability",
-      "title": "CVE-2026-148505: Missing permission checks in Jenkins OpenText Application Automation Tools Plugin 26.3 and earlier allow attackers with Overall/Read permission to enumerate the Software Delivery Man…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148505",
-      "areas": [
-        "dev-tooling"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.3,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T15:18:57.270Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "affects jenkins"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "jenkins"
-      ],
-      "summary": "Missing permission checks in the Jenkins OpenText Application Automation Tools Plugin 26.3 and earlier let users with Overall/Read permission list configured Software Delivery Management servers and t",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-20T10:02:45.019Z"
-    },
-    {
-      "id": "CVE-2026-148498",
-      "kind": "vulnerability",
-      "title": "CVE-2026-148498: Jenkins Email Extension Plugin 2038.v7b_8817a_499d9 and earlier documents that enabling the global configuration option \"Require Administrator for Template Testing\" restricts email t…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148498",
-      "areas": [
-        "dev-tooling"
-      ],
-      "packages": [],
-      "affected": [],
-      "cvss": 4.3,
-      "severity": "medium",
-      "kev": false,
-      "malware": false,
-      "published": "2026-12-09T15:18:56.623Z",
-      "changedAt": "2026-12-12T12:24:53.903Z",
-      "verdict": "ignore",
-      "score": 0,
-      "reasons": [
-        "affects jenkins"
-      ],
-      "eventType": "vulnerability",
-      "products": [
-        "jenkins"
-      ],
-      "summary": "Jenkins Email Extension Plugin 2038.v7b_8817a_499d9 and earlier: the \"Require Administrator for Template Testing\" option only requires Overall/Manage permission, not administrator, so those users can ",
-      "injectionSuspected": false,
-      "judgedAt": "2026-12-20T10:02:44.594Z"
     }
   ],
   "pending": [],
   "judge": {
-    "queued": 25,
-    "judged": 25,
+    "queued": 8,
+    "judged": 8,
     "failed": 0,
     "model": "claude-haiku-5-5"
   }
